@@ -1,0 +1,18 @@
+# LCTES 2018 (19th LCTES), held with PLDI 2018
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Zheng Zhang {Zheng Zhang Dblpbibxcgcb} [organizer]; Christophe Dubach {Christophe Dubach Dblpfexeaea} [organizer]
+@session Papers | 
+A memory-bounded, deterministic and terminating semantics for the synchronous programming language Céu | Rodrigo C. M. Santos {Rodrigo C. M. Santos Dblpbcdxhjhf}; Guilherme F. Lima {Guilherme F. Lima Dblpbedxfgfc}; Francisco Sant'Anna {Francisco Sant'Anna Dblpbgxhdhf}; Roberto Ierusalimschy {Roberto Ierusalimschy Dblpjaxeffh}; Edward Hermann Haeusler {Edward Hermann Haeusler Dblpjdxgdhb}
+MakeCode and CODAL: intuitive and efficient embedded systems programming for education | James Devine {James Devine Dblpbjxcijj}; Joe Finney {Joe Finney Dblpajxehgj}; Peli de Halleux {Peli de Halleux Dblpdhxdeah}; Michal Moskal {Michal Moskal Dblpcixhcb}; Thomas Ball {Thomas Ball Dblpcjgxbfheyb}; Steve Hodges {Steve Hodges Dblphxstevehodges}
+Adaptive deep learning model selection on embedded systems | Ben Taylor {Ben Taylor Dblpeaxjfiiyb}; Vicent Sanz Marco {Vicent Sanz Marco Dblpcabxdbef}; Willy Wolff {Willy Wolff Dblpbfaxhfbc}; Yehia Elkhatib {Yehia Elkhatib Dblpccxbabh}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}
+Optimizing RAID/SSD controllers with lifetime extension for flash-based SSD array | Lei Han {Lei Han Dblphfxcdah}; Zhaoyan Shen {Zhaoyan Shen Dblpbfaxaffe}; Zili Shao {Zili Shao Dblpaixgief}; Tao Li {Tao Li Dblphfxegabyg}
+Compositionality in scenario-aware dataflow: a rendezvous perspective | Mladen Skelin {Mladen Skelin Dblpbeexhdji}; Marc Geilen {Marc Geilen Dblpigxcecb}
+Decoupling address generation from loads and stores to improve data access energy efficiency | Michael Stokes {Michael Stokes Dblpbjxjcf}; Ryan Baird {Ryan Baird Dblpbgcxjjeh}; Zhaoxiang Jin {Zhaoxiang Jin Dblpbgcxjjha}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Soner Önder {Soner Önder Dblphjxgddd}
+Verification of coarse-grained reconfigurable arrays through random test programs | Bernhard Egger {Bernhard Egger Dblpeaxcehbyc}; Eunjin Song {Eunjin Song Dblpccaxjcaf}; Hochan Lee {Hochan Lee Dblpbjexeceb}; Daeyoung Shin {Daeyoung Shin Dblpccaxjchh}
+Deep neural networks compiler for a trace-based accelerator (short WIP paper) | Andre Xian Ming Chang {Andre Xian Ming Chang Dblpbhcxbbej}; Aliasger Zaidy {Aliasger Zaidy Dblpcafxcdda}; Lukasz Burzawa {Lukasz Burzawa Dblpccaxjbje}; Eugenio Culurciello {Eugenio Culurciello Dblpjjxfjib}
+Transparent standby for low-Power, resource-constrained embedded systems: a programming language-based approach (short WIP paper) | Francisco Sant'Anna {Francisco Sant'Anna Dblpbgxhdhf}; Alexandre Sztajnberg {Alexandre Sztajnberg Dblpjcxedhe}; Ana Lúcia de Moura {Ana Lúcia de Moura Dblpicxgcia}; Noemi Rodrigues {Noemi Rodrigues Dblpccaxjbef}
+Statically relating program properties for efficient verification (short WIP paper) | Bharti Chimdyalwar {Bharti Chimdyalwar Dblpcaxjcfh}; Priyanka Darke {Priyanka Darke Dblpgcxidcg}
+JSCore: architectural support for accelerating JavaScript execution (short WIP paper) | Gaurav Chadha {Gaurav Chadha Dblpbcdxhhhb}
+An open-source realtime computational platform (short WIP paper) | Pavan Mehrotra {Pavan Mehrotra Dblpccaxjbhj}; Sabar Dasgupta {Sabar Dasgupta Dblpccaxjcac}; Samantha Robertson {Samantha Robertson Dblpccaxjbhg}; Paul Nuyujukian {Paul Nuyujukian Dblpfexcgia}

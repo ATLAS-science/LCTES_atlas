@@ -1,0 +1,21 @@
+# LCTES 2023 (24th LCTES), held with PLDI 2023
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Bernhard Egger {Bernhard Egger Dblpeaxcehb} [organizer]; Dongyoon Lee {Dongyoon Lee Dblpjaxeafd} [organizer]
+@session Papers | 
+Decreasing the Miss Rate and Eliminating the Performance Penalty of a Data Filter Cache (Keynote) | David B. Whalley {David B. Whalley Dblpidxgjcc}
+Facilitating the Bootstrapping of a New ISA | Abigail Mortensen {Abigail Mortensen Dblpdejxbcbg}; Scott Pomerville {Scott Pomerville Dblpdejxbcbf}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Soner Önder {Soner Önder Dblphjxgddd}; Gang-Ryung Uh {Gang-Ryung Uh Dblpcgxcggf}
+Synchronization-Aware NAS for an Efficient Collaborative Inference on Mobile Platforms | Beom Woo Kang {Beom Woo Kang Dblpchjxgcdj}; Junho Wohn {Junho Wohn Dblpdejxbbff}; Seongju Lee {Seongju Lee Dblpcdgxeiih}; Sunghyun Park {Sunghyun Park Dblpiexjagiye}; Yung-Kyun Noh {Yung-Kyun Noh Dblpfexgeed}; Yongjun Park {Yongjun Park Dblpcdxhefdyb}
+MinUn: Accurate ML Inference on Microcontrollers | Shikhar Jaiswal {Shikhar Jaiswal Dblpdbfxdibc}; Rahul Kranti Kiran Goli {Rahul Kranti Kiran Goli Dblpcjcxecgg}; Aayan Kumar {Aayan Kumar Dblpciaxfeae}; Vivek Seshadri {Vivek Seshadri Dblpbbhxafgb}; Rahul Sharma {Rahul Sharma Dblpccxiegyb}
+reUpNix: Reconfigurable and Updateable Embedded Systems | Niklas Gollenstede {Niklas Gollenstede Dblpdejxbcgf}; Ulf Kulau {Ulf Kulau Dblpcixbafcc}; Christian Dietrich {Christian Dietrich Dblpdaxfjfgyb}
+Optimizing Function Layout for Mobile Applications | Ellis Hoag {Ellis Hoag Dblpcbixhfab}; Kyungwoo Lee {Kyungwoo Lee Dblpecxgefa}; Julián Mestre {Julián Mestre Dblphfxhi}; Sergey Pupyrev {Sergey Pupyrev Dblpjixijia}
+Thread-Level Attack-Surface Reduction | Florian Rommel {Florian Rommel Dblpcdhxhgai}; Christian Dietrich {Christian Dietrich Dblpdaxfjfgyb}; Andreas Ziegler {Andreas Ziegler Dblpbdexihia}; Illia Ostapyshyn {Illia Ostapyshyn Dblpdejxbbcg}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}
+Sequential Scheduling of Dataflow Graphs for Memory Peak Minimization | Pascal Fradet {Pascal Fradet Dblpehxffjf}; Alain Girault {Alain Girault Dblpcdxgdfc}; Alexandre Honorat {Alexandre Honorat Dblpcaixaidc}
+PinIt: Influencing OS Scheduling via Compiler-Induced Affinities | Girish Mururu {Girish Mururu Dblpbfbxfeah}; Kangqi Ni {Kangqi Ni Dblpijxihge}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}; Santosh Pande {Santosh Pande Dblpaixgice}
+Rep-RAID: An Integrated Approach to Optimizing Data Replication and Garbage Collection in RAID-Enabled SSDs | Jun Li {Jun Li Dblpbbgxbabbygc}; Balazs Gerofi {Balazs Gerofi Dblpjcxbaacd}; François Trahay {François Trahay Dblpfjxgdbi}; Zhigang Cai {Zhigang Cai Dblpcaxjjfa}; Jianwei Liao {Jianwei Liao Dblpihxejdj}
+ISVABI: In-Storage Video Analytics Engine with Block Interface | Yi Zheng {Yi Zheng Dblpdjxgbgd}; Joshua Fixelle {Joshua Fixelle Dblpdccxecba}; Pingyi Huo {Pingyi Huo Dblpdccxecca}; Mircea Stan {Mircea Stan Dblpsxmircearstan}; Michael P. Mesnier {Michael P. Mesnier Dblpmxmichaelpmesnier}; Vijaykrishnan Narayanan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}
+LUNAR: A Native Table Engine for Embedded Devices | Xiaopeng Fan {Xiaopeng Fan Dblphgxbefiyd}; Song Yan {Song Yan Dblpfixggjc}; Yuchen Huang {Yuchen Huang Dblpbiaxcgba}; Chuliang Weng {Chuliang Weng Dblpibxgiaj}
+Towards Secure MicroPython on Morello (WIP) | Jeremy Singer {Jeremy Singer Dblpicxcbhg}
+Tiling for DMA-Based Hardware Accelerators (WIP) | Alexandre Singer {Alexandre Singer Dblpdcaxaeic}; Kai-Ting Amy Wang {Kai-Ting Amy Wang Dblpcdhxhfjj}
+Towards Automated Identification of Layering Violations in Embedded Applications (WIP) | Mingjie Shen {Mingjie Shen Dblpceexieec}; James C. Davis {James C. Davis Dblpbicxfgbiyb}; Aravind Machiry {Aravind Machiry Dblpbddxibii}

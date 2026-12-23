@@ -1,0 +1,35 @@
+# LCTES 2003, held with PLDI 2003
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Frank Mueller [organizer]; Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg} [organizer]
+@session Papers | 
+Predicting the impact of optimizations for embedded systems | Min Zhao {Min Zhao Dblpghxbddgyj}; Bruce R. Childers {Bruce R. Childers Dblpaaxjb}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+Finding effective optimization phase sequences | Prasad A. Kulkarni {Prasad A. Kulkarni Dblpfhxhjdf}; Wankang Zhao {Wankang Zhao Dblpbaxjfg}; Hwashin Moon {Hwashin Moon Dblphexfeed}; Kyunghwan Cho {Kyunghwan Cho Dblpddxgjge}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}; Mark W. Bailey {Mark W. Bailey Dblpbxmarkwbailey}; Yunheung Paek {Yunheung Paek Dblpgfxdhfb}; Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}
+Advanced copy propagation for arrays | Peter Vanbroekhoven {Peter Vanbroekhoven Dblpgixcecg}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}; Francky Catthoor {Francky Catthoor Dblpgbxddac}
+A java virtual machine architecture for very small devices | Nik Shaylor {Nik Shaylor Dblpffxdbbe}; Douglas N. Simon {Douglas N. Simon Dblpiexdigj}; William R. Bush {William R. Bush Dblpcfxegec}
+Compiling java for low-end embedded systems | Ulrik Pagh Schultz {Ulrik Pagh Schultz Dblpfjxdgea}; Kim Burgaard {Kim Burgaard Dblpggxfged}; Flemming Gram Christensen {Flemming Gram Christensen Dblpddxfhii}; Jørgen Lindskov Knudsen {Jørgen Lindskov Knudsen Dblpdexdiea}
+Efficient memory-reference checks for real-time java | Angelo Corsaro {Angelo Corsaro Dblpbjxggdi}; Ron Cytron {Ron Cytron Dblpcxrcytron}
+Data size optimizations for java programs | C. Scott Ananian {C. Scott Ananian Dblpgcxdiaa}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+Memory safety without runtime checks or garbage collection | Dinakar Dhurjati {Dinakar Dhurjati Dblpbfxbhj}; Sumant Kowshik {Sumant Kowshik Dblpefxdcde}; Vikram S. Adve {Vikram S. Adve Dblphixeedi}; Chris Lattner {Chris Lattner Dblpiixfghg}
+Controlling fragmentation and space consumption in the metronome, a real-time garbage collector for Java | David F. Bacon {David F. Bacon Dblpbxdavidfbacon}; Perry Cheng {Perry Cheng Dblphixdfd}; V. T. Rajan {V. T. Rajan Dblpeexdjga}
+Time-triggered garbage collection: robust and adaptive real-time GC scheduling for embedded systems | Sven Gestegard Robertz {Sven Gestegard Robertz Dblpicxfdbf}; Roger Henriksson {Roger Henriksson Dblpffxccje}
+Phased scheduling of stream programs | Michal Karczmarek {Michal Karczmarek Dblpegxfigj}; William Thies {William Thies Dblpcexbegc}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+Schedulability-driven frame packing for multi-cluster distributed embedded systems | Paul Pop {Paul Pop Dblpdcxcbaf}; Petru Eles {Petru Eles Dblpexpetrueles}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Robustness analysis of avionics embedded systems | Yamine Aït Ameur {Yamine Aït Ameur Dblpaxyamineaitameur}; Gérard Bel {Gérard Bel Dblpegxejaf}; Frédéric Boniol {Frédéric Boniol Dblpdexbdb}; S. Pairault {S. Pairault Dblpdcxhaeg}; Virginie Wiels {Virginie Wiels Dblpwxvirginiewiels}
+Time weaver: a software-through-models framework for embedded real-time systems | Dionisio de Niz {Dionisio de Niz Dblpefxdagd}; Raj Rajkumar {Raj Rajkumar Dblpbgxdg}
+Transport layer abstraction in event channels for embedded systems | Ravi Pratap {Ravi Pratap Dblpiixbiif}; Ron Cytron {Ron Cytron Dblpcxrcytron}; David C. Sharp {David C. Sharp Dblpfexcjci}; Edward Pla {Edward Pla Dblpjjxbac}
+From simulink to SCADE/lustre to TTA: a layered approach for distributed embedded applications | Paul Caspi {Paul Caspi Dblpbjxejhi}; Adrian Curic {Adrian Curic Dblpcbxbafg}; Aude Maignan {Aude Maignan Dblpbhxehij}; Christos Sofronis {Christos Sofronis Dblphdxfdej}; Stavros Tripakis {Stavros Tripakis Dblpifxgifc}; Peter Niebert {Peter Niebert Dblpnxpeterniebert}
+On efficient program synthesis from statecharts | Andrzej Wasowski {Andrzej Wasowski Dblpbixdddj}
+Generating embedded software from hierarchical hybrid models | Rajeev Alur {Rajeev Alur Dblpaxralur}; Franjo Ivancic {Franjo Ivancic Dblpixfranjoivancic}; Jesung Kim {Jesung Kim Dblphixfdce}; Insup Lee {Insup Lee Dblplxinsuplee}; Oleg Sokolsky {Oleg Sokolsky Dblpdbxeada}
+An algorithm for mapping loops onto coarse-grained reconfigurable architectures | Jong-eun Lee {Jongeun Lee Dblpgexfdhf}; Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}; Nikil D. Dutt {Nikil D. Dutt Dblpdxnikilddutt}
+Profiling tools for hardware/software partitioning of embedded applications | Dinesh C. Suresh {Dinesh C. Suresh Dblpcbxddfg}; Walid A. Najjar {Walid A. Najjar Dblpnxwalidanajjar}; Frank Vahid {Frank Vahid Dblpvxfrankvahid}; Jason R. Villarreal {Jason R. Villarreal Dblpafxbaib}; Greg Stitt {Greg Stitt Dblpbfxbggh}
+A graph covering algorithm for a coarse grain reconfigurable system | Yuanqing Guo {Yuanqing Guo Dblpbixfjgg}; Gerard J. M. Smit {Gerard J. M. Smit Dblpsxgerardjmsmit}; Hajo Broersma {Hajo Broersma Dblpbxhajobroersma}; Paul M. Heysters {Paul M. Heysters Dblpdgxdajj}
+Tamper-resistant whole program partitioning | Tao Zhang {Tao Zhang Dblpbfxehhhyaadh}; Santosh Pande {Santosh Pande Dblpaixgice}; Antonio Valverde Garcia {Antonio Valverde Garcia Dblpdfxcbji}
+Storage assignment optimizations through variable coalescence for embedded processors | Xiaotong Zhuang {Xiaotong Zhuang Dblphbxbdbi}; ChokSheak Lau {ChokSheak Lau Dblpggxigc}; Santosh Pande {Santosh Pande Dblpaixgice}
+A DISE implementation of dynamic code decompression | Marc L. Corliss {Marc L. Corliss Dblpghxgjhj}; E. Christopher Lewis {E. Christopher Lewis Dblpfixfcjf}; Amir Roth {Amir Roth Dblpbjxejah}
+On the side-effects of code abstraction | Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb}; Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}; Bruno De Bus {Bruno De Bus Dblpagxfaec}; Koenraad De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+Enhancing the performance of 16-bit code using augmenting instructions | Arvind Krishnaswamy {Arvind Krishnaswamy Dblphaxejfh}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Energy-balanced task allocation for collaborative processing in networked embedded systems | Yang Yu {Yang Yu Dblpegxcbibyj}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+Adapting instruction level parallelism for optimizing leakage in VLIW architectures | Hyun Suk Kim {Hyun Suk Kim Dblpfgxehee}; Narayanan Vijaykrishnan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}
+Energy management for real-time embedded applications with compiler support | Nevine AbouGhazaleh {Nevine AbouGhazaleh Dblpjfxdeji}; Bruce R. Childers {Bruce R. Childers Dblpaaxjb}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}; Rami G. Melhem {Rami G. Melhem Dblpmxramigmelhem}; Matthew Craven {Matthew Craven Dblpgjxcegf}

@@ -1,0 +1,31 @@
+# LCTES 2005, held with PLDI 2005
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yunheung Paek {Yunheung Paek Dblpgfxdhfb} [organizer]; Rajiv Gupta {Rajiv Gupta Dblpbibxcgjh} [organizer]
+@session Papers | 
+Energy-efficient policies for embedded clusters | Ruibin Xu {Ruibin Xu Dblpfaxcdhd}; Dakai Zhu {Dakai Zhu Dblpgexebcj}; Cosmin Rusu {Cosmin Rusu Dblpcbxgcbh}; Rami G. Melhem {Rami G. Melhem Dblpmxramigmelhem}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}
+Efficient application migration under compiler guidance | Kun Zhang {Kun Zhang Dblpjgxdbbfyg}; Santosh Pande {Santosh Pande Dblpaixgice}
+Composable code generation for distributed giotto | Thomas A. Henzinger {Thomas A. Henzinger Dblphxthomasahenzinger}; Christoph M. Kirsch {Christoph M. Kirsch Dblpkxcmkirsch}; Slobodan Matic {Slobodan Matic Dblpbcxdbaa}
+Transparent distribution of real-time components based on logical execution time | Emilia Farcas {Emilia Farcas Dblpgexbci}; Claudiu Farcas {Claudiu Farcas Dblpjhxedeb}; Wolfgang Pree {Wolfgang Pree Dblpbhxbeig}; Josef Templ {Josef Templ Dblpidxdaic}
+Software design patterns for TinyOS | David Gay {David Gay Dblpjixdjib}; Philip Alexander Levis {Philip Alexander Levis Dblpjbxcggf}; David E. Culler {David E. Culler Dblpcxdavideculler}
+Preventing interrupt overload | John Regehr {John Regehr Dblprxjohnregehr}; Usit Duongsaa {Usit Duongsaa Dblpgaxfcd}
+Nonintrusive precision instrumentation of microcontroller software | Ben L. Titzer {Ben L. Titzer Dblptxbentitzer}; Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+ACME: adaptive compilation made efficient | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Alexander Grosul {Alexander Grosul Dblpffxbddd}; Timothy J. Harvey {Timothy J. Harvey Dblpiaxbgfa}; Steven W. Reeves {Steven W. Reeves Dblpggxecac}; Devika Subramanian {Devika Subramanian Dblpjjxffah}; Linda Torczon {Linda Torczon Dblptxlindatorczon}; Todd Waterman {Todd Waterman Dblpfcxdiab}
+Probabilistic source-level optimisation of embedded programs | Björn Franke {Björn Franke Dblpfgxedeb}; Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}; John Thomson {John Thomson Dblphhxgdaa}; Grigori Fursin {Grigori Fursin Dblpgbxcjia}
+On the design of the local variable cache in a hardware translation-based java virtual machine | Hitoshi Oi {Hitoshi Oi Dblpdixbfjh}
+System-wide compaction and specialization of the linux kernel | Dominique Chanet {Dominique Chanet Dblpbhxfbbe}; Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb}; Bruno De Bus {Bruno De Bus Dblpagxfaec}; Ludo Van Put {Ludo Van Put Dblphcxdcce}; Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+A dictionary construction technique for code compression systems with echo instructions | Philip Brisk {Philip Brisk Dblpbcxchbb}; Jamie Macbeth {Jamie Macbeth Dblpbfixgcbh}; Ani Nahapetian {Ani Nahapetian Dblpnxaninahapetian}; Majid Sarrafzadeh {Majid Sarrafzadeh Dblpsxmajidsarrafzadeh}
+Cache aware optimization of stream programs | Janis Sermulins {Janis Sermulins Dblpahxbgdh}; William Thies {William Thies Dblpcexbegc}; Rodric M. Rabbah {Rodric M. Rabbah Dblpihxdje}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+Static strands: safely collapsing dependence chains for increasing embedded power efficiency | Peter G. Sassone {Peter G. Sassone Dblpffxdfdh}; D. Scott Wills {D. Scott Wills Dblpeexddab}; Gabriel H. Loh {Gabriel H. Loh Dblpadxchic}
+Complementing software pipelining with software thread integration | Won So {Won So Dblphaxgdbf}; Alexander G. Dean {Alexander G. Dean Dblpjbxdegj}
+Generation of permutations for SIMD processors | Alexei Kudriavtsev {Alexei Kudriavtsev Dblpfjxdfcf}; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}
+Scalable precision cache analysis for preemptive scheduling | Jan Staschulat {Jan Staschulat Dblpgaxbgcf}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+A sample-based cache mapping scheme | Rong Xu {Rong Xu Dblpijxddhh}; Zhiyuan Li {Zhiyuan Li Dblplxzhiyuanliyb}
+WCRT analysis for a uniprocessor with a unified prioritized cache | Yudong Tan {Yudong Tan Dblpgdxdab}; Vincent John Mooney III {Vincent John Mooney Dblpmxvincentjohnmooneyiii}
+Syncopation: generational real-time garbage collection in the metronome | David F. Bacon {David F. Bacon Dblpbxdavidfbacon}; Perry Cheng {Perry Cheng Dblphixdfd}; David Grove {David Grove Dblpgfxcieg}; Martin T. Vechev {Martin T. Vechev Dblpjdxcbij}
+Static determination of allocation rates to support real-time garbage collection | Tobias Mann {Tobias Mann Dblpigxcdh}; Morgan Deters {Morgan Deters Dblpbgxbbjb}; Rob LeGrand {Rob LeGrand Dblpiexfhfd}; Ron Cytron {Ron Cytron Dblpcxrcytron}
+Feedback EDF scheduling exploiting hardware-assisted asynchronous dynamic voltage scaling | Yifan Zhu {Yifan Zhu Dblpjexbfjd}; Frank Mueller {Frank Mueller Dblpegxcjddyb}
+Compiling for memory emergency | Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Guangyu Chen {Guangyu Chen Dblpcxguangyuchen}; Ismail Kadayif {Ismail Kadayif Dblpejxdbgi}
+Upper bound for defragmenting buddy heaps | Delvin C. Defoe {Delvin C. Defoe Dblpgbxchad}; Sharath R. Cholleti {Sharath R. Cholleti Dblphhxbjij}; Ron Cytron {Ron Cytron Dblpcxrcytron}
+An energy efficient garbage collector for java embedded devices | Paul A. Griffin {Paul A. Griffin Dblpebxgcbj}; Witawas Srisa-an {Witawas Srisa-an Dblphcxebha}; J. Morris Chang {J. Morris Chang Dblpdaxdjie}

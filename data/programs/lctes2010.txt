@@ -1,0 +1,24 @@
+# LCTES 2010, held with CPSWEEK 2010
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jaejin Lee {Jaejin Lee Dblpdaxiia} [organizer]; Bruce R. Childers {Bruce R. Childers Dblpaaxjb} [organizer]
+@session Papers | 
+Analysis and approximation for bank selection instruction minimization on partitioned memory architecture | Minming Li {Minming Li Dblphixgiib}; Chun Jason Xue {Chun Jason Xue Dblpxxchunjasonxue}; Tiantian Liu {Tiantian Liu Dblpifxhghcyb}; Yingchao Zhao {Yingchao Zhao Dblpffxgddc}
+Versatile system-level memory-aware platform description approach for embedded MPSoCs | Robert Pyka {Robert Pyka Dblphaxdjg}; Felipe Klein {Felipe Klein Dblphaxdaea}; Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}; Stylianos Mamagkakis {Stylianos Mamagkakis Dblpmxstylianosmamagkakis}
+Operation and data mapping for CGRAs with multi-bank memory | Yongjoo Kim {Yongjoo Kim Dblphexfgde}; Jongeun Lee {Jongeun Lee Dblpgexfdhf}; Aviral Shrivastava {Aviral Shrivastava Dblphexbggj}; Yunheung Paek {Yunheung Paek Dblpgfxdhfb}
+Look into details: the benefits of fine-grain streaming buffer analysis | Mohammad H. Foroozannejad {Mohammad H. Foroozannejad Dblpcbxhjig}; Matin Hashemi {Matin Hashemi Dblpghxddga}; Trevor L. Hodges {Trevor L. Hodges Dblpccxhjig}; Soheil Ghiasi {Soheil Ghiasi Dblpggxcbjd}
+Modeling structured event streams in system level performance analysis | Simon Perathoner {Simon Perathoner Dblpdhxcbce}; Tobias Rein {Tobias Rein Dblpeexdicd}; Lothar Thiele {Lothar Thiele Dblptxlotharthiele}; Kai Lampka {Kai Lampka Dblpaexeij}; Jonas Rox {Jonas Rox Dblpeexijd}
+Translating concurrent action oriented specifications to synchronous guarded actions | Jens Brandt {Jens Brandt Dblpbxjensbrandt}; Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}; Sandeep K. Shukla {Sandeep K. Shukla Dblpsxskshukla}
+Contracts for modular discrete controller synthesis | Gwenaël Delaval {Gwenaël Delaval Dblpgaxfjcc}; Hervé Marchand {Hervé Marchand Dblpeexeibb}; Éric Rutten {Éric Rutten Dblpjhxbcdg}
+Semi-automatic derivation of timing models for WCET analysis | Marc Schlickling {Marc Schlickling Dblpbixfahe}; Markus Pister {Markus Pister Dblpbgxchdyc}
+Design exploration and automatic generation of MPSoC platform TLMs from Kahn Process Network applications | Ines Viskic {Ines Viskic Dblpccxfjci}; Lochi Yu {Lochi Yu Dblpehxbjja}; Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}
+Compiler directed network-on-chip reliability enhancement for chip multiprocessors | Ozcan Ozturk {Ozcan Ozturk Dblpijxbhjfyb}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}; Sri Hari Krishna Narayanan {Sri Hari Krishna Narayanan Dblpgaxifi}
+Improving both the performance benefits and speed of optimization phase sequence searches | Prasad A. Kulkarni {Prasad A. Kulkarni Dblpfhxhjdf}; Michael R. Jantz {Michael R. Jantz Dblpeixhjig}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+An efficient code update scheme for DSP applications in mobile embedded systems | Weijia Li {Weijia Li Dblpccxdfdj}; Youtao Zhang {Youtao Zhang Dblpzxyoutaozhang}
+Elastic computing: a framework for transparent, portable, and adaptive multi-core heterogeneous computing | John Robert Wernsing {John Robert Wernsing Dblpaixhjec}; Greg Stitt {Greg Stitt Dblpbfxbggh}
+Integrating safety analysis into the model-based development toolchain of automotive embedded systems | Matthias Biehl {Matthias Biehl Dblpbdxgad}; De-Jiu Chen {De-Jiu Chen Dblpdaxccbj}; Martin Törngren {Martin Törngren Dblpjfxbebb}
+Sampling-based program execution monitoring | Sebastian Fischmeister {Sebastian Fischmeister Dblpfjxeibb}; Yanmeng Ba {Yanmeng Ba Dblpgdxhjig}
+Cache vulnerability equations for protecting data in embedded processor caches from soft errors | Aviral Shrivastava {Aviral Shrivastava Dblphexbggj}; Jongeun Lee {Jongeun Lee Dblpgexfdhf}; Reiley Jeyapaul {Reiley Jeyapaul Dblpibxdiig}
+Resilience analysis: tightening the CRPD bound for set-associative caches | Sebastian Altmeyer {Sebastian Altmeyer Dblpgcxdgfe}; Claire Maiza {Claire Maiza Dblpgexcaid}; Jan Reineke {Jan Reineke Dblpghxdddb}
+RNFTL: a reuse-aware NAND flash translation layer for flash memory | Yi Wang {Yi Wang Dblpghxggejyd}; Duo Liu {Duo Liu Dblpjbxgcayc}; Meng Wang {Meng Wang Dblpjdxghgfyf}; Zhiwei Qin {Zhiwei Qin Dblpejxhhjaye}; Zili Shao {Zili Shao Dblpaixgief}; Yong Guan {Yong Guan Dblpaexgag}

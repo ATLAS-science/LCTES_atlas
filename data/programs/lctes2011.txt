@@ -1,0 +1,23 @@
+# LCTES 2011, held with CPSWEEK 2011
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jan Vitek {Jan Vitek Dblpvxjanvitek} [organizer]; Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb} [organizer]
+@session Papers | 
+Scheduling of stream-based real-time applications for heterogeneous systems | Bruno Virlet {Bruno Virlet Dblpehxjebi}; Xing Zhou {Xing Zhou Dblpcdxgcggyc}; Jean-Pierre Giacalone {Jean-Pierre Giacalone Dblpiaxjebh}; Bob Kuhn {Bob Kuhn Dblpeexcabf}; María Jesús Garzarán {María Jesús Garzarán Dblpjfxgefb}; David A. Padua {David A. Padua Dblppxdavidapadua}
+Static bus schedule aware scratchpad allocation in multiprocessors | Sudipta Chattopadhyay {Sudipta Chattopadhyay Dblpcbxhggayb}; Abhik Roychoudhury {Abhik Roychoudhury Dblpaexfiie}
+Task-level analysis for a language with async/finish parallelism | Elvira Albert {Elvira Albert Dblpaxelviraalbert}; Puri Arenas {Puri Arenas Dblpaxpuriarenas}; Samir Genaim {Samir Genaim Dblpcexcigf}; Damiano Zanardini {Damiano Zanardini Dblpzxdamianozanardini}
+A low-cost wear-leveling algorithm for block-mapping solid-state disks | Li-Pin Chang {Li-Pin Chang Dblphixcigd}; Li-Chun Huang {Li-Chun Huang Dblpeixdhci}
+An approach to improving the structure of error-handling code in the linux kernel | Suman Saha {Suman Saha Dblpjgxijdyc}; Julia Lawall {Julia Lawall Dblplxjuliallawall}; Gilles Muller {Gilles Muller Dblpchxeeaf}
+Targeting complex embedded architectures by combining the multicore communications API (mcapi) with compile-time virtualisation | Ian Gray {Ian Gray Dblpafxhefe}; Neil C. Audsley {Neil C. Audsley Dblpagxiji}
+Divide and recycle: types and compilation for a hybrid synchronous language | Albert Benveniste {Albert Benveniste Dblpbexghdc}; Timothy Bourke {Timothy Bourke Dblphcxgefa}; Benoît Caillaud {Benoît Caillaud Dblpcxbenoitcaillaud}; Marc Pouzet {Marc Pouzet Dblpjgxdbbe}
+Static analysis of synchronous programs in signal for efficient design of multi-clocked embedded systems | Abdoulaye Gamatié {Abdoulaye Gamatié Dblpgxabdoulayegamatie}; Laure Gonnord {Laure Gonnord Dblpcixdiie}
+Synchronous programming of device drivers for global resource control in embedded operating systems | Nicolas Berthier {Nicolas Berthier Dblpgfxjebj}; Florence Maraninchi {Florence Maraninchi Dblpmxflorencemaraninchi}; Laurent Mounier {Laurent Mounier Dblpahxcgdc}
+Dependence-based multi-level tracing and replay for wireless sensor networks debugging | Man Wang {Man Wang Dblpcdxeeed}; Zhiyuan Li {Zhiyuan Li Dblplxzhiyuanliyb}; Feng Li {Feng Li Dblpjcxcjfeyef}; Xiaobing Feng {Xiaobing Feng Dblpfxxiaobingfengc}; Saurabh Bagchi {Saurabh Bagchi Dblpfhxjf}; Yung-Hsiang Lu {Yung-Hsiang Lu Dblpbcxfbdi}
+Lowering overhead in sampling-based execution monitoring and tracing | Johnson J. Thomas {Johnson J. Thomas Dblpgexjebf}; Sebastian Fischmeister {Sebastian Fischmeister Dblpfjxeibb}; Deepak Kumar {Deepak Kumar Dblpggxdjie}
+Software debugging and testing using the abstract diagnosis theory | Samaneh Navabpour {Samaneh Navabpour Dblpfgxhgdj}; Borzoo Bonakdarpour {Borzoo Bonakdarpour Dblpfjxgdjh}; Sebastian Fischmeister {Sebastian Fischmeister Dblpfjxeibb}
+Cache persistence analysis: a novel approachtheory and practice | Christoph Cullmann {Christoph Cullmann Dblpdexfiaa}
+Predictable task migration for locked caches in multi-core systems | Abhik Sarkar {Abhik Sarkar Dblpgexhbcf}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; Harini Ramaprasad {Harini Ramaprasad Dblpcexfabj}
+Precise and efficient parametric path analysis | Ernst Althaus {Ernst Althaus Dblpbgxgjec}; Sebastian Altmeyer {Sebastian Altmeyer Dblpgcxdgfe}; Rouven Naujoks {Rouven Naujoks Dblpnxrouvennaujoks}
+An instruction-scheduling-aware data partitioning technique for coarse-grained reconfigurable architectures | Choonki Jang {Choonki Jang Dblpddxfdab}; Jungwon Kim {Jungwon Kim Dblpgixgjhc}; Jaejin Lee {Jaejin Lee Dblpdaxiia}; Hee-Seok Kim {Hee-Seok Kim Dblpigxjebf}; Donghoon Yoo {Donghoon Yoo Dblpbcdxhhgg}; Sukjin Kim {Sukjin Kim Dblpabxjafa}; Hongseok Kim {Hongseok Kim Dblpdixcgde}; Soojung Ryu {Soojung Ryu Dblpddxjebj}
+Global productiveness propagation: a code optimization technique to speculatively prune useless narrow computations | Indu Bhagat {Indu Bhagat Dblpghxjebg}; Enric Gibert {Enric Gibert Dblpabxdaa}; F. Jesús Sánchez {F. Jesús Sánchez Dblpedxggdf}; Antonio González {Antonio González Dblpgxantoniogonzalezb}

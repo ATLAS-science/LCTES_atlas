@@ -1,0 +1,20 @@
+# LCTES 2015 (16th LCTES), held with PLDI 2015
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Sam H. Noh {Sam H. Noh Dblpibxjha} [organizer]; Sebastian Fischmeister {Sebastian Fischmeister Dblpfjxeibb} [organizer]; Jason Xue {Jason Xue Dblpeehxfcge} [organizer]
+@session Papers | 
+Optimizing Transfers of Control in the Static Pipeline Architecture | Ryan Baird {Ryan Baird Dblpbgcxjjeh}; Peter Gavin {Peter Gavin Dblpbexhbcg}; Magnus Själander {Magnus Själander Dblpfdxbhch}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Gang-Ryung Uh {Gang-Ryung Uh Dblpcgxcggf}
+Clover: Compiler Directed Lightweight Soft Error Resilience | Qingrui Liu {Qingrui Liu Dblpbcdxecei}; Changhee Jung {Changhee Jung Dblpifxcdai}; Dongyoon Lee {Dongyoon Lee Dblpjaxeafd}; Devesh Tiwari {Devesh Tiwari Dblphgxjaid}
+Improving Data Access Efficiency by Using Context-Aware Loads and Stores | Alen Bardizbanyan {Alen Bardizbanyan Dblpiexjdfa}; Magnus Själander {Magnus Själander Dblpfdxbhch}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Per Larsson-Edefors {Per Larsson-Edefors Dblpiaxdhbc}
+A Practical Getaway: Applications of Escape Analysis in Embedded Real-Time Systems | Isabella Stilkerich {Isabella Stilkerich Dblpbdaxhhfc}; Clemens Lang {Clemens Lang Dblpbgdxaadi}; Christoph Erhardt {Christoph Erhardt Dblpedxbbfcb}; Michael Stilkerich {Michael Stilkerich Dblpbdxcaig}
+Free Rider: A Tool for Retargeting Platform-Specific Intrinsic Functions | Stanislav Manilov {Stanislav Manilov Dblpbgdxaaag}; Björn Franke {Björn Franke Dblpfgxedeb}; Anthony Magrath {Anthony Magrath Dblpbgdxaaac}; Cedric Andrieu {Cedric Andrieu Dblpbgcxjjge}
+Cross-Kernel Control-Flow-Graph Analysis for Event-Driven Real-Time Systems | Christian Dietrich {Christian Dietrich Dblpdaxfjfgyb}; Martin Hoffmann {Martin Hoffmann Dblpjjxehgayb}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}
+Enabling Efficient Alias Speculation | Soumyadeep Ghosh {Soumyadeep Ghosh Dblpddxjgji}; Yongjun Park {Yongjun Park Dblpcdxhefdyb}; Arun Raman {Arun Raman Dblpaaxggec}
+WCET-Aware Dynamic D-cache Locking for A Single Task | Wenguang Zheng {Wenguang Zheng Dblpcdxbabhg}; Hui Wu {Hui Wu Dblpbhxjjfyb}
+StarL: Towards a Unified Framework for Programming, Simulating and Verifying Distributed Robotic Systems | Yixiao Lin {Yixiao Lin Dblpbfjxbhaf}; Sayan Mitra {Sayan Mitra Dblpahxdhjhyb}
+Improving the Precision of Abstract Interpretation Based Cache Persistence Analysis | Zhenkai Zhang {Zhenkai Zhang Dblpbbhxaabhyc}; Xenofon D. Koutsoukos {Xenofon D. Koutsoukos Dblpbbxfefd}
+Implementation-Aware Model Analysis: The Case of Buffer-Throughput Tradeoff in Streaming Applications | Kamyar Mirzazad Barijough {Kamyar Mirzazad Barijough Dblpbgdxaace}; Matin Hashemi {Matin Hashemi Dblpghxddga}; Volodymyr Khibin {Volodymyr Khibin Dblpbgbxbhag}; Soheil Ghiasi {Soheil Ghiasi Dblpggxcbjd}
+Secure and Durable (SEDURA): An Integrated Encryption and Wear-leveling Framework for PCM-based Main Memory | Chen Liu {Chen Liu Dblpbaxcgdjybd}; Chengmo Yang {Chengmo Yang Dblpagxeeab}
+Semantics Driven Hardware Design, Implementation, and Verification with ReWire | Adam M. Procter {Adam M. Procter Dblpadxdecj}; William L. Harrison {William L. Harrison Dblpehxcedj}; Ian Graves {Ian Graves Dblpjaxeeef}; Michela Becchi {Michela Becchi Dblpgfxjid}; Gerard Allwein {Gerard Allwein Dblphfxeheb}
+TrilobiteG: A programming architecture for autonomous underwater vehicles | Hans Christian Woithe {Hans Christian Woithe Dblpdcxhhee}; Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}

@@ -1,0 +1,655 @@
+edition,year,kind,title,people,session,track,programme
+1,1995,session,Organizers,,,,lctes1995.txt
+1,1995,talk,Organizing committee,Richard Gerber (organizer); Thomas J. Marlowe (organizer),Organizers,,lctes1995.txt
+1,1995,session,Papers,,,,lctes1995.txt
+1,1995,paper,Predicting the Worst-Case Execution Time of the Concurrent Execution of Instructions and Cycle-Stealing DMA I/O Operations,Tai-Yi Huang; Jane W.-S. Liu,Papers,,lctes1995.txt
+1,1995,paper,Scheduling of Hard Aperiodic Tasks in Hybrid Static/Dynamic Priority Systems,Jongwon Lee; Sungyoung Lee; Hyungill Kim,Papers,,lctes1995.txt
+1,1995,paper,Worst-Case Execution Time Analysis on Modern Processors,Kelvin D. Nilsen; Bernt Rygg,Papers,,lctes1995.txt
+1,1995,paper,Re-usable Software Design for Programmable Logic Controllers,Flavio Bonfatti; Gianni Gadda; Paola Daniela Monari,Papers,,lctes1995.txt
+1,1995,paper,Language Constructs and Transformation for Hard Real-time Systems,Tai M. Chung; Henry G. Dietz,Papers,,lctes1995.txt
+1,1995,paper,RTsynchronizer: Language Support for Real-Time Specifications in Distributed Systems,Shangping Ren; Gul Agha,Papers,,lctes1995.txt
+1,1995,paper,Software Synthesis for Real-Time Information Processing Systems,Filip Thoen; Marco Cornero; Gert Goossens; Hugo De Man,Papers,,lctes1995.txt
+1,1995,paper,Verus: A Tool for Quantitative Analysis of Finite-State Real-Time Systems,Sérgio Vale Aguiar Campos; Edmund M. Clarke; Wilfredo R. Marrero; Marius Minea,Papers,,lctes1995.txt
+1,1995,paper,Static Timing Analysis of Real-Time Systems,Muriel Jourdan; Florence Maraninchi,Papers,,lctes1995.txt
+1,1995,paper,Performance Analysis of Embedded Software Using Implicit Path Enumeration,Yau-Tsun Steven Li; Sharad Malik,Papers,,lctes1995.txt
+1,1995,paper,Supporting User-Friendly Analysis of Timing Constraints,Lo Ko; David B. Whalley; Marion G. Harmon,Papers,,lctes1995.txt
+1,1995,paper,The Cluster Compiler - A Tool for the Design of Time-Triggered Real-Time Systems,Hermann Kopetz; Roman Nossal,Papers,,lctes1995.txt
+1,1995,paper,WindView: A Tool for Understanding Real-time Embedded Software Through System Visualization,David N. Wilner,Papers,,lctes1995.txt
+1,1995,paper,"Appropriate Interfaces Between Design Tools, Languages, Compilers and Runtimes in Real-Time Systems (Panel)",Richard Gerber; Steven W. K. Tjiang; David B. Whalley; David N. Wilner; Michael Wolfe,Papers,,lctes1995.txt
+1,1995,paper,Compiler Support for Software-Based Cache Partitioning,Frank Mueller,Papers,,lctes1995.txt
+1,1995,paper,Automatic Generation of Scheduling and Communication Code in Real-Time Parallel Programs,André Bakkers; Johan Sunter; Evert Ploeg,Papers,,lctes1995.txt
+1,1995,paper,"The ControlShell Component-Based Real-Time Programming System, and its Application to the Marsokhod Martian Rover",Stanley A. Schneider; Vincent W. Chen; Jay Steele; Gerardo Pardo-Castellote,Papers,,lctes1995.txt
+2,1998,session,Organizers,,,,lctes1998.txt
+2,1998,talk,Organizing committee,Frank Mueller (organizer); Azer Bestavros (organizer),Organizers,,lctes1998.txt
+2,1998,session,Papers,,,,lctes1998.txt
+2,1998,paper,Integrating Path and Timing Analysis Using Instruction-Level Simulation Techniques,Thomas Lundqvist; Per Stenström,Papers,,lctes1998.txt
+2,1998,paper,On Predicting Data Cache Behavior for Real-Time Systems,Christian Ferdinand; Reinhard Wilhelm,Papers,,lctes1998.txt
+2,1998,paper,Automatic Accurate Time-Bound Analysis for High-Level Languages,Yanhong A. Liu; Gustavo Gomez,Papers,,lctes1998.txt
+2,1998,paper,Extending RT-Linux to Support Flexible Hard Real-Time Systems with Optional Components,Andrés Terrasa; Agustín Espinosa; Ana García-Fornes,Papers,,lctes1998.txt
+2,1998,paper,Limited Preemptible Scheduling to Embrace Cache Memory in Real-Time Systems,Sheayun Lee; Chang-Gun Lee; Minsuk Lee; Sang Lyul Min; Chong-Sang Kim,Papers,,lctes1998.txt
+2,1998,paper,A Uniform Reliable Multicast Protocol with Guaranteed Response Times,Laurent George; Pascale Minet,Papers,,lctes1998.txt
+2,1998,paper,A Tool to Assist in Fine-Tuning and Debugging Embedded Real-Time Systems,Gaurav Arora; David B. Stewart,Papers,,lctes1998.txt
+2,1998,paper,Debugging Distributed Implementations of Modal Process Systems,Ken Hines; Gaetano Borriello,Papers,,lctes1998.txt
+2,1998,paper,An Efficient Data Partitioning Method for Limited Memory Embedded Systems,Sundaram Anantharaman; Santosh Pande,Papers,,lctes1998.txt
+2,1998,paper,Using InfernoTM to Execute JavaTM on Small Devices,C. F. Yurkoski; L. R. Rau; Bruce K. Ellis,Papers,,lctes1998.txt
+2,1998,paper,A Design Environment for Counterflow Pipeline Synthesis,Bruce R. Childers; Jack W. Davidson,Papers,,lctes1998.txt
+2,1998,paper,"TurboJ, a Java Bytecode-to-Native Compiler",Michael Weiss; François de Ferrière; Bertrand Delsart; Christian Fabre; Frederick Hirsch; E. Andrew Johnson; Vania Joloboff; Fred Roy; Fridtjof Siebert; Xavier Spengler,Papers,,lctes1998.txt
+2,1998,paper,Cache-Sensitive Pre-runtime Scheduling,Daniel Kästner; Stephan Thesing,Papers,,lctes1998.txt
+2,1998,paper,Priority Assignment for Embedded Reactive Real-Time Systems,Felice Balarin,Papers,,lctes1998.txt
+2,1998,paper,Mapping an Embedded Hard Real-Time Systems SDL Specification to an Analyzable Task Network - A Case Study,Thomas Kolloch; Georg Färber,Papers,,lctes1998.txt
+2,1998,paper,Efficient User-Level I/O in the ARX Real-Time Operating System,Yangmin Seo; Jungkeun Park; Seongsoo Hong,Papers,,lctes1998.txt
+2,1998,paper,Machine Descriptions to Build Tools for Embedded Systems,Norman Ramsey; Jack W. Davidson,Papers,,lctes1998.txt
+2,1998,paper,Non-local Instruction Scheduling with Limited Code Growth,Keith D. Cooper; Philip J. Schielke,Papers,,lctes1998.txt
+2,1998,paper,End-to-End Optimization in Heterogeneous Distributed Real-Time Systems,Seonho Choi,Papers,,lctes1998.txt
+2,1998,paper,Using UML for Modeling Complex Real-Time Systems,Bran Selic,Papers,,lctes1998.txt
+2,1998,paper,"Evaluating ASIC, DSP, and RISC Architectures for Embedded Applications",Marc Campbell,Papers,,lctes1998.txt
+3,1999,session,Organizers,,,,lctes1999.txt
+3,1999,talk,Organizing committee,Yanhong A. Liu (organizer); Reinhard Wilhelm (organizer),Organizers,,lctes1999.txt
+3,1999,session,Papers,,,,lctes1999.txt
+3,1999,paper,Optimizing for Reduced Code Space using Genetic Algorithms,Keith D. Cooper; Philip J. Schielke; Devika Subramanian,Papers,,lctes1999.txt
+3,1999,paper,Effective Exploitation of a Zero Overhead Loop Buffer,Gang-Ryung Uh; Yuhong Wang; David B. Whalley; Sanjay Jinturkar; Chris Burns; Vincent Cao,Papers,,lctes1999.txt
+3,1999,paper,Minimizing Cost of Local Variables Access for DSP-Processors,Erik Eckstein; Andreas Krall,Papers,,lctes1999.txt
+3,1999,paper,Modulo Scheduling for the TMS320C6x VLIW DSP Architecture,Eric Stotzer; Ernst L. Leiss,Papers,,lctes1999.txt
+3,1999,paper,Pipeline Behavior Prediction for Superscalar Processors by Abstract Interpretation,Jörn Schneider; Christian Ferdinand,Papers,,lctes1999.txt
+3,1999,paper,Live Memory Analysis for Garbage Collection in Embedded Systems,Patrik Persson,Papers,,lctes1999.txt
+3,1999,paper,Scheduling Garbage Collector for Embedded Real-Time Systems,Taehyoun Kim; Naehyuck Chang; Namyun Kim; Heonshik Shin,Papers,,lctes1999.txt
+3,1999,paper,Table-based QoS Control for Embedded Real-Time Systems,Tomoyoshi Sugawara; Kosuke Tatsukawa,Papers,,lctes1999.txt
+3,1999,paper,A Secure Dynamic Copy Protocol in Real-Time Secure Database Systems,Sungyoung Lee; Byeong-Soo Jeong; Hyonwoo Seung,Papers,,lctes1999.txt
+3,1999,paper,Performance Re-engineering of Embedded Real-Time Systems,Minsoo Ryu; Jungkeun Park; Kimoon Kim; Yangmin Seo; Seongsoo Hong,Papers,,lctes1999.txt
+3,1999,paper,A Software Synthesis Tool for Distributed Embedded System Design,Dong-In Kang; Richard Gerber; Leana Golubchik; Jeffrey K. Hollingsworth; Manas Saksena,Papers,,lctes1999.txt
+3,1999,paper,Why SpecInt95 Should Not Be Used to Benchmark Embedded Systems Tools,Jakob Engblom,Papers,,lctes1999.txt
+3,1999,paper,Issues and Challenges in Developing Embedded Software for Information Appliances and Telecommunication Terminals,In Ryu,Papers,,lctes1999.txt
+4,2000,session,Organizers,,,,lctes2000.txt
+4,2000,talk,Organizing committee,Jack W. Davidson (organizer); Sang Lyul Min (organizer),Organizers,,lctes2000.txt
+4,2000,session,Papers,,,,lctes2000.txt
+4,2000,paper,Randomization-Based Approaches for Dynamic Priority Scheduling of Aperiodic Messages on a CAN Network,Lucia Lo Bello; Orazio Mirabella,Papers,,lctes2000.txt
+4,2000,paper,Complex Reactive Control with Simple Synchronous Models,Reinhard Budde; Axel Poigné,Papers,,lctes2000.txt
+4,2000,paper,Optimistic Secure Real-Time Concurrency Control Using Multiple Data Version,Byeong-Soo Jeong; Daeho Kim; Sungyoung Lee,Papers,,lctes2000.txt
+4,2000,paper,Array Reference Allocation Using SSA-Form and Live Range Growth,Marcelo Silva Cintra; Guido Araujo,Papers,,lctes2000.txt
+4,2000,paper,PROPAN: A Retargetable System for Postpass Optimisations and Analyses,Daniel Kästner,Papers,,lctes2000.txt
+4,2000,paper,A Framework for Enhancing Code Quality in Limited Register Set Embedded Processors,Deepankar Bairagi; Santosh Pande; Dharma P. Agrawal,Papers,,lctes2000.txt
+4,2000,paper,A Stochastic Framework for Co-synthesis of Real-Time Systems,Shampa Chakraverty; C. P. Ravikumar,Papers,,lctes2000.txt
+4,2000,paper,A Fault Tolerance Extension to the Embedded CORBA for the CAN Bus Systems,Gwangil Jeon; Tae-Hyung Kim; Seongsoo Hong; Sunil Kim,Papers,,lctes2000.txt
+4,2000,paper,A Real-Time Animator for Hybrid Systems,Tobias Amnell; Alexandre David; Wang Yi,Papers,,lctes2000.txt
+4,2000,paper,Reordering Memory Bus Transactions for Reduced Power Consumption,Bruce R. Childers; Tarun Nakra,Papers,,lctes2000.txt
+4,2000,paper,A Power Efficient Cache Structure for Embedded Processors Based on the Dual Cache Structure,Gi-Ho Park; Kil-Whan Lee; Jae-Hyuk Lee; Tack-Don Han; Shin-Dug Kim,Papers,,lctes2000.txt
+4,2000,paper,Approximation of Worst-Case Execution Time for Preemptive Multitasking Systems,Matteo Corti; Roberto Brega; Thomas R. Gross,Papers,,lctes2000.txt
+4,2000,paper,A Design and Implementation of a Remote Debugging Environment for Embedded Internet Software,Kwangyong Lee; Chaedeok Lim; Kisok Kong; Heung-Nam Kim,Papers,,lctes2000.txt
+4,2000,paper,Optimizing Code Size through Procedural Abstraction,Johan Runeson; Sven-Olof Nyström; Jan Sjödin,Papers,,lctes2000.txt
+4,2000,paper,Automatic Validation of Code-Improving Transformations,Robert van Engelen; David B. Whalley; Xin Yuan,Papers,,lctes2000.txt
+4,2000,paper,Towards Energy-Aware Iteration Space Tiling,Mahmut T. Kandemir; Narayanan Vijaykrishnan; Mary Jane Irwin; Hyun Suk Kim,Papers,,lctes2000.txt
+4,2000,paper,An Integrated Push/Pull Buffer Management Method in Multimedia Communication Environments,Sungyoung Lee; Hyonwoo Seung; Taewoong Jeon,Papers,,lctes2000.txt
+5,2001,session,Organizers,,,,lctes2001.txt
+5,2001,talk,Organizing committee,Seongsoo Hong (organizer); Santosh Pande (organizer),Organizers,,lctes2001.txt
+5,2001,session,Papers,,,,lctes2001.txt
+5,2001,paper,An Accurate Instruction-Level Energy Consumption Model for Embedded RISC Processors,Sheayun Lee; Andreas Ermedahl; Sang Lyul Min; Naehyuck Chang,Papers,,lctes2001.txt
+5,2001,paper,Hybrid Run-time Power Management Technique for Real-time Embedded System with Voltage Scalable Processor,Minyoung Kim; Soonhoi Ha,Papers,,lctes2001.txt
+5,2001,paper,Power-Aware Design Synthesis Techniques for Distributed Real-Time Systems,Dong-In Kang; Stephen P. Crago; Jinwoo Suh,Papers,,lctes2001.txt
+5,2001,paper,Combining Global Code and Data Compaction,Bjorn De Sutter; Bruno De Bus; Koen De Bosschere; Saumya K. Debray,Papers,,lctes2001.txt
+5,2001,paper,Register Allocation for Banked Register File,Jinpyo Park; Je-Hyung Lee; Soo-Mook Moon,Papers,,lctes2001.txt
+5,2001,paper,Loop Transformations for Architectures with Partitioned Register Banks,Xianglong Huang; Steve Carr; Philip H. Sweany,Papers,,lctes2001.txt
+5,2001,paper,ENSEMBLE: A Communication Layer for Embedded Multi-Processor Systems,Sidney Cadot; Frits Kuijlman; Koen Langendoen; Kees van Reeuwijk; Henk J. Sips,Papers,,lctes2001.txt
+5,2001,paper,Embedded Control Systems Development with Giotto,Thomas A. Henzinger; Benjamin Horowitz; Christoph M. Kirsch,Papers,,lctes2001.txt
+5,2001,paper,A Tool for Simulation and Fast Prototyping of Embedded Control Systems,Luigi Palopoli; Giuseppe Lipari; Luca Abeni; Marco Di Natale; Paolo Ancilotti; Fabio Conticelli,Papers,,lctes2001.txt
+5,2001,paper,MILAN: A Model Based Integrated Simulation Framework for Desgin of Embedded Suystems,Amol Bakshi; Viktor K. Prasanna; Ákos Lédeczi,Papers,,lctes2001.txt
+5,2001,paper,Parametric Timing Analysis,Emilio Vivancos; Christopher A. Healy; Frank Mueller; David B. Whalley,Papers,,lctes2001.txt
+5,2001,paper,Interval-Based Analysis of Software Processes,Dirk Ziegenbein; Fabian Wolf; Kai Richter; Marek Jersak; Rolf Ernst,Papers,,lctes2001.txt
+5,2001,paper,Automatic Accurate Live Memory Analysis for Garbage-Collected Languages,Leena Unnikrishnan; Scott D. Stoller; Yanhong A. Liu,Papers,,lctes2001.txt
+5,2001,paper,Generating Decision Trees for Decoding Binaries,Henrik Theiling,Papers,,lctes2001.txt
+5,2001,paper,Dealing with Hardware in Embedded Software: A General Framework Based on the Devil Language,Fabrice Mérillon; Gilles Muller,Papers,,lctes2001.txt
+5,2001,paper,Morphable Cache Architectures: Potential Benefits,Ismail Kadayif; Mahmut T. Kandemir; Narayanan Vijaykrishnan; Mary Jane Irwin; J. Ramanujam,Papers,,lctes2001.txt
+5,2001,paper,Software Pipelining Irregular Loops on the TMS320C6000 VLIW DSP Architecture,Elana D. Granston; Eric Stotzer; Joe Zbiciak,Papers,,lctes2001.txt
+5,2001,paper,ILP-based Instruction Scheduling for IA-64,Daniel Kästner; Sebastian Winkel,Papers,,lctes2001.txt
+5,2001,paper,C Compiler Design for an Industrial Network Processor,Jens Wagner; Rainer Leupers,Papers,,lctes2001.txt
+5,2001,paper,A Dynamic Programming Approach to Optimal Integrated Code Generation,Christoph W. Keßler; Andrzej Bednarski,Papers,,lctes2001.txt
+6,2002,session,Organizers,,,,lctes2002.txt
+6,2002,talk,Organizing committee,Peter Marwedel (organizer); Srinivas Devadas (organizer),Organizers,,lctes2002.txt
+6,2002,session,Papers,,,,lctes2002.txt
+6,2002,paper,Systems-on-chip needs for embedded software development: an industrial perspective,Philippe Magarshack,Papers,,lctes2002.txt
+6,2002,paper,Energy-conscious compilation based on voltage scaling,Hendra Saputra; Mahmut T. Kandemir; Narayanan Vijaykrishnan; Mary Jane Irwin; Jie S. Hu; Chung-Hsing Hsu; Ulrich Kremer,Papers,,lctes2002.txt
+6,2002,paper,Fractional rate dataflow model and efficient code synthesis for multimedia applications,Hyunok Oh; Soonhoi Ha,Papers,,lctes2002.txt
+6,2002,paper,Rapid design space exploration of heterogeneous embedded systems using symbolic search and multi-granular simulation,Sumit Mohanty; Viktor K. Prasanna; Sandeep Neema; James R. Davis,Papers,,lctes2002.txt
+6,2002,paper,Design space optimization of embedded memory systems via data remapping,Krishna V. Palem; Rodric M. Rabbah; Vincent John Mooney III; Pinar Korkmaz; Kiran Puttaswamy,Papers,,lctes2002.txt
+6,2002,paper,Footprint and feature management using aspect-oriented programming techniques,Frank Hunleth; Ron Cytron,Papers,,lctes2002.txt
+6,2002,paper,Generic control flow reconstruction from assembly code,Daniel Kästner; Stephan Wilhelm,Papers,,lctes2002.txt
+6,2002,paper,Profile guided selection of ARM and thumb instructions,Arvind Krishnaswamy; Rajiv Gupta,Papers,,lctes2002.txt
+6,2002,paper,Standardization approach of ITRON debugging interface specification and evaluation of its adaptability,Takayuki Wakabayashi; Hiroaki Takada,Papers,,lctes2002.txt
+6,2002,paper,On systematic design of globally consistent executable assertions in embedded software,Arshad Jhumka; Martin Hiller; Vilgot Claesson; Neeraj Suri,Papers,,lctes2002.txt
+6,2002,paper,Automatic formal verification for scheduled VLIW code,Xiushan Feng; Alan J. Hu,Papers,,lctes2002.txt
+6,2002,paper,DSPs: why don't they just go away!,Gerhard P. Fettweis,Papers,,lctes2002.txt
+6,2002,paper,Energy aware compilation for DSPs with SIMD instructions,Markus Lorenz; Lars Wehmeyer; Thorsten Dräger,Papers,,lctes2002.txt
+6,2002,paper,Optimal integrated code generation for clustered VLIW architectures,Christoph W. Keßler; Andrzej Bednarski,Papers,,lctes2002.txt
+6,2002,paper,Loop fusion for clustered VLIW architectures,Yi Qian; Steve Carr; Philip H. Sweany,Papers,,lctes2002.txt
+6,2002,paper,Compiling with code-size constraints,Mayur Naik; Jens Palsberg,Papers,,lctes2002.txt
+6,2002,paper,Efficient register and memory assignment for non-orthogonal architectures via graph coloring and MST algorithms,Jeonghun Cho; Yunheung Paek; David B. Whalley,Papers,,lctes2002.txt
+6,2002,paper,Register allocation for irregular architectures,Bernhard Scholz; Erik Eckstein,Papers,,lctes2002.txt
+6,2002,paper,Inter-task register-allocation for static operating systems,Volker Barthelmann,Papers,,lctes2002.txt
+6,2002,paper,VISTA: a system for interactive code improvement,Wankang Zhao; Baosheng Cai; David B. Whalley; Mark W. Bailey; Robert van Engelen; Xin Yuan; Jason Hiser; Jack W. Davidson; Kyle A. Gallivan; Douglas L. Jones,Papers,,lctes2002.txt
+6,2002,paper,Compiler-directed cache polymorphism,Jie S. Hu; Mahmut T. Kandemir; Narayanan Vijaykrishnan; Mary Jane Irwin; Hendra Saputra; Wei Zhang,Papers,,lctes2002.txt
+6,2002,paper,"Quick piping: a fast, high-level model for describing processor pipelines",Christopher W. Milner; Jack W. Davidson,Papers,,lctes2002.txt
+6,2002,paper,Application specific compiler/architecture codesign: a case study,Oliver Wahlen; Tilman Glökler; Achim Nohl; Andreas Hoffmann; Rainer Leupers; Heinrich Meyr,Papers,,lctes2002.txt
+6,2002,paper,When to use a compilation service?,Jeffrey Palm; Han Bok Lee; Amer Diwan; J. Eliot B. Moss,Papers,,lctes2002.txt
+6,2002,paper,Proxy compilation of dynamically loaded Java classes with MoJo,Matt Newsome; Des Watson,Papers,,lctes2002.txt
+6,2002,paper,Energy-conserving feedback EDF scheduling for embedded systems with real-time constraints,Ajay Dudani; Frank Mueller; Yifan Zhu,Papers,,lctes2002.txt
+6,2002,paper,Perfecting preemption threshold scheduling for object-oriented real-time system design: from the perspective of real-time synchronization,Saehwa Kim; Seongsoo Hong; Tae-Hyung Kim,Papers,,lctes2002.txt
+7,2003,session,Organizers,,,,lctes2003.txt
+7,2003,talk,Organizing committee,Frank Mueller (organizer); Ulrich Kremer (organizer),Organizers,,lctes2003.txt
+7,2003,session,Papers,,,,lctes2003.txt
+7,2003,paper,Predicting the impact of optimizations for embedded systems,Min Zhao; Bruce R. Childers; Mary Lou Soffa,Papers,,lctes2003.txt
+7,2003,paper,Finding effective optimization phase sequences,Prasad A. Kulkarni; Wankang Zhao; Hwashin Moon; Kyunghwan Cho; David B. Whalley; Jack W. Davidson; Mark W. Bailey; Yunheung Paek; Kyle A. Gallivan,Papers,,lctes2003.txt
+7,2003,paper,Advanced copy propagation for arrays,Peter Vanbroekhoven; Henk Corporaal; Francky Catthoor,Papers,,lctes2003.txt
+7,2003,paper,A java virtual machine architecture for very small devices,Nik Shaylor; Douglas N. Simon; William R. Bush,Papers,,lctes2003.txt
+7,2003,paper,Compiling java for low-end embedded systems,Ulrik Pagh Schultz; Kim Burgaard; Flemming Gram Christensen; Jørgen Lindskov Knudsen,Papers,,lctes2003.txt
+7,2003,paper,Efficient memory-reference checks for real-time java,Angelo Corsaro; Ron Cytron,Papers,,lctes2003.txt
+7,2003,paper,Data size optimizations for java programs,C. Scott Ananian; Martin C. Rinard,Papers,,lctes2003.txt
+7,2003,paper,Memory safety without runtime checks or garbage collection,Dinakar Dhurjati; Sumant Kowshik; Vikram S. Adve; Chris Lattner,Papers,,lctes2003.txt
+7,2003,paper,"Controlling fragmentation and space consumption in the metronome, a real-time garbage collector for Java",David F. Bacon; Perry Cheng; V. T. Rajan,Papers,,lctes2003.txt
+7,2003,paper,Time-triggered garbage collection: robust and adaptive real-time GC scheduling for embedded systems,Sven Gestegard Robertz; Roger Henriksson,Papers,,lctes2003.txt
+7,2003,paper,Phased scheduling of stream programs,Michal Karczmarek; William Thies; Saman P. Amarasinghe,Papers,,lctes2003.txt
+7,2003,paper,Schedulability-driven frame packing for multi-cluster distributed embedded systems,Paul Pop; Petru Eles; Zebo Peng,Papers,,lctes2003.txt
+7,2003,paper,Robustness analysis of avionics embedded systems,Yamine Aït Ameur; Gérard Bel; Frédéric Boniol; S. Pairault; Virginie Wiels,Papers,,lctes2003.txt
+7,2003,paper,Time weaver: a software-through-models framework for embedded real-time systems,Dionisio de Niz; Raj Rajkumar,Papers,,lctes2003.txt
+7,2003,paper,Transport layer abstraction in event channels for embedded systems,Ravi Pratap; Ron Cytron; David C. Sharp; Edward Pla,Papers,,lctes2003.txt
+7,2003,paper,From simulink to SCADE/lustre to TTA: a layered approach for distributed embedded applications,Paul Caspi; Adrian Curic; Aude Maignan; Christos Sofronis; Stavros Tripakis; Peter Niebert,Papers,,lctes2003.txt
+7,2003,paper,On efficient program synthesis from statecharts,Andrzej Wasowski,Papers,,lctes2003.txt
+7,2003,paper,Generating embedded software from hierarchical hybrid models,Rajeev Alur; Franjo Ivancic; Jesung Kim; Insup Lee; Oleg Sokolsky,Papers,,lctes2003.txt
+7,2003,paper,An algorithm for mapping loops onto coarse-grained reconfigurable architectures,Jongeun Lee; Kiyoung Choi; Nikil D. Dutt,Papers,,lctes2003.txt
+7,2003,paper,Profiling tools for hardware/software partitioning of embedded applications,Dinesh C. Suresh; Walid A. Najjar; Frank Vahid; Jason R. Villarreal; Greg Stitt,Papers,,lctes2003.txt
+7,2003,paper,A graph covering algorithm for a coarse grain reconfigurable system,Yuanqing Guo; Gerard J. M. Smit; Hajo Broersma; Paul M. Heysters,Papers,,lctes2003.txt
+7,2003,paper,Tamper-resistant whole program partitioning,Tao Zhang; Santosh Pande; Antonio Valverde Garcia,Papers,,lctes2003.txt
+7,2003,paper,Storage assignment optimizations through variable coalescence for embedded processors,Xiaotong Zhuang; ChokSheak Lau; Santosh Pande,Papers,,lctes2003.txt
+7,2003,paper,A DISE implementation of dynamic code decompression,Marc L. Corliss; E. Christopher Lewis; Amir Roth,Papers,,lctes2003.txt
+7,2003,paper,On the side-effects of code abstraction,Bjorn De Sutter; Hans Vandierendonck; Bruno De Bus; Koen De Bosschere,Papers,,lctes2003.txt
+7,2003,paper,Enhancing the performance of 16-bit code using augmenting instructions,Arvind Krishnaswamy; Rajiv Gupta,Papers,,lctes2003.txt
+7,2003,paper,Energy-balanced task allocation for collaborative processing in networked embedded systems,Yang Yu; Viktor K. Prasanna,Papers,,lctes2003.txt
+7,2003,paper,Adapting instruction level parallelism for optimizing leakage in VLIW architectures,Hyun Suk Kim; Narayanan Vijaykrishnan; Mahmut T. Kandemir; Mary Jane Irwin,Papers,,lctes2003.txt
+7,2003,paper,Energy management for real-time embedded applications with compiler support,Nevine AbouGhazaleh; Bruce R. Childers; Daniel Mossé; Rami G. Melhem; Matthew Craven,Papers,,lctes2003.txt
+8,2004,session,Organizers,,,,lctes2004.txt
+8,2004,talk,Organizing committee,David B. Whalley (organizer); Ron Cytron (organizer),Organizers,,lctes2004.txt
+8,2004,session,Papers,,,,lctes2004.txt
+8,2004,paper,GraalBench: a 3D graphics benchmark suite for mobile phones,Iosif Antochi; Ben H. H. Juurlink; Stamatis Vassiliadis; Petri Liuha,Papers,,lctes2004.txt
+8,2004,paper,Modeling and simulating electronic textile applications,Thomas Martin; Mark T. Jones; Joshua Nathaniel Edmison; Tanwir Sheikh; Zahi Nakad,Papers,,lctes2004.txt
+8,2004,paper,Spinach: a liberty-based simulator for programmable network interface architectures,Paul Willmann; Michael Brogioli; Vijay S. Pai,Papers,,lctes2004.txt
+8,2004,paper,NDL: a domain-specific language for device drivers,Christopher L. Conway; Stephen A. Edwards,Papers,,lctes2004.txt
+8,2004,paper,Asynchronous software thread integration for efficient software,Nagendra J. Kumar; Siddhartha Shivshankar; Alexander G. Dean,Papers,,lctes2004.txt
+8,2004,paper,A formal concurrency model based architecture description language for synthesis of software development tools,Wei Qin; Subramanian Rajagopalan; Sharad Malik,Papers,,lctes2004.txt
+8,2004,paper,Procrastination scheduling in fixed priority real-time systems,Ravindra Jejurikar; Rajesh K. Gupta,Papers,,lctes2004.txt
+8,2004,paper,Power-efficient prefetching via bit-differential offset assignment on embedded processors,Xiaotong Zhuang; Santosh Pande,Papers,,lctes2004.txt
+8,2004,paper,Speculative software management of datapath-width for energy optimization,Gilles Pokam; Olivier Rochecouste; André Seznec; François Bodin,Papers,,lctes2004.txt
+8,2004,paper,Dynamic voltage scaling for real-time multi-task scheduling using buffers,Chaeseok Im; Soonhoi Ha,Papers,,lctes2004.txt
+8,2004,paper,A trace-based binary compilation framework for energy-aware computing,Lian Li; Jingling Xue,Papers,,lctes2004.txt
+8,2004,paper,ESys.Net: a new solution for embedded systems modeling and simulation,James Lapalme; El Mostapha Aboulhamid; Gabriela Nicolescu; Luc Charest; François R. Boyer; J. P. David; Guy Bois,Papers,,lctes2004.txt
+8,2004,paper,XTREM: a power simulator for the Intel XScale® core,Gilberto Contreras; Margaret Martonosi; Jinzhan Peng; Roy Ju; Guei-Yuan Lueh,Papers,,lctes2004.txt
+8,2004,paper,Feedback driven instruction-set extension,Uwe Kastens; Dinh Khoi Le; Adrian Slowik; Michael Thies,Papers,,lctes2004.txt
+8,2004,paper,Compositional static instruction cache simulation,Kaustubh Patil; Kiran Seth; Frank Mueller,Papers,,lctes2004.txt
+8,2004,paper,Measuring the cache interference cost in preemptive real-time systems,Johan Stärner; Lars Asplund,Papers,,lctes2004.txt
+8,2004,paper,Adaptive code unloading for resource-constrained JVMs,Lingli Zhang; Chandra Krintz,Papers,,lctes2004.txt
+8,2004,paper,Advanced control flow in Java card programming,Peng Li; Steve Zdancewic,Papers,,lctes2004.txt
+8,2004,paper,Generating fast code from concurrent program dependence graphs,Jia Zeng; Cristian Soviani; Stephen A. Edwards,Papers,,lctes2004.txt
+8,2004,paper,EMBARC: an efficient memory bank assignment algorithm for retargetable compilers,Jason Hiser; Jack W. Davidson,Papers,,lctes2004.txt
+8,2004,paper,Hardware-managed register allocation for embedded processors,Xiaotong Zhuang; Tao Zhang; Santosh Pande,Papers,,lctes2004.txt
+8,2004,paper,A retargetable register allocation framework for embedded processors,Jean-Marc Daveau; Thomas Thery; Thierry Lepley; Miguel Santana,Papers,,lctes2004.txt
+8,2004,paper,Link-time optimization of ARM binaries,Bruno De Bus; Bjorn De Sutter; Ludo Van Put; Dominique Chanet; Koen De Bosschere,Papers,,lctes2004.txt
+8,2004,paper,Optimizing for space and time usage with speculative partial redundancy elimination,Bernhard Scholz; R. Nigel Horspool; Jens Knoop,Papers,,lctes2004.txt
+8,2004,paper,Finding effective compilation sequences,L. Almagor; Keith D. Cooper; Alexander Grosul; Timothy J. Harvey; Steven W. Reeves; Devika Subramanian; Linda Torczon; Todd Waterman,Papers,,lctes2004.txt
+8,2004,paper,Code protection for resource-constrained embedded devices,Hendra Saputra; Guangyu Chen; Richard R. Brooks; Narayanan Vijaykrishnan; Mahmut T. Kandemir; Mary Jane Irwin,Papers,,lctes2004.txt
+8,2004,paper,Input data reuse in compiling window operations onto reconfigurable hardware,Zhi Guo; Betul Buyukkurt; Walid A. Najjar,Papers,,lctes2004.txt
+8,2004,paper,Flattening statecharts without explosions,Andrzej Wasowski,Papers,,lctes2004.txt
+9,2005,session,Organizers,,,,lctes2005.txt
+9,2005,talk,Organizing committee,Yunheung Paek (organizer); Rajiv Gupta (organizer),Organizers,,lctes2005.txt
+9,2005,session,Papers,,,,lctes2005.txt
+9,2005,paper,Energy-efficient policies for embedded clusters,Ruibin Xu; Dakai Zhu; Cosmin Rusu; Rami G. Melhem; Daniel Mossé,Papers,,lctes2005.txt
+9,2005,paper,Efficient application migration under compiler guidance,Kun Zhang; Santosh Pande,Papers,,lctes2005.txt
+9,2005,paper,Composable code generation for distributed giotto,Thomas A. Henzinger; Christoph M. Kirsch; Slobodan Matic,Papers,,lctes2005.txt
+9,2005,paper,Transparent distribution of real-time components based on logical execution time,Emilia Farcas; Claudiu Farcas; Wolfgang Pree; Josef Templ,Papers,,lctes2005.txt
+9,2005,paper,Software design patterns for TinyOS,David Gay; Philip Alexander Levis; David E. Culler,Papers,,lctes2005.txt
+9,2005,paper,Preventing interrupt overload,John Regehr; Usit Duongsaa,Papers,,lctes2005.txt
+9,2005,paper,Nonintrusive precision instrumentation of microcontroller software,Ben L. Titzer; Jens Palsberg,Papers,,lctes2005.txt
+9,2005,paper,ACME: adaptive compilation made efficient,Keith D. Cooper; Alexander Grosul; Timothy J. Harvey; Steven W. Reeves; Devika Subramanian; Linda Torczon; Todd Waterman,Papers,,lctes2005.txt
+9,2005,paper,Probabilistic source-level optimisation of embedded programs,Björn Franke; Michael F. P. O'Boyle; John Thomson; Grigori Fursin,Papers,,lctes2005.txt
+9,2005,paper,On the design of the local variable cache in a hardware translation-based java virtual machine,Hitoshi Oi,Papers,,lctes2005.txt
+9,2005,paper,System-wide compaction and specialization of the linux kernel,Dominique Chanet; Bjorn De Sutter; Bruno De Bus; Ludo Van Put; Koen De Bosschere,Papers,,lctes2005.txt
+9,2005,paper,A dictionary construction technique for code compression systems with echo instructions,Philip Brisk; Jamie Macbeth; Ani Nahapetian; Majid Sarrafzadeh,Papers,,lctes2005.txt
+9,2005,paper,Cache aware optimization of stream programs,Janis Sermulins; William Thies; Rodric M. Rabbah; Saman P. Amarasinghe,Papers,,lctes2005.txt
+9,2005,paper,Static strands: safely collapsing dependence chains for increasing embedded power efficiency,Peter G. Sassone; D. Scott Wills; Gabriel H. Loh,Papers,,lctes2005.txt
+9,2005,paper,Complementing software pipelining with software thread integration,Won So; Alexander G. Dean,Papers,,lctes2005.txt
+9,2005,paper,Generation of permutations for SIMD processors,Alexei Kudriavtsev; Peter M. Kogge,Papers,,lctes2005.txt
+9,2005,paper,Scalable precision cache analysis for preemptive scheduling,Jan Staschulat; Rolf Ernst,Papers,,lctes2005.txt
+9,2005,paper,A sample-based cache mapping scheme,Rong Xu; Zhiyuan Li,Papers,,lctes2005.txt
+9,2005,paper,WCRT analysis for a uniprocessor with a unified prioritized cache,Yudong Tan; Vincent John Mooney III,Papers,,lctes2005.txt
+9,2005,paper,Syncopation: generational real-time garbage collection in the metronome,David F. Bacon; Perry Cheng; David Grove; Martin T. Vechev,Papers,,lctes2005.txt
+9,2005,paper,Static determination of allocation rates to support real-time garbage collection,Tobias Mann; Morgan Deters; Rob LeGrand; Ron Cytron,Papers,,lctes2005.txt
+9,2005,paper,Feedback EDF scheduling exploiting hardware-assisted asynchronous dynamic voltage scaling,Yifan Zhu; Frank Mueller,Papers,,lctes2005.txt
+9,2005,paper,Compiling for memory emergency,Mahmut T. Kandemir; Guangyu Chen; Ismail Kadayif,Papers,,lctes2005.txt
+9,2005,paper,Upper bound for defragmenting buddy heaps,Delvin C. Defoe; Sharath R. Cholleti; Ron Cytron,Papers,,lctes2005.txt
+9,2005,paper,An energy efficient garbage collector for java embedded devices,Paul A. Griffin; Witawas Srisa-an; J. Morris Chang,Papers,,lctes2005.txt
+10,2006,session,Organizers,,,,lctes2006.txt
+10,2006,talk,Organizing committee,Mary Jane Irwin (organizer); Koen De Bosschere (organizer),Organizers,,lctes2006.txt
+10,2006,session,Papers,,,,lctes2006.txt
+10,2006,paper,"Embedded systems in the wild: ZebraNet software, hardware, and deployment experiences",Margaret Martonosi,Papers,,lctes2006.txt
+10,2006,paper,Feedback linking: optimizing object code layout for updates,Carl von Platen; Johan Eker,Papers,,lctes2006.txt
+10,2006,paper,Minimizing downtime in seamless migrations of mobile applications,Kun Zhang; Santosh Pande,Papers,,lctes2006.txt
+10,2006,paper,Storing a persistent transactional object heap on flash memory,Michal Spivak; Sivan Toledo,Papers,,lctes2006.txt
+10,2006,paper,Deriving abstract transfer functions for analyzing embedded software,John Regehr; Usit Duongsaa,Papers,,lctes2006.txt
+10,2006,paper,Pluggable abstract domains for analyzing embedded software,Nathan Cooprider; John Regehr,Papers,,lctes2006.txt
+10,2006,paper,Field-sensitive value analysis of embedded C programs with union types and pointer arithmetics,Antoine Miné,Papers,,lctes2006.txt
+10,2006,paper,Reducing the cost of conditional transfers of control by using comparison specifications,William C. Kreahling; Stephen Roderick Hines; David B. Whalley; Gary S. Tyson,Papers,,lctes2006.txt
+10,2006,paper,Effective thread management on network processors with compiler analysis,Xiaotong Zhuang; Santosh Pande,Papers,,lctes2006.txt
+10,2006,paper,In search of near-optimal optimization phase orderings,Prasad A. Kulkarni; David B. Whalley; Gary S. Tyson; Jack W. Davidson,Papers,,lctes2006.txt
+10,2006,paper,An EDF schedulability test for periodic tasks on reconfigurable hardware devices,Klaus Danne; Marco Platzner,Papers,,lctes2006.txt
+10,2006,paper,Faster WCET flow analysis by program slicing,Christer Sandberg; Andreas Ermedahl; Jan Gustafsson; Björn Lisper,Papers,,lctes2006.txt
+10,2006,paper,Synthesizing safe state machines from Esterel,Steffen Prochnow; Claus Traulsen; Reinhard von Hanxleden,Papers,,lctes2006.txt
+10,2006,paper,Efficient code generation from SHIM models,Stephen A. Edwards; Olivier Tardieu,Papers,,lctes2006.txt
+10,2006,paper,Generating optimized code from SCR specifications,Tom Rothamel; Yanhong A. Liu; Constance L. Heitmeyer; Elizabeth I. Leonard,Papers,,lctes2006.txt
+10,2006,paper,Effective compiler generation by architecture description,Stefan Farfeleder; Andreas Krall; Edwin Steiner; Florian Brandner,Papers,,lctes2006.txt
+10,2006,paper,Procrastination for leakage-aware rate-monotonic scheduling on a dynamic voltage scaling processor,Jian-Jia Chen; Tei-Wei Kuo,Papers,,lctes2006.txt
+10,2006,paper,Compiler-directed thermal management for VLIW functional units,Madhu Mutyam; Feihui Li; Narayanan Vijaykrishnan; Mahmut T. Kandemir; Mary Jane Irwin,Papers,,lctes2006.txt
+10,2006,paper,Bypass aware instruction scheduling for register file power reduction,Sanghyun Park; Aviral Shrivastava; Nikil D. Dutt; Alexandru Nicolau; Yunheung Paek; Eugene Earlie,Papers,,lctes2006.txt
+10,2006,paper,Area and delay estimation for FPGA implementation of coarse-grained reconfigurable architectures,Leipo Yan; Thambipillai Srikanthan; Niu Gang,Papers,,lctes2006.txt
+10,2006,paper,BOTS: a constraint-based component system for synthesizing scalable software systems,Raju Pandey; Jeffrey Wu,Papers,,lctes2006.txt
+10,2006,paper,Optimizing compiler for shared-memory multiple SIMD architecture,Weihua Zhang; Xinglong Qian; Ye Wang; Binyu Zang; Chuanqi Zhu,Papers,,lctes2006.txt
+11,2007,session,Organizers,,,,lctes2007.txt
+11,2007,talk,Organizing committee,Santosh Pande (organizer); Zhiyuan Li (organizer),Organizers,,lctes2007.txt
+11,2007,session,Papers,,,,lctes2007.txt
+11,2007,paper,A type system for preventing data races and deadlocks in the java virtual machine language: 1,Pratibha Permandla; Michael Roberson; Chandrasekhar Boyapati,Papers,,lctes2007.txt
+11,2007,paper,Automated fault localization with statistically suspicious program states,Tai-Yi Huang; Pin-Chuan Chou; Cheng-Han Tsai; Hsin-An Chen,Papers,,lctes2007.txt
+11,2007,paper,Frequency-aware energy optimization for real-time periodic and aperiodic tasks,Xiliang Zhong; Cheng-Zhong Xu,Papers,,lctes2007.txt
+11,2007,paper,DVSleak: combining leakage reduction and voltage scaling in feedback EDF scheduling,Yifan Zhu; Frank Mueller,Papers,,lctes2007.txt
+11,2007,paper,Integrated CPU and l2 cache voltage scaling using machine learning,Nevine AbouGhazaleh; Alexandre Peixoto Ferreira; Cosmin Rusu; Ruibin Xu; Frank Liberato; Bruce R. Childers; Daniel Mossé; Rami G. Melhem,Papers,,lctes2007.txt
+11,2007,paper,Java takes flight: time-portable real-time programming with exotasks,Joshua S. Auerbach; David F. Bacon; Daniel T. Iercan; Christoph M. Kirsch; V. T. Rajan; Harald Röck; Rainer Trummer,Papers,,lctes2007.txt
+11,2007,paper,Java client ahead-of-time compiler for embedded systems,SungHyun Hong; Jin-Chul Kim; Jin Woo Shin; Soo-Mook Moon; Hyeong-Seok Oh; Jaemok Lee; Hyung-Kyu Choi,Papers,,lctes2007.txt
+11,2007,paper,Bee+Cl@k: an implementation of lattice-based array contraction in the source-to-source translator rose,Christophe Alias; Fabrice Baray; Alain Darte,Papers,,lctes2007.txt
+11,2007,paper,Combining source-to-source transformations and processor instruction set extensions for the automated design-space exploration of embedded systems,Richard Vincent Bennett; Alastair Colin Murray; Björn Franke; Nigel P. Topham,Papers,,lctes2007.txt
+11,2007,paper,Optimistic coalescing for heterogeneous register architectures,Minwook Ahn; Jooyeon Lee; Yunheung Paek,Papers,,lctes2007.txt
+11,2007,paper,On the complexity of spill everywhere under SSA form,Florent Bouchez; Alain Darte; Fabrice Rastello,Papers,,lctes2007.txt
+11,2007,paper,Tetris: a new register pressure control technique for VLIW processors,Weifeng Xu; Russell Tessier,Papers,,lctes2007.txt
+11,2007,paper,Hierarchical real-time garbage collection,Filip Pizlo; Antony L. Hosking; Jan Vitek,Papers,,lctes2007.txt
+11,2007,paper,Issues and challenges in compiling for the CBEA,Kathryn M. O'Brien,Papers,,lctes2007.txt
+11,2007,paper,Safe worst-case execution time analysis by abstract interpretation of executable code,Daniel Kästner,Papers,,lctes2007.txt
+11,2007,paper,"Enabling seamless mobility: an enablers, experiences and tools perspective",Jonathan Engelsma,Papers,,lctes2007.txt
+11,2007,paper,Joint throughput and energy optimization for pipelined execution of embedded streaming applications,Po-Kuan Huang; Matin Hashemi; Soheil Ghiasi,Papers,,lctes2007.txt
+11,2007,paper,Interface synthesis for heterogeneous multi-core systems from transaction level models,Hansu Cho; Samar Abdi; Daniel Gajski,Papers,,lctes2007.txt
+11,2007,paper,Automatic generation of embedded communication SW for heterogeneous MPSoC platforms,Ines Viskic; Samar Abdi; Daniel Gajski,Papers,,lctes2007.txt
+11,2007,paper,Enabling compiler flow for embedded VLIW DSP processors with distributed register files,Chung-Kai Chen; Ling-Hua Tseng; Shih-Chang Chen; Young-Jia Lin; Yi-Ping You; Chia-Han Lu; Jenq Kuen Lee,Papers,,lctes2007.txt
+11,2007,paper,Analyzing the real-time behaviour of deeply embedded event driven systems,Karsten Walther; René Herzog; Jörg Nolte,Papers,,lctes2007.txt
+11,2007,paper,Generalizing parametric timing analysis,Joel Coffman; Christopher A. Healy; Frank Mueller; David B. Whalley,Papers,,lctes2007.txt
+11,2007,paper,Compiler-directed application mapping for NoC based chip multiprocessors,Guangyu Chen; Feihui Li; Mahmut T. Kandemir,Papers,,lctes2007.txt
+11,2007,paper,Stream execution on wide-issue clustered VLIW architectures,Shan Yan; Bill Lin,Papers,,lctes2007.txt
+11,2007,paper,Code and data partitioning for fine-grain parallelism,Michael L. Chu; Scott A. Mahlke,Papers,,lctes2007.txt
+11,2007,paper,Addressing instruction fetch bottlenecks by using an instruction register file,Stephen Roderick Hines; Gary S. Tyson; David B. Whalley,Papers,,lctes2007.txt
+11,2007,paper,WCET analysis of instruction caches with prefetching,Jun Yan; Wei Zhang,Papers,,lctes2007.txt
+11,2007,paper,External memory page remapping for embedded multimedia systems,Ke Ning; David R. Kaeli,Papers,,lctes2007.txt
+11,2007,paper,Dynamic data scratchpad memory management for a memory subsystem with an MMU,Hyungmin Cho; Bernhard Egger; Jaejin Lee; Heonshik Shin,Papers,,lctes2007.txt
+11,2007,paper,Scratchpad allocation for data aggregates in superperfect graphs,Lian Li; Quan Hoang Nguyen; Jingling Xue,Papers,,lctes2007.txt
+11,2007,paper,SWL: a search-while-load demand paging scheme with NAND flash memory,Jihyun In; Ilhoon Shin; Hyojun Kim,Papers,,lctes2007.txt
+11,2007,paper,Optimizing software cache performance of packet processing applications,Qin Wang; Junpu Chen; Weihua Zhang; Min Yang; Binyu Zang,Papers,,lctes2007.txt
+11,2007,paper,Compiler-managed partitioned data caches for low power,Rajiv A. Ravindran; Michael L. Chu; Scott A. Mahlke,Papers,,lctes2007.txt
+12,2008,session,Organizers,,,,lctes2008.txt
+12,2008,talk,Organizing committee,Krisztián Flautner (organizer); John Regehr (organizer),Organizers,,lctes2008.txt
+12,2008,session,Papers,,,,lctes2008.txt
+12,2008,paper,Flexible task graphs: a unified restricted thread programming model for java,Joshua S. Auerbach; David F. Bacon; Rachid Guerraoui; Jesper Honig Spring; Jan Vitek,Papers,,lctes2008.txt
+12,2008,paper,Enhanced hot spot detection heuristics for embedded java just-in-time compilers,Seong-Won Lee; Soo-Mook Moon; Seong-Moo Kim,Papers,,lctes2008.txt
+12,2008,paper,Impact of JVM superoperators on energy consumption in resource-constrained embedded systems,Carmen Badea; Alexandru Nicolau; Alexander V. Veidenbaum,Papers,,lctes2008.txt
+12,2008,paper,Generalized instruction selection using SSA-graphs,Dietmar Ebner; Florian Brandner; Bernhard Scholz; Andreas Krall; Peter Wiedermann; Albrecht Kadlec,Papers,,lctes2008.txt
+12,2008,paper,Compiler driven data layout optimization for regular/irregular array access patterns,Doosan Cho; Sudeep Pasricha; Ilya Issenin; Nikil D. Dutt; Yunheung Paek; SunJun Ko,Papers,,lctes2008.txt
+12,2008,paper,Relative competitive analysis of cache replacement policies,Jan Reineke; Daniel Grund,Papers,,lctes2008.txt
+12,2008,paper,Robust and sustainable schedulability analysis of embedded software,Madhukar Anand; Insup Lee,Papers,,lctes2008.txt
+12,2008,paper,Improving performance and reducing energy-delay with adaptive resource resizing for out-of-order embedded processors,Houman Homayoun; Sudeep Pasricha; Mohammad A. Makhzan; Alexander V. Veidenbaum,Papers,,lctes2008.txt
+12,2008,paper,A domain specific interconnect for reconfigurable computing,Sanjay V. Rajopadhye; Gautam Gupta; Lakshminarayanan Renganarayanan,Papers,,lctes2008.txt
+12,2008,paper,FaCSim: a fast and cycle-accurate architecture simulator for embedded systems,Jaejin Lee; Junghyun Kim; Choonki Jang; Seungkyun Kim; Bernhard Egger; Kwangsub Kim; Sangyong Han,Papers,,lctes2008.txt
+12,2008,paper,A type system for the automatic distribution of higher-order synchronous dataflow programs,Gwenaël Delaval; Alain Girault; Marc Pouzet,Papers,,lctes2008.txt
+12,2008,paper,EventScript: an event-processing language based on regular expressions with actions,Norman H. Cohen; Karl Trygve Kalleberg,Papers,,lctes2008.txt
+12,2008,paper,Clock-directed modular code generation for synchronous data-flow languages,Dariusz Biernacki; Jean-Louis Colaço; Grégoire Hamon; Marc Pouzet,Papers,,lctes2008.txt
+12,2008,paper,Design and evaluation of a compiler for embedded stream programs,Ryan Newton; Lewis Girod; Michael B. Craig; Samuel Madden; J. Gregory Morrisett,Papers,,lctes2008.txt
+12,2008,paper,Post-pass periodic register allocation to minimise loop unrolling degree,Mounira Bachir; Sid Ahmed Ali Touati; Albert Cohen,Papers,,lctes2008.txt
+12,2008,paper,Placement-and-routing-based register allocation for coarse-grained reconfigurable arrays,Bjorn De Sutter; Paul Coene; Tom Vander Aa; Bingfeng Mei,Papers,,lctes2008.txt
+12,2008,paper,Optimizing scientific application loops on stream processors,Li Wang; Xuejun Yang; Jingling Xue; Yu Deng; Xiaobo Yan; Tao Tang; Quan Hoang Nguyen,Papers,,lctes2008.txt
+13,2009,session,Organizers,,,,lctes2009.txt
+13,2009,talk,Organizing committee,Christoph M. Kirsch (organizer); Mahmut T. Kandemir (organizer),Organizers,,lctes2009.txt
+13,2009,session,Papers,,,,lctes2009.txt
+13,2009,paper,Modulo scheduling without overlapped lifetimes,Eric Stotzer; Ernst L. Leiss,Papers,,lctes2009.txt
+13,2009,paper,Synchronous objects with scheduling policies: introducing safe shared memory in lustre,Paul Caspi; Jean-Louis Colaço; Léonard Gérard; Marc Pouzet; Pascal Raymond,Papers,,lctes2009.txt
+13,2009,paper,Recurrence cycle aware modulo scheduling for coarse-grained reconfigurable architectures,Taewook Oh; Bernhard Egger; Hyunchul Park; Scott A. Mahlke,Papers,,lctes2009.txt
+13,2009,paper,PTIDES on flexible task graph: real-time embedded systembuilding from theory to practice,Jia Zou; Joshua S. Auerbach; David F. Bacon; Edward A. Lee,Papers,,lctes2009.txt
+13,2009,paper,A compiler optimization to reduce soft errors in register files,Jongeun Lee; Aviral Shrivastava,Papers,,lctes2009.txt
+13,2009,paper,Raced profiles: efficient selection of competing compiler optimizations,Hugh Leather; Michael F. P. O'Boyle; Bruce Worton,Papers,,lctes2009.txt
+13,2009,paper,Eliminating the call stack to save RAM,Xuejun Yang; Nathan Cooprider; John Regehr,Papers,,lctes2009.txt
+13,2009,paper,Live-range unsplitting for faster optimal coalescing,Sandrine Blazy; Benoît Robillard,Papers,,lctes2009.txt
+13,2009,paper,Push-assisted migration of real-time tasks in multi-core processors,Abhik Sarkar; Frank Mueller; Harini Ramaprasad; Sibin Mohan,Papers,,lctes2009.txt
+13,2009,paper,Software transactional memory for multicore embedded systems,Jennifer Mankin; David R. Kaeli; John Ardini,Papers,,lctes2009.txt
+13,2009,paper,Synergistic execution of stream programs on multicores with accelerators,Abhishek Udupa; R. Govindarajan; Matthew J. Thazhuthaveetil,Papers,,lctes2009.txt
+13,2009,paper,Towards device emulation code generation,Thomas Heinz; Reinhard Wilhelm,Papers,,lctes2009.txt
+13,2009,paper,Guaranteeing instruction fetch behavior with a lookahead instruction fetch engine (LIFE),Stephen Roderick Hines; Yuval Peress; Peter Gavin; David B. Whalley; Gary S. Tyson,Papers,,lctes2009.txt
+13,2009,paper,Debugging FPGA-based packet processing systems through transaction-level communication-centric monitoring,Paul Edward McKechnie; Michaela Blott; Wim Vanderbauwhede,Papers,,lctes2009.txt
+13,2009,paper,Tracing interrupts in embedded software,Giovani Gracioli; Sebastian Fischmeister,Papers,,lctes2009.txt
+13,2009,paper,Addressing the challenges of DBT for the ARM architecture,Ryan W. Moore; José Baiocchi; Bruce R. Childers; Jack W. Davidson; Jason Hiser,Papers,,lctes2009.txt
+13,2009,paper,Integrating hardware and software information flow analyses,Colin J. Fidge; Diane Corney,Papers,,lctes2009.txt
+13,2009,paper,Specification and verification of time requirements with CCSL and Esterel,Charles André; Frédéric Mallet,Papers,,lctes2009.txt
+14,2010,session,Organizers,,,,lctes2010.txt
+14,2010,talk,Organizing committee,Jaejin Lee (organizer); Bruce R. Childers (organizer),Organizers,,lctes2010.txt
+14,2010,session,Papers,,,,lctes2010.txt
+14,2010,paper,Analysis and approximation for bank selection instruction minimization on partitioned memory architecture,Minming Li; Chun Jason Xue; Tiantian Liu; Yingchao Zhao,Papers,,lctes2010.txt
+14,2010,paper,Versatile system-level memory-aware platform description approach for embedded MPSoCs,Robert Pyka; Felipe Klein; Peter Marwedel; Stylianos Mamagkakis,Papers,,lctes2010.txt
+14,2010,paper,Operation and data mapping for CGRAs with multi-bank memory,Yongjoo Kim; Jongeun Lee; Aviral Shrivastava; Yunheung Paek,Papers,,lctes2010.txt
+14,2010,paper,Look into details: the benefits of fine-grain streaming buffer analysis,Mohammad H. Foroozannejad; Matin Hashemi; Trevor L. Hodges; Soheil Ghiasi,Papers,,lctes2010.txt
+14,2010,paper,Modeling structured event streams in system level performance analysis,Simon Perathoner; Tobias Rein; Lothar Thiele; Kai Lampka; Jonas Rox,Papers,,lctes2010.txt
+14,2010,paper,Translating concurrent action oriented specifications to synchronous guarded actions,Jens Brandt; Klaus Schneider; Sandeep K. Shukla,Papers,,lctes2010.txt
+14,2010,paper,Contracts for modular discrete controller synthesis,Gwenaël Delaval; Hervé Marchand; Éric Rutten,Papers,,lctes2010.txt
+14,2010,paper,Semi-automatic derivation of timing models for WCET analysis,Marc Schlickling; Markus Pister,Papers,,lctes2010.txt
+14,2010,paper,Design exploration and automatic generation of MPSoC platform TLMs from Kahn Process Network applications,Ines Viskic; Lochi Yu; Daniel Gajski,Papers,,lctes2010.txt
+14,2010,paper,Compiler directed network-on-chip reliability enhancement for chip multiprocessors,Ozcan Ozturk; Mahmut T. Kandemir; Mary Jane Irwin; Sri Hari Krishna Narayanan,Papers,,lctes2010.txt
+14,2010,paper,Improving both the performance benefits and speed of optimization phase sequence searches,Prasad A. Kulkarni; Michael R. Jantz; David B. Whalley,Papers,,lctes2010.txt
+14,2010,paper,An efficient code update scheme for DSP applications in mobile embedded systems,Weijia Li; Youtao Zhang,Papers,,lctes2010.txt
+14,2010,paper,"Elastic computing: a framework for transparent, portable, and adaptive multi-core heterogeneous computing",John Robert Wernsing; Greg Stitt,Papers,,lctes2010.txt
+14,2010,paper,Integrating safety analysis into the model-based development toolchain of automotive embedded systems,Matthias Biehl; De-Jiu Chen; Martin Törngren,Papers,,lctes2010.txt
+14,2010,paper,Sampling-based program execution monitoring,Sebastian Fischmeister; Yanmeng Ba,Papers,,lctes2010.txt
+14,2010,paper,Cache vulnerability equations for protecting data in embedded processor caches from soft errors,Aviral Shrivastava; Jongeun Lee; Reiley Jeyapaul,Papers,,lctes2010.txt
+14,2010,paper,Resilience analysis: tightening the CRPD bound for set-associative caches,Sebastian Altmeyer; Claire Maiza; Jan Reineke,Papers,,lctes2010.txt
+14,2010,paper,RNFTL: a reuse-aware NAND flash translation layer for flash memory,Yi Wang; Duo Liu; Meng Wang; Zhiwei Qin; Zili Shao; Yong Guan,Papers,,lctes2010.txt
+15,2011,session,Organizers,,,,lctes2011.txt
+15,2011,talk,Organizing committee,Jan Vitek (organizer); Bjorn De Sutter (organizer),Organizers,,lctes2011.txt
+15,2011,session,Papers,,,,lctes2011.txt
+15,2011,paper,Scheduling of stream-based real-time applications for heterogeneous systems,Bruno Virlet; Xing Zhou; Jean-Pierre Giacalone; Bob Kuhn; María Jesús Garzarán; David A. Padua,Papers,,lctes2011.txt
+15,2011,paper,Static bus schedule aware scratchpad allocation in multiprocessors,Sudipta Chattopadhyay; Abhik Roychoudhury,Papers,,lctes2011.txt
+15,2011,paper,Task-level analysis for a language with async/finish parallelism,Elvira Albert; Puri Arenas; Samir Genaim; Damiano Zanardini,Papers,,lctes2011.txt
+15,2011,paper,A low-cost wear-leveling algorithm for block-mapping solid-state disks,Li-Pin Chang; Li-Chun Huang,Papers,,lctes2011.txt
+15,2011,paper,An approach to improving the structure of error-handling code in the linux kernel,Suman Saha; Julia Lawall; Gilles Muller,Papers,,lctes2011.txt
+15,2011,paper,Targeting complex embedded architectures by combining the multicore communications API (mcapi) with compile-time virtualisation,Ian Gray; Neil C. Audsley,Papers,,lctes2011.txt
+15,2011,paper,Divide and recycle: types and compilation for a hybrid synchronous language,Albert Benveniste; Timothy Bourke; Benoît Caillaud; Marc Pouzet,Papers,,lctes2011.txt
+15,2011,paper,Static analysis of synchronous programs in signal for efficient design of multi-clocked embedded systems,Abdoulaye Gamatié; Laure Gonnord,Papers,,lctes2011.txt
+15,2011,paper,Synchronous programming of device drivers for global resource control in embedded operating systems,Nicolas Berthier; Florence Maraninchi; Laurent Mounier,Papers,,lctes2011.txt
+15,2011,paper,Dependence-based multi-level tracing and replay for wireless sensor networks debugging,Man Wang; Zhiyuan Li; Feng Li; Xiaobing Feng; Saurabh Bagchi; Yung-Hsiang Lu,Papers,,lctes2011.txt
+15,2011,paper,Lowering overhead in sampling-based execution monitoring and tracing,Johnson J. Thomas; Sebastian Fischmeister; Deepak Kumar,Papers,,lctes2011.txt
+15,2011,paper,Software debugging and testing using the abstract diagnosis theory,Samaneh Navabpour; Borzoo Bonakdarpour; Sebastian Fischmeister,Papers,,lctes2011.txt
+15,2011,paper,Cache persistence analysis: a novel approachtheory and practice,Christoph Cullmann,Papers,,lctes2011.txt
+15,2011,paper,Predictable task migration for locked caches in multi-core systems,Abhik Sarkar; Frank Mueller; Harini Ramaprasad,Papers,,lctes2011.txt
+15,2011,paper,Precise and efficient parametric path analysis,Ernst Althaus; Sebastian Altmeyer; Rouven Naujoks,Papers,,lctes2011.txt
+15,2011,paper,An instruction-scheduling-aware data partitioning technique for coarse-grained reconfigurable architectures,Choonki Jang; Jungwon Kim; Jaejin Lee; Hee-Seok Kim; Donghoon Yoo; Sukjin Kim; Hongseok Kim; Soojung Ryu,Papers,,lctes2011.txt
+15,2011,paper,Global productiveness propagation: a code optimization technique to speculatively prune useless narrow computations,Indu Bhagat; Enric Gibert; F. Jesús Sánchez; Antonio González,Papers,,lctes2011.txt
+16,2012,session,Organizers,,,,lctes2012.txt
+16,2012,talk,Organizing committee,Reinhard Wilhelm (organizer); Heiko Falk (organizer); Wang Yi (organizer),Organizers,,lctes2012.txt
+16,2012,session,Papers,,,,lctes2012.txt
+16,2012,paper,Rethinking Java call stack design for tiny embedded devices,Faisal Aslam; Ghufran Baig; Mubashir Adnan Qureshi; Zartash Afzal Uzmi; Luminous Fennell; Peter Thiemann; Christian Schindelhauer; Elmar Haussmann,Papers,,lctes2012.txt
+16,2012,paper,Lightweight generics in embedded systems through static analysis,Olivier Sallenave; Roland Ducournau,Papers,,lctes2012.txt
+16,2012,paper,Efficiently parallelizing instruction set simulation of embedded multi-core processors using region-based just-in-time dynamic binary translation,Stephen C. Kyle; Igor Böhm; Björn Franke; Hugh Leather; Nigel P. Topham,Papers,,lctes2012.txt
+16,2012,paper,WCET-aware re-scheduling register allocation for real-time embedded systems with clustered VLIW architecture,Yazhi Huang; Mengying Zhao; Chun Jason Xue,Papers,,lctes2012.txt
+16,2012,paper,WCET-aware data selection and allocation for scratchpad memory,Qing Wan; Hui Wu; Jingling Xue,Papers,,lctes2012.txt
+16,2012,paper,A modular memory optimization for synchronous data-flow languages: application to arrays in a lustre compiler,Léonard Gérard; Adrien Guatto; Cédric Pasteur; Marc Pouzet,Papers,,lctes2012.txt
+16,2012,paper,Mapping a data-flow programming model onto heterogeneous platforms,Alina Simion Sbîrlea; Yi Zou; Zoran Budimlic; Jason Cong; Vivek Sarkar,Papers,,lctes2012.txt
+16,2012,paper,FORMLESS: scalable utilization of embedded manycores in streaming applications,Matin Hashemi; Mohammad H. Foroozannejad; Soheil Ghiasi; Christoph Etzel,Papers,,lctes2012.txt
+16,2012,paper,Profile-guided deployment of stream programs on multicores,Sardar M. Farhad; Yousun Ko; Bernd Burgstaller; Bernhard Scholz,Papers,,lctes2012.txt
+16,2012,paper,Improving dynamic prediction accuracy through multi-level phase analysis,Zhenman Fang; Jiaxin Li; Weihua Zhang; Yi Li; Haibo Chen; Binyu Zang,Papers,,lctes2012.txt
+16,2012,paper,Efficient soft error protection for commodity embedded microprocessors using profile information,Daya Shanker Khudia; Griffin Wright; Scott A. Mahlke,Papers,,lctes2012.txt
+16,2012,paper,Compiler-assisted preferred caching for embedded systems with STT-RAM based hybrid cache,Qing'an Li; Mengying Zhao; Chun Jason Xue; Yanxiang He,Papers,,lctes2012.txt
+16,2012,paper,Smart design space sampling to predict Pareto-optimal solutions,Marcela Zuluaga; Andreas Krause; Peter A. Milder; Markus Püschel,Papers,,lctes2012.txt
+16,2012,paper,An operational semantics for Simulink's simulation engine,Olivier Bouissou; Alexandre Chapoutot,Papers,,lctes2012.txt
+16,2012,paper,Symbolic consistency checking of OpenMp parallel programs,Fang Yu; Shun-Ching Yang; Farn Wang; Guan-Cheng Chen; Che-Chang Chan,Papers,,lctes2012.txt
+16,2012,paper,"Creating portable, repeatable, realistic benchmarks for embedded systems and the challenges thereof",Shay Gal-On; Markus Levy,Papers,,lctes2012.txt
+17,2013,session,Organizers,,,,lctes2013.txt
+17,2013,talk,Organizing committee,Björn Franke (organizer); Jingling Xue (organizer),Organizers,,lctes2013.txt
+17,2013,session,Papers,,,,lctes2013.txt
+17,2013,paper,HW/SW co-designed acceleration of dynamic languages,Youfeng Wu,Papers,,lctes2013.txt
+17,2013,paper,Low cost control flow protection using abstract control signatures,Daya Shanker Khudia; Scott A. Mahlke,Papers,,lctes2013.txt
+17,2013,paper,Boosting efficiency of fault detection and recovery throughapplication-specific comparison and checkpointing,Hao Chen; Chengmo Yang,Papers,,lctes2013.txt
+17,2013,paper,A JVM for soft-error-prone embedded systems,Isabella Stilkerich; Michael Strotz; Christoph Erhardt; Martin Hoffmann; Daniel Lohmann; Fabian Scheler; Wolfgang Schröder-Preikschat,Papers,,lctes2013.txt
+17,2013,paper,Improving processor efficiency by statically pipelining instructions,Ian Finlayson; Brandon Davis; Peter Gavin; Gang-Ryung Uh; David B. Whalley; Magnus Själander; Gary S. Tyson,Papers,,lctes2013.txt
+17,2013,paper,LUCAS: latency-adaptive unified cluster assignment and instruction scheduling,Vasileios Porpodas; Marcelo Cintra,Papers,,lctes2013.txt
+17,2013,paper,Practical speculative parallelization of variable-length decompression algorithms,Hakbeom Jang; Channoh Kim; Jae W. Lee,Papers,,lctes2013.txt
+17,2013,paper,Program performance spectrum,Sudipta Chattopadhyay; Lee Kee Chong; Abhik Roychoudhury,Papers,,lctes2013.txt
+17,2013,paper,Non-intrusive program tracing and debugging of deployed embedded systems through side-channel analysis,Carlos Moreno; Sebastian Fischmeister; M. Anwar Hasan,Papers,,lctes2013.txt
+17,2013,paper,The role of C in the dark ages of multi-core,Marcel Beemster,Papers,,lctes2013.txt
+17,2013,paper,FTL2: a hybrid flash translation layer with logging for write reduction in flash memory,Tianzheng Wang; Duo Liu; Yi Wang; Zili Shao,Papers,,lctes2013.txt
+17,2013,paper,Compiler directed write-mode selection for high performance low power volatile PCM,Qing'an Li; Lei Jiang; Youtao Zhang; Yanxiang He; Chun Jason Xue,Papers,,lctes2013.txt
+17,2013,paper,BLog: block-level log-block management for NAND flash memorystorage systems,Yong Guan; Guohui Wang; Yi Wang; Renhai Chen; Zili Shao,Papers,,lctes2013.txt
+17,2013,paper,"A two-step optimization technique for functions placement, partitioning, and priority assignment in distributed systems",Asma Mehiaoui; Ernest Wozniak; Sara Tucci Piergiovanni; Chokri Mraidha; Marco Di Natale; Haibo Zeng; Jean-Philippe Babau; Laurent Lemarchand; Sébastien Gérard,Papers,,lctes2013.txt
+17,2013,paper,Buffer minimization in earliest-deadline first scheduling of dataflow graphs,Adnan Bouakaz; Jean-Pierre Talpin,Papers,,lctes2013.txt
+17,2013,paper,Automatic dataflow model extraction from modal real-time stream processing applications,Stefan J. Geuns; Joost P. H. M. Hausmans; Marco Jan Gerrit Bekooij,Papers,,lctes2013.txt
+17,2013,paper,Portable mapping of openMP to multicore embedded systems using MCA APIs,Cheng Wang; Sunita Chandrasekaran; Peng Sun; Barbara M. Chapman; Jim Holt,Papers,,lctes2013.txt
+17,2013,paper,Combined WCET analysis of bitcode and machine code using control-flow relation graphs,Benedikt Huber; Daniel Prokesch; Peter P. Puschner,Papers,,lctes2013.txt
+18,2014,session,Organizers,,,,lctes2014.txt
+18,2014,talk,Organizing committee,Youtao Zhang (organizer); Prasad A. Kulkarni (organizer),Organizers,,lctes2014.txt
+18,2014,session,Papers,,,,lctes2014.txt
+18,2014,paper,Energy efficient data access techniques,David B. Whalley,Papers,,lctes2014.txt
+18,2014,paper,Efficient code generation in a region-based dynamic binary translator,Tom Spink; Harry Wagstaff; Björn Franke; Nigel P. Topham,Papers,,lctes2014.txt
+18,2014,paper,CASM: optimized compilation of abstract state machines,Roland Lezuo; Philipp Paulweber; Andreas Krall,Papers,,lctes2014.txt
+18,2014,paper,Combinatorial spill code optimization and ultimate coalescing,Roberto Castañeda Lozano; Mats Carlsson; Gabriel Hjort Blindell; Christian Schulte,Papers,,lctes2014.txt
+18,2014,paper,Cache-related preemption delay analysis for FIFO caches,Clément Ballabriga; Lee Kee Chong; Abhik Roychoudhury,Papers,,lctes2014.txt
+18,2014,paper,How to compute worst-case execution time by optimization modulo theory and a clever encoding of program semantics,Julien Henry; Mihail Asavoae; David Monniaux; Claire Maiza,Papers,,lctes2014.txt
+18,2014,paper,WCET: aware dynamic instruction cache locking,Wenguang Zheng; Hui Wu,Papers,,lctes2014.txt
+18,2014,paper,Exploration of compiler optimization sequences using clustering-based selection,Luiz G. A. Martins; Ricardo Nobre; Alexandre C. B. Delbem; Eduardo Marques; João M. P. Cardoso,Papers,,lctes2014.txt
+18,2014,paper,Partitioning data-parallel programs for heterogeneous MPSoCs: time and energy design space exploration,Kiran Chandramohan; Michael F. P. O'Boyle,Papers,,lctes2014.txt
+18,2014,paper,Energy efficient data access and storage through HW/SW co-design,Minyi Guo,Papers,,lctes2014.txt
+18,2014,paper,Exploiting function similarity for code size reduction,Tobias J. K. Edler von Koch; Björn Franke; Pranav Bhandarkar; Anshuman Dasgupta,Papers,,lctes2014.txt
+18,2014,paper,ASAC: automatic sensitivity analysis for approximate computing,Pooja Roy; Rajarshi Ray; Chundong Wang; Weng-Fai Wong,Papers,,lctes2014.txt
+18,2014,paper,em-SPADE: a compiler extension for checking rules extracted from processor specifications,Sandeep Chaudhary; Sebastian Fischmeister; Lin Tan,Papers,,lctes2014.txt
+18,2014,paper,VOBLA: a vehicle for optimized basic linear algebra,Ulysse Beaugnon; Alexey Kravets; Sven van Haastregt; Riyadh Baghdadi; David Tweed; Javed Absar; Anton Lokhmotov,Papers,,lctes2014.txt
+18,2014,paper,A framework to schedule parametric dataflow applications on many-core platforms,Vagelis Bebelis; Pascal Fradet; Alain Girault,Papers,,lctes2014.txt
+18,2014,paper,Improving performance of loops on DIAM-based VLIW architectures,Jinyong Lee; Jongwon Lee; Jongeun Lee; Yunheung Paek,Papers,,lctes2014.txt
+18,2014,paper,Superoptimization of memory subsystems,Joseph G. Wingbermuehle; Ron Cytron; Roger D. Chamberlain,Papers,,lctes2014.txt
+18,2014,paper,Lightweight and block-level concurrent sweeping for javascript garbage collection,Hongjune Kim; Seonmyeong Bak; Jaejin Lee,Papers,,lctes2014.txt
+19,2015,session,Organizers,,,,lctes2015.txt
+19,2015,talk,Organizing committee,Sam H. Noh (organizer); Sebastian Fischmeister (organizer); Jason Xue (organizer),Organizers,,lctes2015.txt
+19,2015,session,Papers,,,,lctes2015.txt
+19,2015,paper,Optimizing Transfers of Control in the Static Pipeline Architecture,Ryan Baird; Peter Gavin; Magnus Själander; David B. Whalley; Gang-Ryung Uh,Papers,,lctes2015.txt
+19,2015,paper,Clover: Compiler Directed Lightweight Soft Error Resilience,Qingrui Liu; Changhee Jung; Dongyoon Lee; Devesh Tiwari,Papers,,lctes2015.txt
+19,2015,paper,Improving Data Access Efficiency by Using Context-Aware Loads and Stores,Alen Bardizbanyan; Magnus Själander; David B. Whalley; Per Larsson-Edefors,Papers,,lctes2015.txt
+19,2015,paper,A Practical Getaway: Applications of Escape Analysis in Embedded Real-Time Systems,Isabella Stilkerich; Clemens Lang; Christoph Erhardt; Michael Stilkerich,Papers,,lctes2015.txt
+19,2015,paper,Free Rider: A Tool for Retargeting Platform-Specific Intrinsic Functions,Stanislav Manilov; Björn Franke; Anthony Magrath; Cedric Andrieu,Papers,,lctes2015.txt
+19,2015,paper,Cross-Kernel Control-Flow-Graph Analysis for Event-Driven Real-Time Systems,Christian Dietrich; Martin Hoffmann; Daniel Lohmann,Papers,,lctes2015.txt
+19,2015,paper,Enabling Efficient Alias Speculation,Soumyadeep Ghosh; Yongjun Park; Arun Raman,Papers,,lctes2015.txt
+19,2015,paper,WCET-Aware Dynamic D-cache Locking for A Single Task,Wenguang Zheng; Hui Wu,Papers,,lctes2015.txt
+19,2015,paper,"StarL: Towards a Unified Framework for Programming, Simulating and Verifying Distributed Robotic Systems",Yixiao Lin; Sayan Mitra,Papers,,lctes2015.txt
+19,2015,paper,Improving the Precision of Abstract Interpretation Based Cache Persistence Analysis,Zhenkai Zhang; Xenofon D. Koutsoukos,Papers,,lctes2015.txt
+19,2015,paper,Implementation-Aware Model Analysis: The Case of Buffer-Throughput Tradeoff in Streaming Applications,Kamyar Mirzazad Barijough; Matin Hashemi; Volodymyr Khibin; Soheil Ghiasi,Papers,,lctes2015.txt
+19,2015,paper,Secure and Durable (SEDURA): An Integrated Encryption and Wear-leveling Framework for PCM-based Main Memory,Chen Liu; Chengmo Yang,Papers,,lctes2015.txt
+19,2015,paper,"Semantics Driven Hardware Design, Implementation, and Verification with ReWire",Adam M. Procter; William L. Harrison; Ian Graves; Michela Becchi; Gerard Allwein,Papers,,lctes2015.txt
+19,2015,paper,TrilobiteG: A programming architecture for autonomous underwater vehicles,Hans Christian Woithe; Ulrich Kremer,Papers,,lctes2015.txt
+20,2016,session,Organizers,,,,lctes2016.txt
+20,2016,talk,Organizing committee,Tei-Wei Kuo (organizer); David B. Whalley (organizer),Organizers,,lctes2016.txt
+20,2016,session,Papers,,,,lctes2016.txt
+20,2016,paper,Efficient asynchronous interrupt handling in a full-system instruction set simulator,Tom Spink; Harry Wagstaff; Björn Franke,Papers,,lctes2016.txt
+20,2016,paper,Code cache management in managed language VMs to reduce memory consumption for embedded systems,Forrest J. Robinson; Michael R. Jantz; Prasad A. Kulkarni,Papers,,lctes2016.txt
+20,2016,paper,A graph-based iterative compiler pass selection and phase ordering approach,Ricardo Nobre; Luiz G. A. Martins; João M. P. Cardoso,Papers,,lctes2016.txt
+20,2016,paper,Translation validation of loop and arithmetic transformations in the presence of recurrences,Kunal Banerjee; Chittaranjan A. Mandal; Dipankar Sarkar,Papers,,lctes2016.txt
+20,2016,paper,Loop-oriented array- and field-sensitive pointer analysis for automatic SIMD vectorization,Yulei Sui; Xiaokang Fan; Hao Zhou; Jingling Xue,Papers,,lctes2016.txt
+20,2016,paper,Generalized cache tiling for dataflow programs,Lukasz Domagala; Duco van Amstel; Fabrice Rastello,Papers,,lctes2016.txt
+20,2016,paper,Symbolic execution for memory consumption analysis,Duc-Hiep Chu; Joxan Jaffar; Rasool Maghareh,Papers,,lctes2016.txt
+20,2016,paper,TIC: a scalable model checking based approach to WCET estimation,Ravindra Metta; Martin Becker; Prasad Bokil; Samarjit Chakraborty; R. Venkatesh,Papers,,lctes2016.txt
+20,2016,paper,Compensate or ignore? meeting control robustness requirements through adaptive soft-error handling,Kuan-Hsun Chen; Björn Bönninghoff; Jian-Jia Chen; Peter Marwedel,Papers,,lctes2016.txt
+20,2016,paper,Opportunity for compute partitioning in pursuit of energy-efficient systems,Prasenjit Chakraborty; Gautam Doshi; Shashank Shekhar; Vikrant Kumar,Papers,,lctes2016.txt
+20,2016,paper,Compiling a gesture recognition application for a low-power spatial architecture,Phitchaya Mangpo Phothilimthana; Michael Schuldt; Rastislav Bodík,Papers,,lctes2016.txt
+20,2016,paper,A machine learning approach to mapping streaming workloads to dynamic multicore processors,Paul-Jules Micolet; Aaron Smith; Christophe Dubach,Papers,,lctes2016.txt
+21,2017,session,Organizers,,,,lctes2017.txt
+21,2017,talk,Organizing committee,Vijay Nagarajan (organizer); Zili Shao (organizer),Organizers,,lctes2017.txt
+21,2017,session,Papers,,,,lctes2017.txt
+21,2017,paper,AOT vs. JIT: impact of profile data on code quality,April W. Wade; Prasad A. Kulkarni; Michael R. Jantz,Papers,,lctes2017.txt
+21,2017,paper,Adaptive optimization for OpenCL programs on embedded heterogeneous systems,Ben Taylor; Vicent Sanz Marco; Zheng Wang,Papers,,lctes2017.txt
+21,2017,paper,Auto-vectorization for image processing DSLs,Oliver Reiche; Christof Kobylko; Frank Hannig; Jürgen Teich,Papers,,lctes2017.txt
+21,2017,paper,Dynamic translation of structured Loads/Stores and register mapping for architectures with SIMD extensions,Sheng-Yu Fu; Ding-Yong Hong; Yu-Ping Liu; Jan-Jan Wu; Wei-Chung Hsu,Papers,,lctes2017.txt
+21,2017,paper,Optimal functional unit assignment and voltage selection for pipelined MPSoC with guaranteed probability on time performance,Weiwen Jiang; Edwin Hsing-Mean Sha; Qingfeng Zhuge; Hailiang Dong; Xianzhang Chen,Papers,,lctes2017.txt
+21,2017,paper,Integrated IoT programming with selective abstraction,Gyeongmin Lee; Seonyeong Heo; Bongjun Kim; Jong Kim; Hanjun Kim,Papers,,lctes2017.txt
+21,2017,paper,Towards SMT-based LTL model checking of clock constraint specification language for real-time and embedded systems,Min Zhang; Yunhui Ying,Papers,,lctes2017.txt
+21,2017,paper,Integrating task scheduling and cache locking for multicore real-time embedded systems,Wenguang Zheng; Hui Wu; Chuanyao Nie,Papers,,lctes2017.txt
+21,2017,paper,Towards memory-efficient processing-in-memory architecture for convolutional neural networks,Yi Wang; Mingxu Zhang; Jing Yang,Papers,,lctes2017.txt
+21,2017,paper,Unified nvTCAM and sTCAM architecture for improving packet matching performance,Xianzhong Ding; Zhiyong Zhang; Zhiping Jia; Lei Ju; Mengying Zhao; Huawei Huang,Papers,,lctes2017.txt
+21,2017,paper,A lightweight progress maximization scheduler for non-volatile processor under unstable energy harvesting,Chen Pan; Mimi Xie; Yongpan Liu; Yanzhi Wang; Chun Jason Xue; Yuangang Wang; Yiran Chen; Jingtong Hu,Papers,,lctes2017.txt
+21,2017,paper,OSEK-V: application-specific RTOS instantiation in hardware,Christian Dietrich; Daniel Lohmann,Papers,,lctes2017.txt
+22,2018,session,Organizers,,,,lctes2018.txt
+22,2018,talk,Organizing committee,Zheng Zhang (organizer); Christophe Dubach (organizer),Organizers,,lctes2018.txt
+22,2018,session,Papers,,,,lctes2018.txt
+22,2018,paper,"A memory-bounded, deterministic and terminating semantics for the synchronous programming language Céu",Rodrigo C. M. Santos; Guilherme F. Lima; Francisco Sant'Anna; Roberto Ierusalimschy; Edward Hermann Haeusler,Papers,,lctes2018.txt
+22,2018,paper,MakeCode and CODAL: intuitive and efficient embedded systems programming for education,James Devine; Joe Finney; Peli de Halleux; Michal Moskal; Thomas Ball; Steve Hodges,Papers,,lctes2018.txt
+22,2018,paper,Adaptive deep learning model selection on embedded systems,Ben Taylor; Vicent Sanz Marco; Willy Wolff; Yehia Elkhatib; Zheng Wang,Papers,,lctes2018.txt
+22,2018,paper,Optimizing RAID/SSD controllers with lifetime extension for flash-based SSD array,Lei Han; Zhaoyan Shen; Zili Shao; Tao Li,Papers,,lctes2018.txt
+22,2018,paper,Compositionality in scenario-aware dataflow: a rendezvous perspective,Mladen Skelin; Marc Geilen,Papers,,lctes2018.txt
+22,2018,paper,Decoupling address generation from loads and stores to improve data access energy efficiency,Michael Stokes; Ryan Baird; Zhaoxiang Jin; David B. Whalley; Soner Önder,Papers,,lctes2018.txt
+22,2018,paper,Verification of coarse-grained reconfigurable arrays through random test programs,Bernhard Egger; Eunjin Song; Hochan Lee; Daeyoung Shin,Papers,,lctes2018.txt
+22,2018,paper,Deep neural networks compiler for a trace-based accelerator (short WIP paper),Andre Xian Ming Chang; Aliasger Zaidy; Lukasz Burzawa; Eugenio Culurciello,Papers,,lctes2018.txt
+22,2018,paper,"Transparent standby for low-Power, resource-constrained embedded systems: a programming language-based approach (short WIP paper)",Francisco Sant'Anna; Alexandre Sztajnberg; Ana Lúcia de Moura; Noemi Rodrigues,Papers,,lctes2018.txt
+22,2018,paper,Statically relating program properties for efficient verification (short WIP paper),Bharti Chimdyalwar; Priyanka Darke,Papers,,lctes2018.txt
+22,2018,paper,JSCore: architectural support for accelerating JavaScript execution (short WIP paper),Gaurav Chadha,Papers,,lctes2018.txt
+22,2018,paper,An open-source realtime computational platform (short WIP paper),Pavan Mehrotra; Sabar Dasgupta; Samantha Robertson; Paul Nuyujukian,Papers,,lctes2018.txt
+23,2019,session,Organizers,,,,lctes2019.txt
+23,2019,talk,Organizing committee,Jian-Jia Chen (organizer); Aviral Shrivastava (organizer),Organizers,,lctes2019.txt
+23,2019,session,Papers,,,,lctes2019.txt
+23,2019,paper,New models and methods for programming cyber-physical systems (keynote),Rajesh K. Gupta; Jason Koh; Dezhi Hong,Papers,,lctes2019.txt
+23,2019,paper,"An open, transparent, industry-driven approach to AV safety (keynote)",Jack Weast,Papers,,lctes2019.txt
+23,2019,paper,Optimizing tensor contractions for embedded devices with racetrack memory scratch-pads,Asif Ali Khan; Norman A. Rink; Fazal Hameed; Jerónimo Castrillón,Papers,,lctes2019.txt
+23,2019,paper,SHAKTI-MS: a RISC-V processor for memory safety in C,Sourav Das; R. Harikrishnan Unnithan; Arjun Menon; Chester Rebeiro; Kamakoti Veezhinathan,Papers,,lctes2019.txt
+23,2019,paper,Crash recoverable ARMv8-oriented B+-tree for byte-addressable persistent memory,Chundong Wang; Sudipta Chattopadhyay; Gunavaran Brihadiswarn,Papers,,lctes2019.txt
+23,2019,paper,1+1>2: variation-aware lifetime enhancement for embedded 3D NAND flash systems,Yejia Di; Liang Shi; Shuo-Han Chen; Chun Jason Xue; Edwin Hsing-Mean Sha,Papers,,lctes2019.txt
+23,2019,paper,SA-SPM: an efficient compiler for security aware scratchpad memory (invited paper),Thomas Haywood Dadzie; Jiwon Lee; Jihye Kim; Hyunok Oh,Papers,,lctes2019.txt
+23,2019,paper,Efficient intermittent computing with differential checkpointing,Saad Ahmed; Naveed Anwar Bhatti; Muhammad Hamad Alizai; Junaid Haroon Siddiqui; Luca Mottola,Papers,,lctes2019.txt
+23,2019,paper,SPECTRUM: a software defined predictable many-core architecture for LTE baseband processing,Vanchinathan Venkataramani; Aditi Kulkarni Mohite; Tulika Mitra; Li-Shiuan Peh,Papers,,lctes2019.txt
+23,2019,paper,The betrayal of constant power × time: finding the missing Joules of transiently-powered computers,Saad Ahmed; Abu Bakar; Naveed Anwar Bhatti; Muhammad Hamad Alizai; Junaid Haroon Siddiqui; Luca Mottola,Papers,,lctes2019.txt
+23,2019,paper,WCET-aware hyper-block construction for clustered VLIW processors,Xuesong Su; Hui Wu; Jingling Xue,Papers,,lctes2019.txt
+23,2019,paper,From Java to real-time Java: a model-driven methodology with automated toolchain (invited paper),Wanli Chang; Shuai Zhao; Ran Wei; Andy J. Wellings; Alan Burns,Papers,,lctes2019.txt
+23,2019,paper,IA-graph based inter-app conflicts detection in open IoT systems,Xinyi Li; Lei Zhang; Xipeng Shen,Papers,,lctes2019.txt
+23,2019,paper,ApproxSymate: path sensitive program approximation using symbolic execution,Himeshi De Silva; Andrew E. Santosa; Nhut-Minh Ho; Weng-Fai Wong,Papers,,lctes2019.txt
+23,2019,paper,Automating the generation of hardware component knowledge bases,Luke Hsiao; Sen Wu; Nicholas Chiang; Christopher Ré; Philip Alexander Levis,Papers,,lctes2019.txt
+23,2019,paper,BitBench: a benchmark for bitstream computing,Kyle Daruwalla; Heng Zhuo; Carly Schulz; Mikko H. Lipasti,Papers,,lctes2019.txt
+23,2019,paper,An empirical comparison between monkey testing and human testing (WIP paper),Mostafa Mohammed; Haipeng Cai; Na Meng,Papers,,lctes2019.txt
+23,2019,paper,A compiler-based approach for GPGPU performance calibration using TLP modulation (WIP paper),Yongseung Yu; Seokwon Kang; Yongjun Park,Papers,,lctes2019.txt
+23,2019,paper,PANDORA: a parallelizing approximation-discovery framework (WIP paper),Greg Stitt; David Campbell,Papers,,lctes2019.txt
+23,2019,paper,On intermittence bugs in the battery-less internet of things (WIP paper),Andrea Maioli; Luca Mottola; Muhammad Hamad Alizai; Junaid Haroon Siddiqui,Papers,,lctes2019.txt
+23,2019,paper,Imprecision in WCET estimates due to library calls and how to reduce it (WIP paper),Martin Becker; Samarjit Chakraborty; Ravindra Metta; R. Venkatesh,Papers,,lctes2019.txt
+23,2019,paper,Raising binaries to LLVM IR with MCTOLL (WIP paper),S. Bharadwaj Yadavalli; Aaron Smith,Papers,,lctes2019.txt
+24,2020,session,Organizers,,,,lctes2020.txt
+24,2020,talk,Organizing committee,Jingling Xue (organizer); Changhee Jung (organizer),Organizers,,lctes2020.txt
+24,2020,session,Papers,,,,lctes2020.txt
+24,2020,paper,Compiler 2.0: Using Machine Learning to Modernize Compiler Technology,Saman P. Amarasinghe,Papers,,lctes2020.txt
+24,2020,paper,PAQSIM: Fast Performance Model for Graphics Workload on Mobile GPUs,Xiang Gong; Chunling Hu; Chu-Cheow Lim,Papers,,lctes2020.txt
+24,2020,paper,A Collaborative Filtering Approach for the Automatic Tuning of Compiler Optimisations,Stefano Cereda; Gianluca Palermo; Paolo Cremonesi; Stefano Doni,Papers,,lctes2020.txt
+24,2020,paper,ApproxRefresh: Enabling Uncorrectable Data Reuse on Flash Memory with Approximate Read Awareness,Jinhua Cui; Junwei Liu; Jianhang Huang; Haoran Zhu; Laurence Tianruo Yang,Papers,,lctes2020.txt
+24,2020,paper,Compiling Spiking Neural Networks to Neuromorphic Hardware,Shihao Song; Adarsha Balaji; Anup Das; Nagarajan Kandasamy; James A. Shackleford,Papers,,lctes2020.txt
+24,2020,paper,Performance Optimization on big.LITTLE Architectures: A Memory-latency Aware Approach,Willy Wolff; Barry Porter,Papers,,lctes2020.txt
+24,2020,paper,Path Sensitive Signatures for Control Flow Error Detection,Ze Zhang; Sunghyun Park; Scott A. Mahlke,Papers,,lctes2020.txt
+24,2020,paper,Exploiting the Trust Between Boundaries: Discovering Memory Corruptions in Printers via Driver-Assisted Testing,Xiaoyu He; Erick Bauman; Feng Li; Lei Yu; Linyu Li; Bingchang Liu; Aihua Piao; Kevin W. Hamlen; Wei Huo; Wei Zou,Papers,,lctes2020.txt
+24,2020,paper,"Intermittent Computing with Peripherals, Formally Verified",Gautier Berthou; Pierre-Évariste Dagand; Delphine Demange; Rémi Oudin; Tanguy Risset,Papers,,lctes2020.txt
+24,2020,paper,CITTA: Cache Interference-aware Task Partitioning for Real-time Multi-core Systems,Jun Xiao; Andy D. Pimentel,Papers,,lctes2020.txt
+24,2020,paper,A Synergistic Approach to Predictable Compilation and Scheduling on Commodity Multi-Cores,Björn Forsberg; Maxim Mattheeuws; Andreas Kurth; Andrea Marongiu; Luca Benini,Papers,,lctes2020.txt
+24,2020,paper,Improving the Performance of WCET Analysis in the Presence of Variable Latencies,Zhenyu Bai; Hugues Cassé; Marianne De Michiel; Thomas Carle; Christine Rochange,Papers,,lctes2020.txt
+24,2020,paper,A Synthesis-Aided Compiler for DSP Architectures (WiP Paper),Alexa VanHattum; Rachit Nigam; Vincent T. Lee; James Bornholt; Adrian Sampson,Papers,,lctes2020.txt
+24,2020,paper,Towards Real-time CNN Inference from a Video Stream on a Mobile GPU (WiP Paper),Chanyoung Oh; Gunju Park; Sumin Kim; Dohee Kim; Youngmin Yi,Papers,,lctes2020.txt
+24,2020,paper,Beyond Base-2 Logarithmic Number Systems (WiP Paper),Syed Asad Alam; David Gregg,Papers,,lctes2020.txt
+24,2020,paper,Towards Building Better Mobile Web Browsers for Ad Blocking: The Energy Perspective (WiP Paper),Nadja Heitmann; Benedikt Pirker; Sangyoung Park; Samarjit Chakraborty,Papers,,lctes2020.txt
+24,2020,paper,FPGA-based Near Data Processing Platform Selection Using Fast Performance Modeling (WiP Paper),Nazanin Farahpour; Zhenman Fang; Glenn Reinman,Papers,,lctes2020.txt
+25,2021,session,Organizers,,,,lctes2021.txt
+25,2021,talk,Organizing committee,Jörg Henkel (organizer); Xu Liu (organizer),Organizers,,lctes2021.txt
+25,2021,session,Papers,,,,lctes2021.txt
+25,2021,paper,Robust I/O-compute concurrency for machine learning pipelines in constrained cyber-physical devices,Jayaraj Poroor; Akash Lal; Sandesh Ghanta,Papers,,lctes2021.txt
+25,2021,paper,Better atomic writes by exposing the flash out-of-band area to file systems,Hongwei Qin; Dan Feng; Wei Tong; Yutong Zhao; Sheng Qiu; Fei Liu; Shu Li,Papers,,lctes2021.txt
+25,2021,paper,MaPHeA: a lightweight memory hierarchy-aware profile-guided heap allocation framework,Deok-Jae Oh; Yaebin Moon; Eojin Lee; Tae Jun Ham; Yongjun Park; Jae W. Lee; Jung Ho Ahn,Papers,,lctes2021.txt
+25,2021,paper,Automatic mapping and code optimization for OpenCL kernels on FT-matrix architecture (WIP paper),Xiaolei Zhao; Mei Wen; Zhaoyun Chen; Yang Shi; Chunyuan Zhang,Papers,,lctes2021.txt
+25,2021,paper,CHaNAS: coordinated search for network architecture and scheduling policy,Weiwei Chen; Ying Wang; Gangliang Lin; Chengsi Gao; Cheng Liu; Lei Zhang,Papers,,lctes2021.txt
+25,2021,paper,Annotate once - analyze anywhere: context-aware WCET analysis by user-defined abstractions,Simon Schuster; Peter Wägemann; Peter Ulbrich; Wolfgang Schröder-Preikschat,Papers,,lctes2021.txt
+25,2021,paper,Optimus: towards optimal layer-fusion on deep learning processors,Xuyi Cai; Ying Wang; Lei Zhang,Papers,,lctes2021.txt
+25,2021,paper,WasmAndroid: a cross-platform runtime for native programming languages on Android (WIP paper),Elliott Wen; Gerald Weber; Suranga Nanayakkara,Papers,,lctes2021.txt
+25,2021,paper,"Simple, light, yet formally verified, global common subexpression elimination and loop-invariant code motion",David Monniaux; Cyril Six,Papers,,lctes2021.txt
+25,2021,paper,Data-flow-sensitive fault-space pruning for the injection of transient hardware faults,Oskar Pusz; Christian Dietrich; Daniel Lohmann,Papers,,lctes2021.txt
+25,2021,paper,HyFM: function merging for free,Rodrigo C. O. Rocha; Pavlos Petoumenos; Zheng Wang; Murray Cole; Kim M. Hazelwood; Hugh Leather,Papers,,lctes2021.txt
+25,2021,paper,"Break dancing: low overhead, architecture neutral software branch tracing",Gabriel Marin; Alexey Alexandrov; Tipp Moseley,Papers,,lctes2021.txt
+25,2021,paper,ARINC 653-inspired regularity-based resource partitioning on xen,Pavan Kumar Paluri; Guangli Dai; Albert Mo Kim Cheng,Papers,,lctes2021.txt
+25,2021,paper,Selective path-sensitive interval analysis (WIP paper),Bharti Chimdyalwar; Shrawan Kumar,Papers,,lctes2021.txt
+25,2021,paper,Cache abstraction for data race detection in heterogeneous systems with non-coherent accelerators,May Young; Alan J. Hu; Guy G. F. Lemieux,Papers,,lctes2021.txt
+26,2022,session,Organizers,,,,lctes2022.txt
+26,2022,talk,Organizing committee,Tobias Grosser (organizer); Kyoungwoo Lee (organizer),Organizers,,lctes2022.txt
+26,2022,session,Papers,,,,lctes2022.txt
+26,2022,paper,Co-mining: a processing-in-memory assisted framework for memory-intensive PoW acceleration,Tianyu Wang; Zhaoyan Shen; Zili Shao,Papers,,lctes2022.txt
+26,2022,paper,Implicit state machines,Fengyun Liu; Aleksandar Prokopec,Papers,,lctes2022.txt
+26,2022,paper,JAX based parallel inference for reactive probabilistic programming,Guillaume Baudart; Louis Mandel; Reyyan Tekin,Papers,,lctes2022.txt
+26,2022,paper,TCPS: a task and cache-aware partitioned scheduler for hard real-time multi-core systems,Yixian Shen; Jun Xiao; Andy D. Pimentel,Papers,,lctes2022.txt
+26,2022,paper,ISKEVA: in-SSD key-value database engine for video analytics applications,Yi Zheng; Joshua Fixelle; Nagadastagiri Challapalle; Pingyi Huo; Zhaoyan Shen; Zili Shao; Mircea Stan; Narayanan Vijaykrishnan,Papers,,lctes2022.txt
+26,2022,paper,Optimizing data reshaping operations in functional IRs for high-level synthesis,Christof Schlaak; Tzung-Han Juang; Christophe Dubach,Papers,,lctes2022.txt
+26,2022,paper,Trace-and-brace (TAB): bespoke software countermeasures against soft errors,Yousun Ko; Alex Bradbury; Bernd Burgstaller; Robert Mullins,Papers,,lctes2022.txt
+26,2022,paper,An old friend is better than two new ones: dual-screen Android,Zizhan Chen; Siqi Shang; Qihong Wu; Jin Xue; Zhaoyan Shen; Zili Shao,Papers,,lctes2022.txt
+26,2022,paper,RollBin: reducing code-size via loop rerolling at binary level,Tianao Ge; Zewei Mo; Kan Wu; Xianwei Zhang; Yutong Lu,Papers,,lctes2022.txt
+26,2022,paper,Cache-coherent CLAM (WIP),Chen Ding; Benjamin Reber; Dorin Patru,Papers,,lctes2022.txt
+26,2022,paper,Scalable size inliner for mobile applications (WIP),Kyungwoo Lee; Manman Ren; Shane Nay,Papers,,lctes2022.txt
+26,2022,paper,Tighten rust's belt: shrinking embedded Rust binaries,Hudson Ayers; Evan Laufer; Paul Mure; Jaehyeon Park; Eduardo Rodelo; Thea Rossman; Andrey Pronin; Philip Alexander Levis; Johnathan Van Why,Papers,,lctes2022.txt
+26,2022,paper,Code generation criteria for buffered exposed datapath architectures from dataflow graphs,Klaus Schneider; Anoop Bhagyanath; Julius Roob,Papers,,lctes2022.txt
+26,2022,paper,A memory interference analysis using a formal timing analyzer (WIP),Mihail Asavoae; Oumaima Matoussi; Asmae Bouachtala; Hai-Dang Vu; Mathieu Jan,Papers,,lctes2022.txt
+26,2022,paper,Automated kernel fusion for GPU based on code motion,Junji Fukuhara; Munehiro Takimoto,Papers,,lctes2022.txt
+27,2023,session,Organizers,,,,lctes2023.txt
+27,2023,talk,Organizing committee,Bernhard Egger (organizer); Dongyoon Lee (organizer),Organizers,,lctes2023.txt
+27,2023,session,Papers,,,,lctes2023.txt
+27,2023,paper,Decreasing the Miss Rate and Eliminating the Performance Penalty of a Data Filter Cache (Keynote),David B. Whalley,Papers,,lctes2023.txt
+27,2023,paper,Facilitating the Bootstrapping of a New ISA,Abigail Mortensen; Scott Pomerville; David B. Whalley; Soner Önder; Gang-Ryung Uh,Papers,,lctes2023.txt
+27,2023,paper,Synchronization-Aware NAS for an Efficient Collaborative Inference on Mobile Platforms,Beom Woo Kang; Junho Wohn; Seongju Lee; Sunghyun Park; Yung-Kyun Noh; Yongjun Park,Papers,,lctes2023.txt
+27,2023,paper,MinUn: Accurate ML Inference on Microcontrollers,Shikhar Jaiswal; Rahul Kranti Kiran Goli; Aayan Kumar; Vivek Seshadri; Rahul Sharma,Papers,,lctes2023.txt
+27,2023,paper,reUpNix: Reconfigurable and Updateable Embedded Systems,Niklas Gollenstede; Ulf Kulau; Christian Dietrich,Papers,,lctes2023.txt
+27,2023,paper,Optimizing Function Layout for Mobile Applications,Ellis Hoag; Kyungwoo Lee; Julián Mestre; Sergey Pupyrev,Papers,,lctes2023.txt
+27,2023,paper,Thread-Level Attack-Surface Reduction,Florian Rommel; Christian Dietrich; Andreas Ziegler; Illia Ostapyshyn; Daniel Lohmann,Papers,,lctes2023.txt
+27,2023,paper,Sequential Scheduling of Dataflow Graphs for Memory Peak Minimization,Pascal Fradet; Alain Girault; Alexandre Honorat,Papers,,lctes2023.txt
+27,2023,paper,PinIt: Influencing OS Scheduling via Compiler-Induced Affinities,Girish Mururu; Kangqi Ni; Ada Gavrilovska; Santosh Pande,Papers,,lctes2023.txt
+27,2023,paper,Rep-RAID: An Integrated Approach to Optimizing Data Replication and Garbage Collection in RAID-Enabled SSDs,Jun Li; Balazs Gerofi; François Trahay; Zhigang Cai; Jianwei Liao,Papers,,lctes2023.txt
+27,2023,paper,ISVABI: In-Storage Video Analytics Engine with Block Interface,Yi Zheng; Joshua Fixelle; Pingyi Huo; Mircea Stan; Michael P. Mesnier; Narayanan Vijaykrishnan,Papers,,lctes2023.txt
+27,2023,paper,LUNAR: A Native Table Engine for Embedded Devices,Xiaopeng Fan; Song Yan; Yuchen Huang; Chuliang Weng,Papers,,lctes2023.txt
+27,2023,paper,Towards Secure MicroPython on Morello (WIP),Jeremy Singer,Papers,,lctes2023.txt
+27,2023,paper,Tiling for DMA-Based Hardware Accelerators (WIP),Alexandre Singer; Kai-Ting Amy Wang,Papers,,lctes2023.txt
+27,2023,paper,Towards Automated Identification of Layering Violations in Embedded Applications (WIP),Mingjie Shen; James C. Davis; Aravind Machiry,Papers,,lctes2023.txt
+28,2024,session,Organizers,,,,lctes2024.txt
+28,2024,talk,Organizing committee,Aviral Shrivastava (organizer); Yulei Sui (organizer),Organizers,,lctes2024.txt
+28,2024,session,Papers,,,,lctes2024.txt
+28,2024,paper,Accelerating Shared Library Execution in a DBT,Tom Spink; Björn Franke,Papers,,lctes2024.txt
+28,2024,paper,Efficient Implementation of Neural Networks Usual Layers on Fixed-Point Architectures,Dorra Ben Khalifa; Matthieu Martel,Papers,,lctes2024.txt
+28,2024,paper,TinySeg: Model Optimizing Framework for Image Segmentation on Tiny Embedded Systems,Byungchul Chae; Jiae Kim; Seonyeong Heo,Papers,,lctes2024.txt
+28,2024,paper,MixPert: Optimizing Mixed-Precision Floating-Point Emulation on GPU Integer Tensor Cores,Zejia Lin; Aoyuan Sun; Xianwei Zhang; Yutong Lu,Papers,,lctes2024.txt
+28,2024,paper,Optimistic and Scalable Global Function Merging,Kyungwoo Lee; Manman Ren; Ellis Hoag,Papers,,lctes2024.txt
+28,2024,paper,Language-Based Deployment Optimization for Random Forests (Invited Paper),Jannik Malcher; Daniel Biebert; Kuan-Hsun Chen; Sebastian Buschjäger; Christian Hakert; Jian-Jia Chen,Papers,,lctes2024.txt
+28,2024,paper,SmartVisor: User-Friendly Hypervisor for Mobile Robots,Guanyu Chen; Pan Lv; Hong Li; Guoqing Yang,Papers,,lctes2024.txt
+28,2024,paper,Orchestrating Multiple Mixed Precision Models on a Shared Precision-Scalable NPU,Kiung Jung; Seok Namkoong; Hongjun Um; Hyejun Kim; Youngsok Kim; Yongjun Park,Papers,,lctes2024.txt
+28,2024,paper,WoCA: Avoiding Intermittent Execution in Embedded Systems by Worst-Case Analyses with Device States,Phillip Raffeck; Johannes Maier; Peter Wägemann,Papers,,lctes2024.txt
+28,2024,paper,Unmasking the Lurking: Malicious Behavior Detection for IoT Malware with Multi-label Classification,Ruitao Feng; Sen Li; Sen Chen; Mengmeng Ge; Xuewei Li; Xiaohong Li,Papers,,lctes2024.txt
+28,2024,paper,TWFuzz: Fuzzing Embedded Systems with Three Wires,Zhongwen Feng; Junyan Ma,Papers,,lctes2024.txt
+28,2024,paper,OpenMP-RT: Native Pragma Support for Real-Time Tasks and Synchronization with LLVM under Linux,Brayden McDonald; Frank Mueller,Papers,,lctes2024.txt
+28,2024,paper,EVMBT: A Binary Translation Scheme for Upgrading EVM Smart Contracts to WASM,Weimin Chen; Xiapu Luo; Haoyu Wang; Heming Cui; Shuyu Zheng; Xuanzhe Liu,Papers,,lctes2024.txt
+28,2024,paper,CodeExtract: Enhancing Binary Code Similarity Detection with Code Extraction Techniques,Lichen Jia; Chenggang Wu; Peihua Zhang; Zhe Wang,Papers,,lctes2024.txt
+28,2024,paper,Foundations for a Rust-Like Borrow Checker for C,Tiago Silva; João Bispo; Tiago Carvalho,Papers,,lctes2024.txt
+28,2024,paper,Enhancing Code Vulnerability Detection via Vulnerability-Preserving Data Augmentation,Shangqing Liu; Wei Ma; Jian Wang; Xiaofei Xie; Ruitao Feng; Yang Liu,Papers,,lctes2024.txt
+28,2024,paper,A Flexible-Granularity Task Graph Representation and Its Generation from C Applications (WIP),Tiago Santos; João Bispo; João M. P. Cardoso,Papers,,lctes2024.txt
+29,2025,session,Organizers,,,,lctes2025.txt
+29,2025,talk,Organizing committee,Partha S. Roop (organizer); Jerónimo Castrillón (organizer); Yongjun Park (organizer),Organizers,,lctes2025.txt
+29,2025,session,Papers,,,,lctes2025.txt
+29,2025,paper,Pioneering Pathways: The Evolution of Embedded Software Design Methodologies (Keynote),Soonhoi Ha,Papers,,lctes2025.txt
+29,2025,paper,SCCharts Twelve Years Later: A Reflection on Sequential Constructiveness and Text-First Modeling (Keynote),Reinhard von Hanxleden,Papers,,lctes2025.txt
+29,2025,paper,SPARQ: An Accelerator Architecture for Large Language Models with Joint Sparsity and Quantization Techniques,Seonggyu Choi; Hyungmin Cho,Papers,,lctes2025.txt
+29,2025,paper,ADaPS: Adaptive Data Partitioning to Parallelize CNN Inference on Resource-Constrained Hardware,Jaume Mateu Cuadrat; Bernhard Egger,Papers,,lctes2025.txt
+29,2025,paper,Graphitron: A Domain Specific Language for FPGA-Based Graph Processing Accelerator Generation,Xinmiao Zhang; Zheng Feng; Shengwen Liang; Xinyu Chen; Lei Zhang; Cheng Liu,Papers,,lctes2025.txt
+29,2025,paper,Modeling and Verification of Sigma Delta Neural Networks using Satisfiability Modulo Theory,Sirshendu Das; Ansuman Banerjee; Swarup Kumar Mohalik,Papers,,lctes2025.txt
+29,2025,paper,Zoozve: A Strip-Mining-Free RISC-V Vector Extension with Arbitrary Register Grouping Compilation Support (WIP),Siyi Xu; Limin Jiang; Yintao Liu; Yihao Shen; Yi Shi; Shan Cao; Zhiyuan Jiang,Papers,,lctes2025.txt
+29,2025,paper,Towards Macro-Aware C-to-Rust Transpilation (WIP),Robbe De Greef; Attilio Discepoli; Esteban Aguililla Klein; Théo Engels; Ken Hasselmann; Antonio Paolillo,Papers,,lctes2025.txt
+29,2025,paper,rtesbench: A Multi-core Benchmark Framework for Real-Time Embedded Systems,Yixiao Xing; Yixiao Li; Hiroaki Takada,Papers,,lctes2025.txt
+29,2025,paper,ASC-Hook: Efficient System Call Interception for ARM,Yang Shen; Min Xie; Tao Wu; Wenzhe Zhang; Ruibo Wang; Gen Zhang,Papers,,lctes2025.txt
+29,2025,paper,SSFFT: Energy-Efficient Selective Scaling for Fast Fourier Transform in Embedded GPUs,Dongwon Yang; Jaebeom Jeon; Minseong Gil; Junsu Kim; Seondeok Kim; Gunjae Koo; Myung Kuk Yoon; Yunho Oh,Papers,,lctes2025.txt
+29,2025,paper,vNV-Heap: An Ownership-Based Virtually Non-Volatile Heap for Embedded Systems,Markus Elias Gerber; Luis Gerhorst; Ishwar Mudraje; Kai Vogelgesang; Thorsten Herfet; Peter Wägemann,Papers,,lctes2025.txt
+29,2025,paper,JetCert: A Self-Adaptive Compilation Framework for Fast and Safe Code Execution,Arman Cham Heidari; Mehran Alidoost Nia,Papers,,lctes2025.txt
+29,2025,paper,Grouptuner: Efficient Group-Aware Compiler Auto-tuning,Bingyu Gao; Mengyu Yao; Ziming Wang; Dong Liu; Ding Li; Xiangqun Chen; Yao Guo,Papers,,lctes2025.txt
+29,2025,paper,Multi-level Machine Learning-Guided Autotuning for Efficient Code Generation on a Deep Learning Accelerator,JooHyoung Cha; Munyoung Lee; Jinse Kwon; Jemin Lee; Yongin Kwon,Papers,,lctes2025.txt
+29,2025,paper,DSP-MLIR: A Domain-Specific Language and MLIR Dialect for Digital Signal Processing,Abhinav Kumar; Atharva Khedkar; Hwisoo So; Megan Kuo; Ameya Gurjar; Partha Biswas; Aviral Shrivastava,Papers,,lctes2025.txt
+29,2025,paper,R-Visor: An Extensible Dynamic Binary Instrumentation and Analysis Framework for Open Instruction Set Architectures,Edwin Kayang; Mishel Jyothis Paul; Eric Jahns; Muslum Ozgur Ozmen; Milan Stojkov; Kevin Rudd; Michel A. Kinsy,Papers,,lctes2025.txt
+29,2025,paper,SetMP: Set Associative Mapping Management for Multi-plane Optimization in SSDs,Aobo Yang; Huanhuan Tian; Yuyang He; Jiaojiao Wu; Jiaxu Wu; Zhibing Sha; Zhigang Cai; Jianwei Liao,Papers,,lctes2025.txt
+29,2025,paper,LUCI: Lightweight UI Command Interface,Guna Lagudu; Vinayak Sharma; Aviral Shrivastava,Papers,,lctes2025.txt
+29,2025,paper,Kubism: Disassembling and Reassembling K-Means Clustering for Mobile Heterogeneous Platforms,Seondeok Kim; Sangun Choi; Jaebeom Jeon; Junsu Kim; Minseong Gil; Jaehyeok Ryu; Yunho Oh,Papers,,lctes2025.txt
+30,2026,session,Organizers,,,,lctes2026.txt
+30,2026,talk,Organizing committee,Jerónimo Castrillón (organizer); Christian Dietrich (organizer),Organizers,,lctes2026.txt
+30,2026,session,Papers,,,,lctes2026.txt
+30,2026,paper,RAPO: Retrieval-Augmented Phase Ordering,Jinwook Yang; Junghyun Lee; Yeonsun-Hong; Hyojin Sung,Papers,,lctes2026.txt
+30,2026,paper,CausalTuner: Feature-Aware Causal Guidance for Compiler Auto-tuning,Jiaqing Zhong; Juan Chen; Yichang Zhou; Kuan Li,Papers,,lctes2026.txt
+30,2026,paper,Empirical Observations about Profile-Guided Optimizations for Mainstream C/C++ Compilers,Soma Pal; Prasad A. Kulkarni,Papers,,lctes2026.txt
+30,2026,paper,DeduBB: Binary Code Size Reduction via Post-Link Basic Block Deduplication,Chaitanya Mamatha Ananda; Mahbod Afarin; Rajiv Gupta; Sriraman Tallam; Han Shen; Xinliang David Li,Papers,,lctes2026.txt
+30,2026,paper,SymFlow: Event-Chain-Aware Symbolic Execution for Serverless Sensitive Data Flow Detection,Yuanpeng Wang; Zhineng Zhong; Zhenkai Liang; Ding Li; Yao Guo; Xiangqun Chen,Papers,,lctes2026.txt
+30,2026,paper,CVS: A Metric for Security-Aware Compilation against Side-Channel Attacks in Edge SoCs (WIP),Yi Han; Puhong Lei; Yang Shi; Zhe Li; Xing Mou; Jianjun Chen; Yaohua Wang,Papers,,lctes2026.txt
+30,2026,paper,A Programming Model for Efficient Inter-Kernel Control-Flow on Memory-Mapped Near-Data Processing Architecture (WIP),Seungheon Lee; Wonhyuk Yang; Seonyeong Heo; Gwangsun Kim,Papers,,lctes2026.txt
+30,2026,paper,FLUX: Frequency Scaling with Layer-wise Utilization for Energy-Efficient NPU Execution (WIP),Inho Lee; Ky Yeop Lim; Hyejun Kim; Beomseok Kim; Dongsuk Jeon; Hunjun Lee; Yongjun Park,Papers,,lctes2026.txt
+30,2026,paper,Towards Verifiable System Code using a DSL Compiled to Efficient and Readable C Code,Clément Chavanon; Henrik A. Karlsson; Frédéric Besson; Sandrine Blazy; Roberto Guanciale,Papers,,lctes2026.txt
+30,2026,paper,A Pointer-Ownership Model for C Inspired by Rust,David Svoboda; William Klieber; Lori Flynn; Ruben Martins; Jeffrey Hoskinson,Papers,,lctes2026.txt
+30,2026,paper,Hikami: A Lightweight Hypervisor for Emulating RISC-V Extension Semantics with Sail-Driven Auto-generation,Norimasa Takana; Yoshihiro Oyama,Papers,,lctes2026.txt
+30,2026,paper,Scheduled Partial-Credit RL for Reliable Code Generation with Small Language Models (WIP),Suryansh Singh Sijwali; Suman Saha,Papers,,lctes2026.txt
+30,2026,paper,Can Fine-Grain Multi-threading Subsume VLIW?,Scott Pomerville; Soner Önder; Gang-Ryung Uh; David B. Whalley,Papers,,lctes2026.txt
+30,2026,paper,Sirop: A Small IR for HLS with Parallel Patterns,Louis Hildebrand; Christophe Dubach,Papers,,lctes2026.txt
+30,2026,paper,A Functional Approach to Synthesizing Routable Programmable Accelerators for Neural Networks,Tzung-Han Juang; Paul Teng; Christophe Dubach,Papers,,lctes2026.txt
+30,2026,paper,LoopHint: A Compiler-Assisted Loop Branch Predictor for Embedded DSPs,Yuanyang Xiang; Chen Xu; Ruozhou Xiao; Zhiwei Zhang,Papers,,lctes2026.txt
+30,2026,paper,MemSpec: Memory-Aware Runtime for Adaptive Draft Scheduling in Speculative Decoding on Edge Devices,Eunjeong Kim; Yeong Jun Jeon; Myeonggyun Han,Papers,,lctes2026.txt
+30,2026,paper,Bridging the Memory Hotness Gap in Edge Systems with Hotness-Segregated Object Allocation,Ruizhe Huang; Jiahua Wang; Qihang Xu; Peng Jiang; Zhida An; Ding Li; Yao Guo; Xiangqun Chen; Yuxin Ren; Ning Jia,Papers,,lctes2026.txt
+30,2026,paper,On the Origins of Indirect Jumps in Embedded Software,Ariane Nicolas; Ronan Lashermes; Isabelle Puaut; Erven Rohou,Papers,,lctes2026.txt
