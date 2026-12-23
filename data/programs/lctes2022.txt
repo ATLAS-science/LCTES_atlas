@@ -1,0 +1,21 @@
+# LCTES 2022 (23rd LCTES), held with PLDI 2022
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Tobias Grosser {Tobias Grosser Dblpjbxjcdb} [organizer]; Kyoungwoo Lee {Kyoungwoo Lee Dblpcaxbcad} [organizer]
+@session Papers | 
+Co-mining: a processing-in-memory assisted framework for memory-intensive PoW acceleration | Tianyu Wang {Tianyu Wang Dblpdfxidjhyj}; Zhaoyan Shen {Zhaoyan Shen Dblpbfaxaffe}; Zili Shao {Zili Shao Dblpaixgief}
+Implicit state machines | Fengyun Liu {Fengyun Liu Dblpbjixegdd}; Aleksandar Prokopec {Aleksandar Prokopec Dblpifxjjja}
+JAX based parallel inference for reactive probabilistic programming | Guillaume Baudart {Guillaume Baudart Dblpbdhxdajg}; Louis Mandel {Louis Mandel Dblpjjxbceg}; Reyyan Tekin {Reyyan Tekin Dblpdacxfbdb}
+TCPS: a task and cache-aware partitioned scheduler for hard real-time multi-core systems | Yixian Shen {Yixian Shen Dblpcdbxejhc}; Jun Xiao {Jun Xiao Dblphbxcdaiyj}; Andy D. Pimentel {Andy D. Pimentel Dblppxandydpimentel}
+ISKEVA: in-SSD key-value database engine for video analytics applications | Yi Zheng {Yi Zheng Dblpdjxgbgd}; Joshua Fixelle {Joshua Fixelle Dblpdccxecba}; Nagadastagiri Challapalle {Nagadastagiri Challapalle Dblpcgexjcbc}; Pingyi Huo {Pingyi Huo Dblpdccxecca}; Zhaoyan Shen {Zhaoyan Shen Dblpbfaxaffe}; Zili Shao {Zili Shao Dblpaixgief}; Mircea Stan {Mircea Stan Dblpsxmircearstan}; Vijaykrishnan Narayanan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}
+Optimizing data reshaping operations in functional IRs for high-level synthesis | Christof Schlaak {Christof Schlaak Dblpbjexcddg}; Tzung-Han Juang {Tzung-Han Juang Dblpcegxjeff}; Christophe Dubach {Christophe Dubach Dblpfexeaea}
+Trace-and-brace (TAB): bespoke software countermeasures against soft errors | Yousun Ko {Yousun Ko Dblpdexhfecyb}; Alex Bradbury {Alex Bradbury Dblpbdixcfjd}; Bernd Burgstaller {Bernd Burgstaller Dblpfaxccca}; Robert Mullins {Robert Mullins Dblpdbxhij}
+An old friend is better than two new ones: dual-screen Android | Zizhan Chen {Zizhan Chen Dblpdccxecbb}; Siqi Shang {Siqi Shang Dblpciexiadh}; Qihong Wu {Qihong Wu Dblpcegxcehd}; Jin Xue {Jin Xue Dblpedxdgff}; Zhaoyan Shen {Zhaoyan Shen Dblpbfaxaffe}; Zili Shao {Zili Shao Dblpaixgief}
+RollBin: reducing code-size via loop rerolling at binary level | Tianao Ge {Tianao Ge Dblpdccxebih}; Zewei Mo {Zewei Mo Dblpdbjxghcf}; Kan Wu {Kan Wu Dblpcaxbffc}; Xianwei Zhang {Xianwei Zhang Dblpbdfxicchyb}; Yutong Lu {Yutong Lu Dblpedxfgic}
+Cache-coherent CLAM (WIP) | Chen Ding {Chen Ding Dblpidxciccyb}; Benjamin Reber {Benjamin Reber Dblpcijxejbh}; Dorin Patru {Dorin Patru Dblpehxgebf}
+Scalable size inliner for mobile applications (WIP) | Kyungwoo Lee {Kyungwoo Lee Dblpecxgefa}; Manman Ren {Manman Ren Dblpegxbejf}; Shane Nay {Shane Nay Dblpdccxeccc}
+Tighten rust's belt: shrinking embedded Rust binaries | Hudson Ayers {Hudson Ayers Dblpcbdxfhce}; Evan Laufer {Evan Laufer Dblpdccxecbf}; Paul Mure {Paul Mure Dblpdccxebjj}; Jaehyeon Park {Jaehyeon Park Dblpbgexabfh}; Eduardo Rodelo {Eduardo Rodelo Dblpdccxecaa}; Thea Rossman {Thea Rossman Dblpdccxecbg}; Andrey Pronin {Andrey Pronin Dblpdccxebjf}; Philip Alexander Levis {Philip Alexander Levis Dblpjbxcggf}; Johnathan Van Why {Johnathan Van Why Dblpbeexebii}
+Code generation criteria for buffered exposed datapath architectures from dataflow graphs | Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}; Anoop Bhagyanath {Anoop Bhagyanath Dblpbhexejcd}; Julius Roob {Julius Roob Dblpdccxebie}
+A memory interference analysis using a formal timing analyzer (WIP) | Mihail Asavoae {Mihail Asavoae Dblpefxigbb}; Oumaima Matoussi {Oumaima Matoussi Dblpcchxfhig}; Asmae Bouachtala {Asmae Bouachtala Dblpdccxeccd}; Hai-Dang Vu {Hai-Dang Vu Dblpcegxfdhi}; Mathieu Jan {Mathieu Jan Dblpjxmathieujan}
+Automated kernel fusion for GPU based on code motion | Junji Fukuhara {Junji Fukuhara Dblpcggxadfa}; Munehiro Takimoto {Munehiro Takimoto Dblpegxbgic}

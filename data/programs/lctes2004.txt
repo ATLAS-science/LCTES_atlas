@@ -1,0 +1,34 @@
+# LCTES 2004, held with PLDI 2004
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | David B. Whalley {David B. Whalley Dblpidxgjcc} [organizer]; Ron Cytron {Ron Cytron Dblpcxrcytron} [organizer]
+@session Papers | 
+GraalBench: a 3D graphics benchmark suite for mobile phones | Iosif Antochi {Iosif Antochi Dblpjfxgacj}; Ben H. H. Juurlink {Ben H. H. Juurlink Dblpicxccic}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}; Petri Liuha {Petri Liuha Dblpiaxgheb}
+Modeling and simulating electronic textile applications | Thomas Martin {Thomas Martin Dblpjdxfbadyb}; Mark T. Jones {Mark T. Jones Dblpjxmarktjones}; Joshua Nathaniel Edmison {Joshua Nathaniel Edmison Dblpadxcfhi}; Tanwir Sheikh {Tanwir Sheikh Dblpdjxdejh}; Zahi Nakad {Zahi Nakad Dblpeixejch}
+Spinach: a liberty-based simulator for programmable network interface architectures | Paul Willmann {Paul Willmann Dblpegxeej}; Michael Brogioli {Michael Brogioli Dblpgfxgdfd}; Vijay S. Pai {Vijay S. Pai Dblpafxefba}
+NDL: a domain-specific language for device drivers | Christopher L. Conway {Christopher L. Conway Dblpefxfffi}; Stephen A. Edwards {Stephen A. Edwards Dblpgaxfgdi}
+Asynchronous software thread integration for efficient software | Nagendra J. Kumar {Nagendra J. Kumar Dblpgcxghae}; Siddhartha Shivshankar {Siddhartha Shivshankar Dblpdgxcfa}; Alexander G. Dean {Alexander G. Dean Dblpjbxdegj}
+A formal concurrency model based architecture description language for synthesis of software development tools | Wei Qin {Wei Qin Dblphjxeibg}; Subramanian Rajagopalan {Subramanian Rajagopalan Dblpjixgidj}; Sharad Malik {Sharad Malik Dblphjxgjde}
+Procrastination scheduling in fixed priority real-time systems | Ravindra Jejurikar {Ravindra Jejurikar Dblphexcejg}; Rajesh K. Gupta {Rajesh K. Gupta Dblpcbdxjbdiyb}
+Power-efficient prefetching via bit-differential offset assignment on embedded processors | Xiaotong Zhuang {Xiaotong Zhuang Dblphbxbdbi}; Santosh Pande {Santosh Pande Dblpaixgice}
+Speculative software management of datapath-width for energy optimization | Gilles Pokam {Gilles Pokam Dblphixdbjg}; Olivier Rochecouste {Olivier Rochecouste Dblpejxdahj}; André Seznec {André Seznec Dblpaixgaee}; François Bodin {François Bodin Dblpgcxbbgg}
+Dynamic voltage scaling for real-time multi-task scheduling using buffers | Chaeseok Im {Chaeseok Im Dblpdixbegg}; Soonhoi Ha {Soonhoi Ha Dblphxsoonhoiha}
+A trace-based binary compilation framework for energy-aware computing | Lian Li {Lian Li Dblplxlianliaaac}; Jingling Xue {Jingling Xue Dblpxxjinglingxue}
+ESys.Net: a new solution for embedded systems modeling and simulation | James Lapalme {James Lapalme Dblpdjxcee}; El Mostapha Aboulhamid {El Mostapha Aboulhamid Dblpaxemaboulhamid}; Gabriela Nicolescu {Gabriela Nicolescu Dblpdjxbfig}; Luc Charest {Luc Charest Dblpggxbbbf}; François R. Boyer {François R. Boyer Dblpgcxfjha}; J. P. David {J. P. David Dblpdjxgbha}; Guy Bois {Guy Bois Dblpagxddg}
+XTREM: a power simulator for the Intel XScale® core | Gilberto Contreras {Gilberto Contreras Dblpfhxgcfh}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Jinzhan Peng {Jinzhan Peng Dblpfexgbgg}; Roy Ju {Roy Ju Dblpjxroydzchingju}; Guei-Yuan Lueh {Guei-Yuan Lueh Dblpbexggcj}
+Feedback driven instruction-set extension | Uwe Kastens {Uwe Kastens Dblpkxuwekastens}; Dinh Khoi Le {Dinh Khoi Le Dblpfaxdcj}; Adrian Slowik {Adrian Slowik Dblpsxadrianslowik}; Michael Thies {Michael Thies Dblpgexcaff}
+Compositional static instruction cache simulation | Kaustubh Patil {Kaustubh Patil Dblpefxbejf}; Kiran Seth {Kiran Seth Dblphjxgeeb}; Frank Mueller {Frank Mueller Dblpegxcjddyb}
+Measuring the cache interference cost in preemptive real-time systems | Johan Stärner {Johan Stärner Dblpfgxgaeh}; Lars Asplund {Lars Asplund Dblpjfxbbae}
+Adaptive code unloading for resource-constrained JVMs | Lingli Zhang {Lingli Zhang Dblpfgxdafe}; Chandra Krintz {Chandra Krintz Dblpihxbdbb}
+Advanced control flow in Java card programming | Peng Li {Peng Li Dblpidxgdfd}; Steve Zdancewic {Steve Zdancewic Dblpjjxdedh}
+Generating fast code from concurrent program dependence graphs | Jia Zeng {Jia Zeng Dblpdbxedf}; Cristian Soviani {Cristian Soviani Dblpbgxehbb}; Stephen A. Edwards {Stephen A. Edwards Dblpgaxfgdi}
+EMBARC: an efficient memory bank assignment algorithm for retargetable compilers | Jason Hiser {Jason Hiser Dblpiixfabb}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}
+Hardware-managed register allocation for embedded processors | Xiaotong Zhuang {Xiaotong Zhuang Dblphbxbdbi}; Tao Zhang {Tao Zhang Dblpbfxehhhyaadh}; Santosh Pande {Santosh Pande Dblpaixgice}
+A retargetable register allocation framework for embedded processors | Jean-Marc Daveau {Jean-Marc Daveau Dblpgexbcfg}; Thomas Thery {Thomas Thery Dblpcdxgha}; Thierry Lepley {Thierry Lepley Dblpgixfcab}; Miguel Santana {Miguel Santana Dblpfjxbdhe}
+Link-time optimization of ARM binaries | Bruno De Bus {Bruno De Bus Dblpagxfaec}; Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb}; Ludo Van Put {Ludo Van Put Dblphcxdcce}; Dominique Chanet {Dominique Chanet Dblpbhxfbbe}; Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+Optimizing for space and time usage with speculative partial redundancy elimination | Bernhard Scholz {Bernhard Scholz Dblpdfxcide}; R. Nigel Horspool {R. Nigel Horspool Dblphxrnigelhorspool}; Jens Knoop {Jens Knoop Dblpkxjensknoop}
+Finding effective compilation sequences | L. Almagor {L. Almagor Dblpgdxcfde}; Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Alexander Grosul {Alexander Grosul Dblpffxbddd}; Timothy J. Harvey {Timothy J. Harvey Dblpiaxbgfa}; Steven W. Reeves {Steven W. Reeves Dblpggxecac}; Devika Subramanian {Devika Subramanian Dblpjjxffah}; Linda Torczon {Linda Torczon Dblptxlindatorczon}; Todd Waterman {Todd Waterman Dblpfcxdiab}
+Code protection for resource-constrained embedded devices | Hendra Saputra {Hendra Saputra Dblpbaxeigi}; Guangyu Chen {Guangyu Chen Dblpcxguangyuchen}; Richard R. Brooks {Richard R. Brooks Dblpcaxbiia}; Narayanan Vijaykrishnan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}
+Input data reuse in compiling window operations onto reconfigurable hardware | Zhi Guo {Zhi Guo Dblpjbxebgf}; Betul Buyukkurt {Betul Buyukkurt Dblpdjxdeed}; Walid A. Najjar {Walid A. Najjar Dblpnxwalidanajjar}
+Flattening statecharts without explosions | Andrzej Wasowski {Andrzej Wasowski Dblpbixdddj}

@@ -1,0 +1,26 @@
+# LCTES 2001, held with PLDI 2001
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Seongsoo Hong {Seongsoo Hong Dblphdxfcie} [organizer]; Santosh Pande {Santosh Pande Dblpaixgice} [organizer]
+@session Papers | 
+An Accurate Instruction-Level Energy Consumption Model for Embedded RISC Processors | Sheayun Lee {Sheayun Lee Dblpigxhjg}; Andreas Ermedahl {Andreas Ermedahl Dblpbjxhhe}; Sang Lyul Min {Sang Lyul Min Dblpdexfbaj}; Naehyuck Chang {Naehyuck Chang Dblpiexfgde}
+Hybrid Run-time Power Management Technique for Real-time Embedded System with Voltage Scalable Processor | Minyoung Kim {Minyoung Kim Dblpdjdxfgbg}; Soonhoi Ha {Soonhoi Ha Dblphxsoonhoiha}
+Power-Aware Design Synthesis Techniques for Distributed Real-Time Systems | Dong-In Kang {Dong-In Kang Dblphdxbdceyb}; Stephen P. Crago {Stephen P. Crago Dblpjhxdibj}; Jinwoo Suh {Jinwoo Suh Dblpafxebcj}
+Combining Global Code and Data Compaction | Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb}; Bruno De Bus {Bruno De Bus Dblpagxfaec}; Koenraad De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}; Saumya K. Debray {Saumya K. Debray Dblpdxskdebray}
+Register Allocation for Banked Register File | Jinpyo Park {Jinpyo Park Dblpejxehd}; Je-Hyung Lee {Je-Hyung Lee Dblpcgxbigh}; Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}
+Loop Transformations for Architectures with Partitioned Register Banks | Xianglong Huang {Xianglong Huang Dblphaxcbfg}; Steve Carr {Steve Carr Dblpgexeeai}; Philip H. Sweany {Philip H. Sweany Dblpsxphiliphsweany}
+ENSEMBLE: A Communication Layer for Embedded Multi-Processor Systems | Sidney Cadot {Sidney Cadot Dblpgexceeg}; Frits Kuijlman {Frits Kuijlman Dblpfexghjh}; Koen Langendoen {Koen Langendoen Dblplxkoenlangendoen}; Kees van Reeuwijk {Kees van Reeuwijk Dblpgixegif}; Henk J. Sips {Henk J. Sips Dblpsxhjsips}
+Embedded Control Systems Development with Giotto | Thomas A. Henzinger {Thomas A. Henzinger Dblphxthomasahenzinger}; Benjamin Horowitz {Benjamin Horowitz Dblphgxdbig}; Christoph M. Kirsch {Christoph M. Kirsch Dblpkxcmkirsch}
+A Tool for Simulation and Fast Prototyping of Embedded Control Systems | Luigi Palopoli {Luigi Palopoli Dblppxluigipalopolic}; Giuseppe Lipari {Giuseppe Lipari Dblpcaxehcg}; Luca Abeni {Luca Abeni Dblpcbxdbha}; Marco Di Natale {Marco Di Natale Dblpedxfbaf}; Paolo Ancilotti {Paolo Ancilotti Dblpjjxgeab}; Fabio Conticelli {Fabio Conticelli Dblpbbxdfjg}
+MILAN: A Model Based Integrated Simulation Framework for Desgin of Embedded Suystems | Amol Bakshi {Amol Bakshi Dblpdbxdjha}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}; Ákos Lédeczi {Ákos Lédeczi Dblplxakosledeczi}
+Parametric Timing Analysis | Emilio Vivancos {Emilio Vivancos Dblphexbdff}; Christopher A. Healy {Christopher A. Healy Dblpehxbibh}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+Interval-Based Analysis of Software Processes | Dirk Ziegenbein {Dirk Ziegenbein Dblphdxbddh}; Fabian Wolf {Fabian Wolf Dblpcdxddai}; Kai Richter {Kai Richter Dblpfcxeajcyb}; Marek Jersak {Marek Jersak Dblphhxbagc}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Automatic Accurate Live Memory Analysis for Garbage-Collected Languages | Leena Unnikrishnan {Leena Unnikrishnan Dblphcxefif}; Scott D. Stoller {Scott D. Stoller Dblpajxghih}; Yanhong A. Liu {Yanhong A. Liu Dblpabxdjic}
+Generating Decision Trees for Decoding Binaries | Henrik Theiling {Henrik Theiling Dblpbcxdbjd}
+Dealing with Hardware in Embedded Software: A General Framework Based on the Devil Language | Fabrice Mérillon {Fabrice Mérillon Dblpdexehib}; Gilles Muller {Gilles Muller Dblpchxeeaf}
+Morphable Cache Architectures: Potential Benefits | Ismail Kadayif {Ismail Kadayif Dblpejxdbgi}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Narayanan Vijaykrishnan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}
+Software Pipelining Irregular Loops on the TMS320C6000 VLIW DSP Architecture | Elana D. Granston {Elana D. Granston Dblpcixeiii}; Eric Stotzer {Eric Stotzer Dblpfgxbaeh}; Joe Zbiciak {Joe Zbiciak Dblpebxbhij}
+ILP-based Instruction Scheduling for IA-64 | Daniel Kästner {Daniel Kästner Dblpjaxhhb}; Sebastian Winkel {Sebastian Winkel Dblpafxdbbh}
+C Compiler Design for an Industrial Network Processor | Jens Wagner {Jens Wagner Dblpiaxdgea}; Rainer Leupers {Rainer Leupers Dblpbexgdag}
+A Dynamic Programming Approach to Optimal Integrated Code Generation | Christoph W. Keßler {Christoph W. Keßler Dblpkxchristophwkessler}; Andrzej Bednarski {Andrzej Bednarski Dblphexficj}

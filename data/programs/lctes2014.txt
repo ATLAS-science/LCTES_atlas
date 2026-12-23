@@ -1,0 +1,24 @@
+# LCTES 2014, held with PLDI 2014
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Youtao Zhang {Youtao Zhang Dblpzxyoutaozhang} [organizer]; Prasad A. Kulkarni {Prasad A. Kulkarni Dblpfhxhjdf} [organizer]
+@session Papers | 
+Energy efficient data access techniques | David B. Whalley {David B. Whalley Dblpidxgjcc}
+Efficient code generation in a region-based dynamic binary translator | Tom Spink {Tom Spink Dblpbegxefhc}; Harry Wagstaff {Harry Wagstaff Dblpbdaxbdff}; Björn Franke {Björn Franke Dblpfgxedeb}; Nigel P. Topham {Nigel P. Topham Dblpdixeaca}
+CASM: optimized compilation of abstract state machines | Roland Lezuo {Roland Lezuo Dblpbbgxfafh}; Philipp Paulweber {Philipp Paulweber Dblpbegxeffj}; Andreas Krall {Andreas Krall Dblpkxandreaskrall}
+Combinatorial spill code optimization and ultimate coalescing | Roberto Castañeda Lozano {Roberto Castañeda Lozano Dblpdixihhj}; Mats Carlsson {Mats Carlsson Dblpcxmcarlsson}; Gabriel Hjort Blindell {Gabriel Hjort Blindell Dblpbdbxggae}; Christian Schulte {Christian Schulte Dblpsxchristianschulte}
+Cache-related preemption delay analysis for FIFO caches | Clément Ballabriga {Clément Ballabriga Dblpfjxejid}; Lee Kee Chong {Lee Kee Chong Dblpbcdxcjda}; Abhik Roychoudhury {Abhik Roychoudhury Dblpaexfiie}
+How to compute worst-case execution time by optimization modulo theory and a clever encoding of program semantics | Julien Henry {Julien Henry Dblpbbgxdaag}; Mihail Asavoae {Mihail Asavoae Dblpefxigbb}; David Monniaux {David Monniaux Dblpmxdavidmonniaux}; Claire Maiza {Claire Maiza Dblpgexcaid}
+WCET: aware dynamic instruction cache locking | Wenguang Zheng {Wenguang Zheng Dblpcdxbabhg}; Hui Wu {Hui Wu Dblpbhxjjfyb}
+Exploration of compiler optimization sequences using clustering-based selection | Luiz G. A. Martins {Luiz G. A. Martins Dblpfdxhfdi}; Ricardo Nobre {Ricardo Nobre Dblpjbxbbbde}; Alexandre C. B. Delbem {Alexandre C. B. Delbem Dblpjcxdjea}; Eduardo Marques {Eduardo Marques Dblphgxfceh}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}
+Partitioning data-parallel programs for heterogeneous MPSoCs: time and energy design space exploration | Kiran Chandramohan {Kiran Chandramohan Dblpdcxidcf}; Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}
+Energy efficient data access and storage through HW/SW co-design | Minyi Guo {Minyi Guo Dblpjjxghjh}
+Exploiting function similarity for code size reduction | Tobias J. K. Edler von Koch {Tobias J. K. Edler von Koch Dblpbfxiacf}; Björn Franke {Björn Franke Dblpfgxedeb}; Pranav Bhandarkar {Pranav Bhandarkar Dblpbegxefgh}; Anshuman Dasgupta {Anshuman Dasgupta Dblpbdxgdfh}
+ASAC: automatic sensitivity analysis for approximate computing | Pooja Roy {Pooja Roy Dblpbegxefgi}; Rajarshi Ray {Rajarshi Ray Dblpddxjhad}; Chundong Wang {Chundong Wang Dblpajxbbbfh}; Weng-Fai Wong {Weng-Fai Wong Dblpdhxbbed}
+em-SPADE: a compiler extension for checking rules extracted from processor specifications | Sandeep Chaudhary {Sandeep Chaudhary Dblpbegxefhg}; Sebastian Fischmeister {Sebastian Fischmeister Dblpfjxeibb}; Lin Tan {Lin Tan Dblpbdxdjfhyb}
+VOBLA: a vehicle for optimized basic linear algebra | Ulysse Beaugnon {Ulysse Beaugnon Dblpbegxefhe}; Alexey Kravets {Alexey Kravets Dblpbcgxfcca}; Sven van Haastregt {Sven van Haastregt Dblpahxbbeb}; Riyadh Baghdadi {Riyadh Baghdadi Dblpfgxbafeb}; David Tweed {David Tweed Dblpjhxdjbj}; Javed Absar {Javed Absar Dblpaxjavedabsar}; Anton Lokhmotov {Anton Lokhmotov Dblpeaxbaii}
+A framework to schedule parametric dataflow applications on many-core platforms | Vagelis Bebelis {Vagelis Bebelis Dblpbdhxcjgj}; Pascal Fradet {Pascal Fradet Dblpehxffjf}; Alain Girault {Alain Girault Dblpcdxgdfc}
+Improving performance of loops on DIAM-based VLIW architectures | Jinyong Lee {Jinyong Lee Dblpgdxjgah}; Jongwon Lee {Jongwon Lee Dblphixciej}; Jongeun Lee {Jongeun Lee Dblpgexfdhf}; Yunheung Paek {Yunheung Paek Dblpgfxdhfb}
+Superoptimization of memory subsystems | Joseph G. Wingbermuehle {Joseph G. Wingbermuehle Dblpdhxbadhc}; Ron K. Cytron {Ron Cytron Dblpcxrcytron}; Roger D. Chamberlain {Roger D. Chamberlain Dblpbcxcgjg}
+Lightweight and block-level concurrent sweeping for javascript garbage collection | Hongjune Kim {Hongjune Kim Dblpbeaxccec}; Seonmyeong Bak {Seonmyeong Bak Dblpbegxefgg}; Jaejin Lee {Jaejin Lee Dblpdaxiia}

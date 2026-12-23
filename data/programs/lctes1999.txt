@@ -1,0 +1,19 @@
+# LCTES 1999, held with PLDI 1999
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Y. Annie Liu {Yanhong A. Liu Dblpabxdjic} [organizer]; Reinhard Wilhelm {Reinhard Wilhelm Dblpwxreinhardwilhelm} [organizer]
+@session Papers | 
+Optimizing for Reduced Code Space using Genetic Algorithms | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Philip J. Schielke {Philip J. Schielke Dblpdjxciaa}; Devika Subramanian {Devika Subramanian Dblpjjxffah}
+Effective Exploitation of a Zero Overhead Loop Buffer | Gang-Ryung Uh {Gang-Ryung Uh Dblpcgxcggf}; Yuhong Wang {Yuhong Wang Dblpdixgcad}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Sanjay Jinturkar {Sanjay Jinturkar Dblpbhxgcig}; Chris Burns {Chris Burns Dblpegxfbdb}; Vincent Cao {Vincent Cao Dblpihxbhbh}
+Minimizing Cost of Local Variables Access for DSP-Processors | Erik Eckstein {Erik Eckstein Dblpcbxdffb}; Andreas Krall {Andreas Krall Dblpkxandreaskrall}
+Modulo Scheduling for the TMS320C6x VLIW DSP Architecture | Eric Stotzer {Eric Stotzer Dblpfgxbaeh}; Ernst L. Leiss {Ernst L. Leiss Dblpgixgjij}
+Pipeline Behavior Prediction for Superscalar Processors by Abstract Interpretation | Jörn Schneider {Jörn Schneider Dblpahxdefi}; Christian Ferdinand {Christian Ferdinand Dblpfxcferdinand}
+Live Memory Analysis for Garbage Collection in Embedded Systems | Patrik Persson {Patrik Persson Dblpgbxejaf}
+Scheduling Garbage Collector for Embedded Real-Time Systems | Taehyoun Kim {Taehyoun Kim Dblpahxeidi}; Naehyuck Chang {Naehyuck Chang Dblpiexfgde}; Namyun Kim {Namyun Kim Dblpbfxbjaf}; Heonshik Shin {Heonshik Shin Dblpaixehij}
+Table-based QoS Control for Embedded Real-Time Systems | Tomoyoshi Sugawara {Tomoyoshi Sugawara Dblpidxejaa}; Kosuke Tatsukawa {Kosuke Tatsukawa Dblphbxbegf}
+A Secure Dynamic Copy Protocol in Real-Time Secure Database Systems | Sungyoung Lee {Sungyoung Lee Dblpaixfhdgyb}; Byeong-Soo Jeong {Byeong-Soo Jeong Dblpgaxbcge}; Hyonwoo Seung {Hyonwoo Seung Dblpbfxdedd}
+Performance Re-engineering of Embedded Real-Time Systems | Minsoo Ryu {Minsoo Ryu Dblpjhxbjah}; Jungkeun Park {Jungkeun Park Dblpebxcfab}; Kimoon Kim {Kimoon Kim Dblpbexbagi}; Yangmin Seo {Yangmin Seo Dblpdaxghhf}; Seongsoo Hong {Seongsoo Hong Dblphdxfcie}
+A Software Synthesis Tool for Distributed Embedded System Design | Dong-In Kang {Dong-In Kang Dblphdxbdceyb}; Richard Gerber {Richard Gerber Dblpchxfebe}; Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}; Jeffrey K. Hollingsworth {Jeffrey K. Hollingsworth Dblphxjeffreykhollingsworth}; Manas Saksena {Manas Saksena Dblpajxghfe}
+Why SpecInt95 Should Not Be Used to Benchmark Embedded Systems Tools | Jakob Engblom {Jakob Engblom Dblpaixhd}
+Issues and Challenges in Developing Embedded Software for Information Appliances and Telecommunication Terminals | In Ryu {In Ryu Dblpccxfjaj}

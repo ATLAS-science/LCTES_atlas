@@ -1,0 +1,23 @@
+# LCTES 2024 (25th LCTES), held with PLDI 2024
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Aviral Shrivastava {Aviral Shrivastava Dblphexbggj} [organizer]; Yulei Sui {Yulei Sui Dblpfixbafgh} [organizer]
+@session Papers | 
+Accelerating Shared Library Execution in a DBT | Tom Spink {Tom Spink Dblpbegxefhc}; Björn Franke {Björn Franke Dblpfgxedeb}
+Efficient Implementation of Neural Networks Usual Layers on Fixed-Point Architectures | Dorra Ben Khalifa {Dorra Ben Khalifa Dblpcgexcfjc}; Matthieu Martel {Matthieu Martel Dblpicxdhde}
+TinySeg: Model Optimizing Framework for Image Segmentation on Tiny Embedded Systems | Byungchul Chae {Byungchul Chae Dblpdhhxebgc}; Jiae Kim {Jiae Kim Dblpcgexjhib}; Seonyeong Heo {Seonyeong Heo Dblpbhdxjibi}
+MixPert: Optimizing Mixed-Precision Floating-Point Emulation on GPU Integer Tensor Cores | Zejia Lin {Zejia Lin Dblpcibxbhddyb}; Aoyuan Sun {Aoyuan Sun Dblpdhixechh}; Xianwei Zhang {Xianwei Zhang Dblpbdfxicchyb}; Yutong Lu {Yutong Lu Dblpedxfgic}
+Optimistic and Scalable Global Function Merging | Kyungwoo Lee {Kyungwoo Lee Dblpecxgefa}; Manman Ren {Manman Ren Dblpegxbejf}; Ellis Hoag {Ellis Hoag Dblpcbixhfab}
+Language-Based Deployment Optimization for Random Forests (Invited Paper) | Jannik Malcher {Jannik Malcher Dblpdhixeddj}; Daniel Biebert {Daniel Biebert Dblpdejxbabi}; Kuan-Hsun Chen {Kuan-Hsun Chen Dblpbgdxjded}; Sebastian Buschjäger {Sebastian Buschjäger Dblpcbaxedag}; Christian Hakert {Christian Hakert Dblpcdixedid}; Jian-Jia Chen {Jian-Jia Chen Dblphaxbjgb}
+SmartVisor: User-Friendly Hypervisor for Mobile Robots | Guanyu Chen {Guanyu Chen Dblpbjcxhgbj}; Pan Lv {Pan Lv Dblpcfxjfbi}; Hong Li {Hong Li Dblpjdxgcde}; Guoqing Yang {Guoqing Yang Dblpijxcejf}
+Orchestrating Multiple Mixed Precision Models on a Shared Precision-Scalable NPU | Kiung Jung {Kiung Jung Dblpbhxcjgb}; Seok Namkoong {Seok Namkoong Dblpdhixfeid}; Hongjun Um {Hongjun Um Dblpddaxciif}; Hyejun Kim {Hyejun Kim Dblpdeixhghd}; Youngsok Kim {Youngsok Kim Dblpbehxbaab}; Yongjun Park {Yongjun Park Dblpcdxhefdyb}
+WoCA: Avoiding Intermittent Execution in Embedded Systems by Worst-Case Analyses with Device States | Phillip Raffeck {Phillip Raffeck Dblpbhjxdccc}; Johannes Maier {Johannes Maier Dblpjcxbhh}; Peter Wägemann {Peter Wägemann Dblpbggxgjcd}
+Unmasking the Lurking: Malicious Behavior Detection for IoT Malware with Multi-label Classification | Ruitao Feng {Ruitao Feng Dblpdjxbagfbye}; Sen Li {Sen Li Dblphgxfjgf}; Sen Chen {Sen Chen Dblpbiaxicbiyb}; Mengmeng Ge {Mengmeng Ge Dblpgaxbacjjyd}; Xuewei Li {Xuewei Li Dblpedxdigjyb}; Xiaohong Li {Xiaohong Li Dblpaixceijyb}
+TWFuzz: Fuzzing Embedded Systems with Three Wires | Zhongwen Feng {Zhongwen Feng Dblpdhixebia}; Junyan Ma {Junyan Ma Dblpdcxiagh}
+OpenMP-RT: Native Pragma Support for Real-Time Tasks and Synchronization with LLVM under Linux | Brayden McDonald {Brayden McDonald Dblpdcdxcajj}; Frank Mueller {Frank Mueller Dblpegxcjddyb}
+EVMBT: A Binary Translation Scheme for Upgrading EVM Smart Contracts to WASM | Weimin Chen {Weimin Chen Dblpdfxjgg}; Xiapu Luo {Xiapu Luo Dblpfdxbfgf}; Haoyu Wang {Haoyu Wang Dblpfaxiejjyb}; Heming Cui {Heming Cui Dblpfjxffgf}; Shuyu Zheng {Shuyu Zheng Dblpbjhxidhg}; Xuanzhe Liu {Xuanzhe Liu Dblpaixcbgb}
+CodeExtract: Enhancing Binary Code Similarity Detection with Code Extraction Techniques | Lichen Jia {Lichen Jia Dblpcjhxfgeh}; Chenggang Wu {Chenggang Wu Dblpfbxdfcjyc}; Peihua Zhang {Peihua Zhang Dblpbbjxdaig}; Zhe Wang {Zhe Wang Dblphfxdbfiybh}
+Foundations for a Rust-Like Borrow Checker for C | Tiago Silva {Tiago Silva Dblpdhxbjff}; João Bispo {João Bispo Dblpiaxgiac}; Tiago Carvalho {Tiago Carvalho Dblpahxbagjjyb}
+Enhancing Code Vulnerability Detection via Vulnerability-Preserving Data Augmentation | Shangqing Liu {Shangqing Liu Dblpcahxigfd}; Wei Ma {Wei Ma Dblpdcxdcybe}; Jian Wang {Jian Wang Dblpdjxeejygh}; Xiaofei Xie {Xiaofei Xie Dblpbchxahbd}; Ruitao Feng {Ruitao Feng Dblpdjxbagfbye}; Yang Liu {Yang Liu Dblpfbxdhbayd}
+A Flexible-Granularity Task Graph Representation and Its Generation from C Applications (WIP) | Tiago Santos {Tiago Santos Dblpehxjfjc}; João Bispo {João Bispo Dblpiaxgiac}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}

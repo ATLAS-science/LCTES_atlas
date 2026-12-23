@@ -1,0 +1,23 @@
+# LCTES 1995 (1st LCTES), held with PLDI 1995
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Richard Gerber {Richard Gerber Dblpchxfebe} [organizer]; Thomas J. Marlowe {Thomas J. Marlowe Dblpfixdddd} [organizer]
+@session Papers | 
+Predicting the Worst-Case Execution Time of the Concurrent Execution of Instructions and Cycle-Stealing DMA I/O Operations | Tai-Yi Huang {Tai-Yi Huang Dblpaixceja}; Jane W.-S. Liu {Jane W.-S. Liu Dblplxjanewsliu}
+Scheduling of Hard Aperiodic Tasks in Hybrid Static/Dynamic Priority Systems | Jongwon Lee {Jongwon Lee Dblphixciej}; Sungyoung Lee {Sungyoung Lee Dblpaixfhdgyb}; Hyungill Kim {Hyungill Kim Dblpabxgci}
+Worst-Case Execution Time Analysis on Modern Processors | Kelvin D. Nilsen {Kelvin D. Nilsen Dblpdgxddfb}; Bernt Rygg {Bernt Rygg Dblpjgxbjfe}
+Re-usable Software Design for Programmable Logic Controllers | Flavio Bonfatti {Flavio Bonfatti Dblpcjxcfcf}; Gianni Gadda {Gianni Gadda Dblpggxbahb}; Paola Daniela Monari {Paola Daniela Monari Dblpiixcgdh}
+Language Constructs and Transformation for Hard Real-time Systems | Tai M. Chung {Tai M. Chung Dblpjgxehc}; Henry G. Dietz {Henry G. Dietz Dblpdxhenrygdietz}
+RTsynchronizer: Language Support for Real-Time Specifications in Distributed Systems | Shangping Ren {Shangping Ren Dblpadxgbee}; Gul Agha {Gul Agha Dblpaxgulaagha}
+Software Synthesis for Real-Time Information Processing Systems | Filip Thoen {Filip Thoen Dblpjgxeahb}; Marco Cornero {Marco Cornero Dblpgexbbjd}; Gert Goossens {Gert Goossens Dblpagxchdj}; Hugo De Man {Hugo De Man Dblpaexcdhh}
+Verus: A Tool for Quantitative Analysis of Finite-State Real-Time Systems | Sérgio Vale Aguiar Campos {Sérgio Vale Aguiar Campos Dblpabxcheg}; Edmund M. Clarke {Edmund M. Clarke Dblpcxedmundmclarke}; Wilfredo R. Marrero {Wilfredo R. Marrero Dblpidxbbee}; Marius Minea {Marius Minea Dblpiexedbf}
+Static Timing Analysis of Real-Time Systems | Muriel Jourdan {Muriel Jourdan Dblpjxmurieljourdan}; Florence Maraninchi {Florence Maraninchi Dblpmxflorencemaraninchi}
+Performance Analysis of Embedded Software Using Implicit Path Enumeration | Yau-Tsun Steven Li {Yau-Tsun Steven Li Dblpcbxfiej}; Sharad Malik {Sharad Malik Dblphjxgjde}
+Supporting User-Friendly Analysis of Timing Constraints | Lo Ko {Lo Ko Dblpifxbjgi}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Marion G. Harmon {Marion G. Harmon Dblphexdfgc}
+The Cluster Compiler - A Tool for the Design of Time-Triggered Real-Time Systems | Hermann Kopetz {Hermann Kopetz Dblpkxhermannkopetz}; Roman Nossal {Roman Nossal Dblpjixjifh}
+WindView: A Tool for Understanding Real-time Embedded Software Through System Visualization | David N. Wilner {David N. Wilner Dblpebxcifd}
+Appropriate Interfaces Between Design Tools, Languages, Compilers and Runtimes in Real-Time Systems (Panel) | Richard Gerber {Richard Gerber Dblpchxfebe}; Steven W. K. Tjiang {Steven W. K. Tjiang Dblpedxbgj}; David B. Whalley {David B. Whalley Dblpidxgjcc}; David N. Wilner {David N. Wilner Dblpebxcifd}; Michael Wolfe {Michael Wolfe Dblpacxbce}
+Compiler Support for Software-Based Cache Partitioning | Frank Mueller {Frank Mueller Dblpegxcjddyb}
+Automatic Generation of Scheduling and Communication Code in Real-Time Parallel Programs | André Bakkers {André Bakkers Dblpgixjid}; Johan Sunter {Johan Sunter Dblphixdhha}; Evert Ploeg {Evert Ploeg Dblpgbxbbfi}
+The ControlShell Component-Based Real-Time Programming System, and its Application to the Marsokhod Martian Rover | Stanley A. Schneider {Stanley A. Schneider Dblpajxcdeg}; Vincent W. Chen {Vincent W. Chen Dblpicxdbbb}; Jay Steele {Jay Steele Dblpjdxefie}; Gerardo Pardo-Castellote {Gerardo Pardo-Castellote Dblpigxeii}

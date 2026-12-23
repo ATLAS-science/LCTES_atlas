@@ -1,0 +1,18 @@
+# LCTES 2017 (18th LCTES), held with PLDI 2017
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Vijay Nagarajan {Vijay Nagarajan Dblpcexbjhc} [organizer]; Zili Shao {Zili Shao Dblpaixgief} [organizer]
+@session Papers | 
+AOT vs. JIT: impact of profile data on code quality | April W. Wade {April W. Wade Dblpcabxdbej}; Prasad A. Kulkarni {Prasad A. Kulkarni Dblpfhxhjdf}; Michael R. Jantz {Michael R. Jantz Dblpeixhjig}
+Adaptive optimization for OpenCL programs on embedded heterogeneous systems | Ben Taylor {Ben Taylor Dblpeaxjfiiyb}; Vicent Sanz Marco {Vicent Sanz Marco Dblpcabxdbef}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}
+Auto-vectorization for image processing DSLs | Oliver Reiche {Oliver Reiche Dblpbeexeehb}; Christof Kobylko {Christof Kobylko Dblpfcxbafdg}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Dynamic translation of structured Loads/Stores and register mapping for architectures with SIMD extensions | Sheng-Yu Fu {Sheng-Yu Fu Dblpbgbxaiad}; Ding-Yong Hong {Ding-Yong Hong Dblpedxefjg}; Yu-Ping Liu {Yu-Ping Liu Dblpehxbaghj}; Jan-Jan Wu {Jan-Jan Wu Dblpijxbjhi}; Wei-Chung Hsu {Wei-Chung Hsu Dblpagxgdgi}
+Optimal functional unit assignment and voltage selection for pipelined MPSoC with guaranteed probability on time performance | Weiwen Jiang {Weiwen Jiang Dblpbfbxefcj}; Edwin Hsing-Mean Sha {Edwin Hsing-Mean Sha Dblpchxcdhg}; Qingfeng Zhuge {Qingfeng Zhuge Dblphdxbjih}; Hailiang Dong {Hailiang Dong Dblpcabxdbgc}; Xianzhang Chen {Xianzhang Chen Dblpbfjxghbf}
+Integrated IoT programming with selective abstraction | Gyeongmin Lee {Gyeongmin Lee Dblpbjbxfahj}; Seonyeong Heo {Seonyeong Heo Dblpbhdxjibi}; Bongjun Kim {Bongjun Kim Dblpcbxhbjf}; Jong Kim {Jong Kim Dblpegxccbh}; Hanjun Kim {Hanjun Kim Dblpcjxhjde}
+Towards SMT-based LTL model checking of clock constraint specification language for real-time and embedded systems | Min Zhang {Min Zhang Dblpidxfdecyc}; Yunhui Ying {Yunhui Ying Dblpcabxdbbh}
+Integrating task scheduling and cache locking for multicore real-time embedded systems | Wenguang Zheng {Wenguang Zheng Dblpcdxbabhg}; Hui Wu {Hui Wu Dblpbhxjjfyb}; Chuanyao Nie {Chuanyao Nie Dblpbjaxfgfa}
+Towards memory-efficient processing-in-memory architecture for convolutional neural networks | Yi Wang {Yi Wang Dblpghxggejyd}; Mingxu Zhang {Mingxu Zhang Dblpfgxbacah}; Jing Yang {Jing Yang Dblpgcxfidjybi}
+Unified nvTCAM and sTCAM architecture for improving packet matching performance | Xianzhong Ding {Xianzhong Ding Dblpbjixhhjf}; Zhiyong Zhang {Zhiyong Zhang Dblpadxfcheyg}; Zhiping Jia {Zhiping Jia Dblpjjxggfe}; Lei Ju {Lei Ju Dblpjhxdhjbyb}; Mengying Zhao {Mengying Zhao Dblphdxbbegh}; Huawei Huang {Huawei Huang Dblpidxbhj}
+A lightweight progress maximization scheduler for non-volatile processor under unstable energy harvesting | Chen Pan {Chen Pan Dblphhxdjjb}; Mimi Xie {Mimi Xie Dblpbfbxgcah}; Yongpan Liu {Yongpan Liu Dblpbfxceig}; Yanzhi Wang {Yanzhi Wang Dblpefxhhdhyb}; Chun Jason Xue {Chun Jason Xue Dblpxxchunjasonxue}; Yuangang Wang {Yuangang Wang Dblpfdxgicc}; Yiran Chen {Yiran Chen Dblpiaxbgeb}; Jingtong Hu {Jingtong Hu Dblpdhxdeab}
+OSEK-V: application-specific RTOS instantiation in hardware | Christian Dietrich {Christian Dietrich Dblpdaxfjfgyb}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}

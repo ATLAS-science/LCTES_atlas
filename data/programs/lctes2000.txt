@@ -1,0 +1,23 @@
+# LCTES 2000, held with PLDI 2000
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson} [organizer]; Sang Lyul Min {Sang Lyul Min Dblpdexfbaj} [organizer]
+@session Papers | 
+Randomization-Based Approaches for Dynamic Priority Scheduling of Aperiodic Messages on a CAN Network | Lucia Lo Bello {Lucia Lo Bello Dblplxlucialobello}; Orazio Mirabella {Orazio Mirabella Dblpbaxccg}
+Complex Reactive Control with Simple Synchronous Models | Reinhard Budde {Reinhard Budde Dblpgaxbgfi}; Axel Poigné {Axel Poigné Dblpbaxgaje}
+Optimistic Secure Real-Time Concurrency Control Using Multiple Data Version | Byeong-Soo Jeong {Byeong-Soo Jeong Dblpgaxbcge}; Daeho Kim {Daeho Kim Dblpcjxggb}; Sungyoung Lee {Sungyoung Lee Dblpaixfhdgyb}
+Array Reference Allocation Using SSA-Form and Live Range Growth | Marcelo Silva Cintra {Marcelo Silva Cintra Dblpefxcebc}; Guido Araujo {Guido Araujo Dblpaxguidoaraujo}
+PROPAN: A Retargetable System for Postpass Optimisations and Analyses | Daniel Kästner {Daniel Kästner Dblpjaxhhb}
+A Framework for Enhancing Code Quality in Limited Register Set Embedded Processors | Deepankar Bairagi {Deepankar Bairagi Dblpbexfgcc}; Santosh Pande {Santosh Pande Dblpaixgice}; Dharma P. Agrawal {Dharma P. Agrawal Dblpaxdharmapagrawal}
+A Stochastic Framework for Co-synthesis of Real-Time Systems | Shampa Chakraverty {Shampa Chakraverty Dblpecxbfg}; C. P. Ravikumar {C. P. Ravikumar Dblpcbxdggg}
+A Fault Tolerance Extension to the Embedded CORBA for the CAN Bus Systems | Gwangil Jeon {Gwangil Jeon Dblpaaxgdbc}; Tae-Hyung Kim {Tae-Hyung Kim Dblpcaxgadayd}; Seongsoo Hong {Seongsoo Hong Dblphdxfcie}; Sunil Kim {Sunil Kim Dblpgixecfd}
+A Real-Time Animator for Hybrid Systems | Tobias Amnell {Tobias Amnell Dblpfjxeaid}; Alexandre David {Alexandre David Dblpagxfgac}; Wang Yi {Wang Yi Dblpyxwangyi}
+Reordering Memory Bus Transactions for Reduced Power Consumption | Bruce R. Childers {Bruce R. Childers Dblpaaxjb}; Tarun Nakra {Tarun Nakra Dblpbaxcheg}
+A Power Efficient Cache Structure for Embedded Processors Based on the Dual Cache Structure | Gi-Ho Park {Gi-Ho Park Dblpdexfbd}; Kil-Whan Lee {Kil-Whan Lee Dblpijxeidg}; Jae-Hyuk Lee {Jae-Hyuk Lee Dblpgfxbbcf}; Tack-Don Han {Tack-Don Han Dblphjxcgie}; Shin-Dug Kim {Shin-Dug Kim Dblpegxbifd}
+Approximation of Worst-Case Execution Time for Preemptive Multitasking Systems | Matteo Corti {Matteo Corti Dblpicxjjcyc}; Roberto Brega {Roberto Brega Dblpjixghdf}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}
+A Design and Implementation of a Remote Debugging Environment for Embedded Internet Software | Kwangyong Lee {Kwangyong Lee Dblpaexibi}; Chaedeok Lim {Chaedeok Lim Dblpjcxbijg}; Kisok Kong {Kisok Kong Dblphgxdabc}; Heung-Nam Kim {Heung-Nam Kim Dblpbdxgeca}
+Optimizing Code Size through Procedural Abstraction | Johan Runeson {Johan Runeson Dblpddxcd}; Sven-Olof Nyström {Sven-Olof Nyström Dblpghxfeig}; Jan Sjödin {Jan Sjödin Dblpegxfeff}
+Automatic Validation of Code-Improving Transformations | Robert van Engelen {Robert van Engelen Dblpvxrobertavanengelen}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Xin Yuan {Xin Yuan Dblphixhbdyb}
+Towards Energy-Aware Iteration Space Tiling | Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Narayanan Vijaykrishnan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}; Hyun Suk Kim {Hyun Suk Kim Dblpfgxehee}
+An Integrated Push/Pull Buffer Management Method in Multimedia Communication Environments | Sungyoung Lee {Sungyoung Lee Dblpaixfhdgyb}; Hyonwoo Seung {Hyonwoo Seung Dblpbfxdedd}; Taewoong Jeon {Taewoong Jeon Dblpedxgfhe}

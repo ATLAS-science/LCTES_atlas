@@ -1,0 +1,24 @@
+# LCTES 2013, held with PLDI 2013
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Björn Franke {Björn Franke Dblpfgxedeb} [organizer]; Jingling Xue {Jingling Xue Dblpxxjinglingxue} [organizer]
+@session Papers | 
+HW/SW co-designed acceleration of dynamic languages | Youfeng Wu {Youfeng Wu Dblpbexdbi}
+Low cost control flow protection using abstract control signatures | Daya Shanker Khudia {Daya Shanker Khudia Dblpeixbaggb}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Boosting efficiency of fault detection and recovery throughapplication-specific comparison and checkpointing | Hao Chen {Hao Chen Dblpbhfxddce}; Chengmo Yang {Chengmo Yang Dblpagxeeab}
+A JVM for soft-error-prone embedded systems | Isabella Stilkerich {Isabella Stilkerich Dblpbdaxhhfc}; Michael Strotz {Michael Strotz Dblpbdaxhgjb}; Christoph Erhardt {Christoph Erhardt Dblpedxbbfcb}; Martin Hoffmann {Martin Hoffmann Dblpjjxehgayb}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}; Fabian Scheler {Fabian Scheler Dblpajxebec}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+Improving processor efficiency by statically pipelining instructions | Ian Finlayson {Ian Finlayson Dblpbbfxgidb}; Brandon Davis {Brandon Davis Dblpbdaxhhgf}; Peter Gavin {Peter Gavin Dblpbexhbcg}; Gang-Ryung Uh {Gang-Ryung Uh Dblpcgxcggf}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Magnus Själander {Magnus Själander Dblpfdxbhch}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}
+LUCAS: latency-adaptive unified cluster assignment and instruction scheduling | Vasileios Porpodas {Vasileios Porpodas Dblpcdxdjb}; Marcelo Cintra {Marcelo Cintra Dblphdxfeha}
+Practical speculative parallelization of variable-length decompression algorithms | Hakbeom Jang {Hakbeom Jang Dblpbdaxhgjj}; Channoh Kim {Channoh Kim Dblpbdaxhgfd}; Jae W. Lee {Jae W. Lee Dblpcbxegif}
+Program performance spectrum | Sudipta Chattopadhyay {Sudipta Chattopadhyay Dblpcbxhggayb}; Lee Kee Chong {Lee Kee Chong Dblpbcdxcjda}; Abhik Roychoudhury {Abhik Roychoudhury Dblpaexfiie}
+Non-intrusive program tracing and debugging of deployed embedded systems through side-channel analysis | Carlos Moreno {Carlos Moreno Dblpdaxjjhdyc}; Sebastian Fischmeister {Sebastian Fischmeister Dblpfjxeibb}; M. Anwar Hasan {M. Anwar Hasan Dblphxmanwarhasan}
+The role of C in the dark ages of multi-core | Marcel Beemster {Marcel Beemster Dblpgixcbee}
+FTL2: a hybrid flash translation layer with logging for write reduction in flash memory | Tianzheng Wang {Tianzheng Wang Dblpfhxbajeiyb}; Duo Liu {Duo Liu Dblpjbxgcayc}; Yi Wang {Yi Wang Dblpghxggejyd}; Zili Shao {Zili Shao Dblpaixgief}
+Compiler directed write-mode selection for high performance low power volatile PCM | Qing'an Li {Qing'an Li Dblpgdxidhi}; Lei Jiang {Lei Jiang Dblpjgxbjjeyb}; Youtao Zhang {Youtao Zhang Dblpzxyoutaozhang}; Yanxiang He {Yanxiang He Dblpfhxibhe}; Chun Jason Xue {Chun Jason Xue Dblpxxchunjasonxue}
+BLog: block-level log-block management for NAND flash memorystorage systems | Yong Guan {Yong Guan Dblpaexgag}; Guohui Wang {Guohui Wang Dblpeixcdjg}; Yi Wang {Yi Wang Dblpghxggejyd}; Renhai Chen {Renhai Chen Dblpbbjxddid}; Zili Shao {Zili Shao Dblpaixgief}
+A two-step optimization technique for functions placement, partitioning, and priority assignment in distributed systems | Asma Mehiaoui {Asma Mehiaoui Dblpbbjxbgjf}; Ernest Wozniak {Ernest Wozniak Dblpfcxbaeae}; Sara Tucci Piergiovanni {Sara Tucci Piergiovanni Dblppxsaratuccipiergiovanni}; Chokri Mraidha {Chokri Mraidha Dblpcjxgjbi}; Marco Di Natale {Marco Di Natale Dblpedxfbaf}; Haibo Zeng {Haibo Zeng Dblpgdxcchjyb}; Jean-Philippe Babau {Jean-Philippe Babau Dblpjjxeheh}; Laurent Lemarchand {Laurent Lemarchand Dblpadxjia}; Sébastien Gérard {Sébastien Gérard Dblpgxsebastiengerard}
+Buffer minimization in earliest-deadline first scheduling of dataflow graphs | Adnan Bouakaz {Adnan Bouakaz Dblpfaxjfhi}; Jean-Pierre Talpin {Jean-Pierre Talpin Dblpegxehji}
+Automatic dataflow model extraction from modal real-time stream processing applications | Stefan J. Geuns {Stefan J. Geuns Dblpjaxbaafb}; Joost P. H. M. Hausmans {Joost P. H. M. Hausmans Dblpjjxbaafc}; Marco Jan Gerrit Bekooij {Marco Jan Gerrit Bekooij Dblpihxdhid}
+Portable mapping of openMP to multicore embedded systems using MCA APIs | Cheng Wang {Cheng Wang Dblpfexcagcyb}; Sunita Chandrasekaran {Sunita Chandrasekaran Dblpcixcicg}; Peng Sun {Peng Sun Dblpiixgbj}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}; Jim Holt {Jim Holt Dblpbaxccaa}
+Combined WCET analysis of bitcode and machine code using control-flow relation graphs | Benedikt Huber {Benedikt Huber Dblpbfxhffh}; Daniel Prokesch {Daniel Prokesch Dblpbbgxjcha}; Peter P. Puschner {Peter P. Puschner Dblpjaxdafa}

@@ -1,0 +1,21 @@
+# LCTES 2021 (22nd LCTES), held with PLDI 2021
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jörg Henkel {Jörg Henkel Dblphxjorghenkel} [organizer]; Xu Liu {Xu Liu Dblpjdxdbgh} [organizer]
+@session Papers | 
+Robust I/O-compute concurrency for machine learning pipelines in constrained cyber-physical devices | Jayaraj Poroor {Jayaraj Poroor Dblpeixjhb}; Akash Lal {Akash Lal Dblpchxbaai}; Sandesh Ghanta {Sandesh Ghanta Dblpcjhxfajd}
+Better atomic writes by exposing the flash out-of-band area to file systems | Hongwei Qin {Hongwei Qin Dblpbgbxbibj}; Dan Feng {Dan Feng Dblpeixfjdjyb}; Wei Tong {Wei Tong Dblpbbxeheayb}; Yutong Zhao {Yutong Zhao Dblpbccxfede}; Sheng Qiu {Sheng Qiu Dblpbbgxjgha}; Fei Liu {Fei Liu Dblpgexbdfa}; Shu Li {Shu Li Dblpggxgifc}
+MaPHeA: a lightweight memory hierarchy-aware profile-guided heap allocation framework | Deok-Jae Oh {Deok-Jae Oh Dblpcjhxfbfd}; Yaebin Moon {Yaebin Moon Dblpcjaxeaaa}; Eojin Lee {Eojin Lee Dblpbjjxhcacyb}; Tae Jun Ham {Tae Jun Ham Dblpbdaxhgcc}; Yongjun Park {Yongjun Park Dblpcdxhefdyb}; Jae W. Lee {Jae W. Lee Dblpcbxegif}; Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}
+Automatic mapping and code optimization for OpenCL kernels on FT-matrix architecture (WIP paper) | Xiaolei Zhao {Xiaolei Zhao Dblpbecxbgfc}; Mei Wen {Mei Wen Dblpjbxgaej}; Zhaoyun Chen {Zhaoyun Chen Dblpbfaxeief}; Yang Shi {Yang Shi Dblpbfxfcddyi}; Chunyuan Zhang {Chunyuan Zhang Dblpadxchci}
+CHaNAS: coordinated search for network architecture and scheduling policy | Weiwei Chen {Weiwei Chen Dblpgixjcf}; Ying Wang {Ying Wang Dblpjexdbaeyb}; Gangliang Lin {Gangliang Lin Dblpcjhxfece}; Chengsi Gao {Chengsi Gao Dblpcgaxidha}; Cheng Liu {Cheng Liu Dblpbfxcciiyi}; Lei Zhang {Lei Zhang Dblpgexfgggyi}
+Annotate once - analyze anywhere: context-aware WCET analysis by user-defined abstractions | Simon Schuster {Simon Schuster Dblpcbfxcdde}; Peter Wägemann {Peter Wägemann Dblpbggxgjcd}; Peter Ulbrich {Peter Ulbrich Dblpdcxifej}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+Optimus: towards optimal layer-fusion on deep learning processors | Xuyi Cai {Xuyi Cai Dblpcgexcgje}; Ying Wang {Ying Wang Dblpjexdbaeyb}; Lei Zhang {Lei Zhang Dblpgexfgggyi}
+WasmAndroid: a cross-platform runtime for native programming languages on Android (WIP paper) | Elliott Wen {Elliott Wen Dblpbifxdjdj}; Gerald Weber {Gerald Weber Dblpwxgeraldweber}; Suranga Nanayakkara {Suranga Nanayakkara Dblpabxjdai}
+Simple, light, yet formally verified, global common subexpression elimination and loop-invariant code motion | David Monniaux {David Monniaux Dblpmxdavidmonniaux}; Cyril Six {Cyril Six Dblpciaxeieh}
+Data-flow-sensitive fault-space pruning for the injection of transient hardware faults | Oskar Pusz {Oskar Pusz Dblpccbxciie}; Christian Dietrich {Christian Dietrich Dblpdaxfjfgyb}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}
+HyFM: function merging for free | Rodrigo C. O. Rocha {Rodrigo C. O. Rocha Dblpbfgxegcb}; Pavlos Petoumenos {Pavlos Petoumenos Dblpadxgda}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}; Murray Cole {Murray Cole Dblpidxhig}; Kim M. Hazelwood {Kim M. Hazelwood Dblphhxbbbh}; Hugh Leather {Hugh Leather Dblpehxffdf}
+Break dancing: low overhead, architecture neutral software branch tracing | Gabriel Marin {Gabriel Marin Dblpfhxfeje}; Alexey Alexandrov {Alexey Alexandrov Dblpcjhxfhee}; Tipp Moseley {Tipp Moseley Dblpffxgafd}
+ARINC 653-inspired regularity-based resource partitioning on xen | Pavan Kumar Paluri {Pavan Kumar Paluri Dblpcfbxaaee}; Guangli Dai {Guangli Dai Dblpccexfbej}; Albert Mo Kim Cheng {Albert Mo Kim Cheng Dblpcxamkcheng}
+Selective path-sensitive interval analysis (WIP paper) | Bharti Chimdyalwar {Bharti Chimdyalwar Dblpcaxjcfh}; Shrawan Kumar {Shrawan Kumar Dblpdbxejgeyb}
+Cache abstraction for data race detection in heterogeneous systems with non-coherent accelerators | May Young {May Young Dblpcjhxfgaf}; Alan J. Hu {Alan J. Hu Dblpabxchbc}; Guy G. F. Lemieux {Guy G. F. Lemieux Dblpjdxgded}

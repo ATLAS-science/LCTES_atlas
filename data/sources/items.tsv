@@ -1,0 +1,656 @@
+# One row per programme item of LCTES (LCT-RTS). Read by tools/import_items.py.
+year	kind	title	people	source
+1995	session	Organizers		https://dblp.org/db/conf/lctrts/
+1995	talk	Organizing committee	Richard Gerber [organizer]#27/5414;Thomas J. Marlowe [organizer]#58/3333	https://dblp.org/db/conf/lctrts/
+1995	session	Papers		https://dblp.org/db/conf/lctrts/
+1995	paper	Predicting the Worst-Case Execution Time of the Concurrent Execution of Instructions and Cycle-Stealing DMA I/O Operations	Tai-Yi Huang#08/2490;Jane W.-S. Liu#l/JaneWSLiu	https://dblp.org/db/conf/lctrts/
+1995	paper	Scheduling of Hard Aperiodic Tasks in Hybrid Static/Dynamic Priority Systems	Jongwon Lee#78/2849;Sungyoung Lee#08/5736-1;Hyungill Kim#01/628	https://dblp.org/db/conf/lctrts/
+1995	paper	Worst-Case Execution Time Analysis on Modern Processors	Kelvin D. Nilsen#36/3351;Bernt Rygg#96/1954	https://dblp.org/db/conf/lctrts/
+1995	paper	Re-usable Software Design for Programmable Logic Controllers	Flavio Bonfatti#29/2525;Gianni Gadda#66/1071;Paola Daniela Monari#88/2637	https://dblp.org/db/conf/lctrts/
+1995	paper	Language Constructs and Transformation for Hard Real-time Systems	Tai M. Chung#96/472;Henry G. Dietz#d/HenryGDietz	https://dblp.org/db/conf/lctrts/
+1995	paper	RTsynchronizer: Language Support for Real-Time Specifications in Distributed Systems	Shangping Ren#03/6144;Gul Agha#a/GulAAgha	https://dblp.org/db/conf/lctrts/
+1995	paper	Software Synthesis for Real-Time Information Processing Systems	Filip Thoen#96/4071;Marco Cornero#64/1193;Gert Goossens#06/2739;Hugo De Man#04/2377	https://dblp.org/db/conf/lctrts/
+1995	paper	Verus: A Tool for Quantitative Analysis of Finite-State Real-Time Systems	Sérgio Vale Aguiar Campos#01/2746;Edmund M. Clarke#c/EdmundMClarke;Wilfredo R. Marrero#83/1144;Marius Minea#84/4315	https://dblp.org/db/conf/lctrts/
+1995	paper	Static Timing Analysis of Real-Time Systems	Muriel Jourdan#j/MurielJourdan;Florence Maraninchi#m/FlorenceMaraninchi	https://dblp.org/db/conf/lctrts/
+1995	paper	Performance Analysis of Embedded Software Using Implicit Path Enumeration	Yau-Tsun Steven Li#21/5849;Sharad Malik#79/6934	https://dblp.org/db/conf/lctrts/
+1995	paper	Supporting User-Friendly Analysis of Timing Constraints	Lo Ko#85/1968;David B. Whalley#83/6922;Marion G. Harmon#74/3562	https://dblp.org/db/conf/lctrts/
+1995	paper	The Cluster Compiler - A Tool for the Design of Time-Triggered Real-Time Systems	Hermann Kopetz#k/HermannKopetz;Roman Nossal#98/9857	https://dblp.org/db/conf/lctrts/
+1995	paper	WindView: A Tool for Understanding Real-time Embedded Software Through System Visualization	David N. Wilner#41/2853	https://dblp.org/db/conf/lctrts/
+1995	paper	Appropriate Interfaces Between Design Tools, Languages, Compilers and Runtimes in Real-Time Systems (Panel)	Richard Gerber#27/5414;Steven W. K. Tjiang#43/169;David B. Whalley#83/6922;David N. Wilner#41/2853;Michael Wolfe#02/124	https://dblp.org/db/conf/lctrts/
+1995	paper	Compiler Support for Software-Based Cache Partitioning	Frank Mueller#46/2933-1	https://dblp.org/db/conf/lctrts/
+1995	paper	Automatic Generation of Scheduling and Communication Code in Real-Time Parallel Programs	André Bakkers#68/983;Johan Sunter#78/3770;Evert Ploeg#61/1158	https://dblp.org/db/conf/lctrts/
+1995	paper	The ControlShell Component-Based Real-Time Programming System, and its Application to the Marsokhod Martian Rover	Stanley A. Schneider#09/2346;Vincent W. Chen#82/3111;Jay Steele#93/4584;Gerardo Pardo-Castellote#86/488	https://dblp.org/db/conf/lctrts/
+1998	session	Organizers		https://dblp.org/db/conf/lctrts/
+1998	talk	Organizing committee	Frank Mueller [organizer]#;Azer Bestavros [organizer]#b/ABestavros	https://dblp.org/db/conf/lctrts/
+1998	session	Papers		https://dblp.org/db/conf/lctrts/
+1998	paper	Integrating Path and Timing Analysis Using Instruction-Level Simulation Techniques	Thomas Lundqvist#46/4033;Per Stenström#48/2905	https://dblp.org/db/conf/lctrts/
+1998	paper	On Predicting Data Cache Behavior for Real-Time Systems	Christian Ferdinand#f/CFerdinand;Reinhard Wilhelm#w/ReinhardWilhelm	https://dblp.org/db/conf/lctrts/
+1998	paper	Automatic Accurate Time-Bound Analysis for High-Level Languages	Yanhong A. Liu#01/3982;Gustavo Gomez#65/2064	https://dblp.org/db/conf/lctrts/
+1998	paper	Extending RT-Linux to Support Flexible Hard Real-Time Systems with Optional Components	Andrés Terrasa#t/AndresTerrasa;Agustín Espinosa#30/2175;Ana García-Fornes#68/6025	https://dblp.org/db/conf/lctrts/
+1998	paper	Limited Preemptible Scheduling to Embrace Cache Memory in Real-Time Systems	Sheayun Lee#86/796;Chang-Gun Lee#38/2822;Minsuk Lee#31/4968;Sang Lyul Min#34/5109;Chong-Sang Kim#04/1249	https://dblp.org/db/conf/lctrts/
+1998	paper	A Uniform Reliable Multicast Protocol with Guaranteed Response Times	Laurent George#30/2161-1;Pascale Minet#03/3852	https://dblp.org/db/conf/lctrts/
+1998	paper	A Tool to Assist in Fine-Tuning and Debugging Embedded Real-Time Systems	Gaurav Arora#29/254;David B. Stewart#56/3421	https://dblp.org/db/conf/lctrts/
+1998	paper	Debugging Distributed Implementations of Modal Process Systems	Ken Hines#47/1196;Gaetano Borriello#b/GBorriello	https://dblp.org/db/conf/lctrts/
+1998	paper	An Efficient Data Partitioning Method for Limited Memory Embedded Systems	Sundaram Anantharaman#65/2048;Santosh Pande#08/6824	https://dblp.org/db/conf/lctrts/
+1998	paper	Using InfernoTM to Execute JavaTM on Small Devices	C. F. Yurkoski#67/1246;L. R. Rau#04/88;Bruce K. Ellis#19/3270	https://dblp.org/db/conf/lctrts/
+1998	paper	A Design Environment for Counterflow Pipeline Synthesis	Bruce R. Childers#00/91;Jack W. Davidson#d/JWDavidson	https://dblp.org/db/conf/lctrts/
+1998	paper	TurboJ, a Java Bytecode-to-Native Compiler	Michael Weiss#223/7945;François de Ferrière#78/4893;Bertrand Delsart#55/6850;Christian Fabre#89/4740;Frederick Hirsch#70/1744;E. Andrew Johnson#06/2369;Vania Joloboff#28/1999;Fred Roy#72/1885;Fridtjof Siebert#91/1134;Xavier Spengler#11/1216	https://dblp.org/db/conf/lctrts/
+1998	paper	Cache-Sensitive Pre-runtime Scheduling	Daniel Kästner#90/771;Stephan Thesing#t/StephanThesing	https://dblp.org/db/conf/lctrts/
+1998	paper	Priority Assignment for Embedded Reactive Real-Time Systems	Felice Balarin#14/2663	https://dblp.org/db/conf/lctrts/
+1998	paper	Mapping an Embedded Hard Real-Time Systems SDL Specification to an Analyzable Task Network - A Case Study	Thomas Kolloch#28/6286;Georg Färber#31/2660	https://dblp.org/db/conf/lctrts/
+1998	paper	Efficient User-Level I/O in the ARX Real-Time Operating System	Yangmin Seo#30/6775;Jungkeun Park#41/2501;Seongsoo Hong#73/5284	https://dblp.org/db/conf/lctrts/
+1998	paper	Machine Descriptions to Build Tools for Embedded Systems	Norman Ramsey#r/NormanRamsey;Jack W. Davidson#d/JWDavidson	https://dblp.org/db/conf/lctrts/
+1998	paper	Non-local Instruction Scheduling with Limited Code Growth	Keith D. Cooper#c/KeithDCooper;Philip J. Schielke#39/2800	https://dblp.org/db/conf/lctrts/
+1998	paper	End-to-End Optimization in Heterogeneous Distributed Real-Time Systems	Seonho Choi#71/3098	https://dblp.org/db/conf/lctrts/
+1998	paper	Using UML for Modeling Complex Real-Time Systems	Bran Selic#74/3493	https://dblp.org/db/conf/lctrts/
+1998	paper	Evaluating ASIC, DSP, and RISC Architectures for Embedded Applications	Marc Campbell#48/5994	https://dblp.org/db/conf/lctrts/
+1999	session	Organizers		https://dblp.org/db/conf/lctrts/
+1999	talk	Organizing committee	Y. Annie Liu [organizer]#01/3982;Reinhard Wilhelm [organizer]#w/ReinhardWilhelm	https://dblp.org/db/conf/lctrts/
+1999	session	Papers		https://dblp.org/db/conf/lctrts/
+1999	paper	Optimizing for Reduced Code Space using Genetic Algorithms	Keith D. Cooper#c/KeithDCooper;Philip J. Schielke#39/2800;Devika Subramanian#99/5507	https://dblp.org/db/conf/lctrts/
+1999	paper	Effective Exploitation of a Zero Overhead Loop Buffer	Gang-Ryung Uh#26/2665;Yuhong Wang#38/6203;David B. Whalley#83/6922;Sanjay Jinturkar#17/6286;Chris Burns#46/5131;Vincent Cao#87/1717	https://dblp.org/db/conf/lctrts/
+1999	paper	Minimizing Cost of Local Variables Access for DSP-Processors	Erik Eckstein#21/3551;Andreas Krall#k/AndreasKrall	https://dblp.org/db/conf/lctrts/
+1999	paper	Modulo Scheduling for the TMS320C6x VLIW DSP Architecture	Eric Stotzer#56/1047;Ernst L. Leiss#68/6989	https://dblp.org/db/conf/lctrts/
+1999	paper	Pipeline Behavior Prediction for Superscalar Processors by Abstract Interpretation	Jörn Schneider#07/3458;Christian Ferdinand#f/CFerdinand	https://dblp.org/db/conf/lctrts/
+1999	paper	Live Memory Analysis for Garbage Collection in Embedded Systems	Patrik Persson#61/4905	https://dblp.org/db/conf/lctrts/
+1999	paper	Scheduling Garbage Collector for Embedded Real-Time Systems	Taehyoun Kim#07/4838;Naehyuck Chang#84/5634;Namyun Kim#15/1905;Heonshik Shin#08/4789	https://dblp.org/db/conf/lctrts/
+1999	paper	Table-based QoS Control for Embedded Real-Time Systems	Tomoyoshi Sugawara#83/4900;Kosuke Tatsukawa#71/1465	https://dblp.org/db/conf/lctrts/
+1999	paper	A Secure Dynamic Copy Protocol in Real-Time Secure Database Systems	Sungyoung Lee#08/5736-1;Byeong-Soo Jeong#60/1264;Hyonwoo Seung#15/3433	https://dblp.org/db/conf/lctrts/
+1999	paper	Performance Re-engineering of Embedded Real-Time Systems	Minsoo Ryu#97/1907;Jungkeun Park#41/2501;Kimoon Kim#14/1068;Yangmin Seo#30/6775;Seongsoo Hong#73/5284	https://dblp.org/db/conf/lctrts/
+1999	paper	A Software Synthesis Tool for Distributed Embedded System Design	Dong-In Kang#73/1324-1;Richard Gerber#27/5414;Leana Golubchik#g/LeanaGolubchik;Jeffrey K. Hollingsworth#h/JeffreyKHollingsworth;Manas Saksena#09/6754	https://dblp.org/db/conf/lctrts/
+1999	paper	Why SpecInt95 Should Not Be Used to Benchmark Embedded Systems Tools	Jakob Engblom#08/73	https://dblp.org/db/conf/lctrts/
+1999	paper	Issues and Challenges in Developing Embedded Software for Information Appliances and Telecommunication Terminals	In Ryu#22/5909	https://dblp.org/db/conf/lctrts/
+2000	session	Organizers		https://dblp.org/db/conf/lctrts/
+2000	talk	Organizing committee	Jack W. Davidson [organizer]#d/JWDavidson;Sang Lyul Min [organizer]#34/5109	https://dblp.org/db/conf/lctrts/
+2000	session	Papers		https://dblp.org/db/conf/lctrts/
+2000	paper	Randomization-Based Approaches for Dynamic Priority Scheduling of Aperiodic Messages on a CAN Network	Lucia Lo Bello#l/LuciaLoBello;Orazio Mirabella#10/226	https://dblp.org/db/conf/lctrts/
+2000	paper	Complex Reactive Control with Simple Synchronous Models	Reinhard Budde#60/1658;Axel Poigné#10/6094	https://dblp.org/db/conf/lctrts/
+2000	paper	Optimistic Secure Real-Time Concurrency Control Using Multiple Data Version	Byeong-Soo Jeong#60/1264;Daeho Kim#29/661;Sungyoung Lee#08/5736-1	https://dblp.org/db/conf/lctrts/
+2000	paper	Array Reference Allocation Using SSA-Form and Live Range Growth	Marcelo Silva Cintra#45/2412;Guido Araujo#a/GuidoAraujo	https://dblp.org/db/conf/lctrts/
+2000	paper	PROPAN: A Retargetable System for Postpass Optimisations and Analyses	Daniel Kästner#90/771	https://dblp.org/db/conf/lctrts/
+2000	paper	A Framework for Enhancing Code Quality in Limited Register Set Embedded Processors	Deepankar Bairagi#14/5622;Santosh Pande#08/6824;Dharma P. Agrawal#a/DharmaPAgrawal	https://dblp.org/db/conf/lctrts/
+2000	paper	A Stochastic Framework for Co-synthesis of Real-Time Systems	Shampa Chakraverty#42/156;C. P. Ravikumar#21/3666	https://dblp.org/db/conf/lctrts/
+2000	paper	A Fault Tolerance Extension to the Embedded CORBA for the CAN Bus Systems	Gwangil Jeon#00/6312;Tae-Hyung Kim#20/6030-3;Seongsoo Hong#73/5284;Sunil Kim#68/4253	https://dblp.org/db/conf/lctrts/
+2000	paper	A Real-Time Animator for Hybrid Systems	Tobias Amnell#59/4083;Alexandre David#06/5602;Wang Yi#y/WangYi	https://dblp.org/db/conf/lctrts/
+2000	paper	Reordering Memory Bus Transactions for Reduced Power Consumption	Bruce R. Childers#00/91;Tarun Nakra#10/2746	https://dblp.org/db/conf/lctrts/
+2000	paper	A Power Efficient Cache Structure for Embedded Processors Based on the Dual Cache Structure	Gi-Ho Park#34/513;Kil-Whan Lee#89/4836;Jae-Hyuk Lee#65/1125;Tack-Don Han#79/2684;Shin-Dug Kim#46/1853	https://dblp.org/db/conf/lctrts/
+2000	paper	Approximation of Worst-Case Execution Time for Preemptive Multitasking Systems	Matteo Corti#82/992-2;Roberto Brega#98/6735;Thomas R. Gross#g/ThomasRGross	https://dblp.org/db/conf/lctrts/
+2000	paper	A Design and Implementation of a Remote Debugging Environment for Embedded Internet Software	Kwangyong Lee#04/818;Chaedeok Lim#92/1896;Kisok Kong#76/3012;Heung-Nam Kim#13/6420	https://dblp.org/db/conf/lctrts/
+2000	paper	Optimizing Code Size through Procedural Abstraction	Johan Runeson#33/23;Sven-Olof Nyström#67/5486;Jan Sjödin#46/5455	https://dblp.org/db/conf/lctrts/
+2000	paper	Automatic Validation of Code-Improving Transformations	Robert van Engelen#v/RobertAvanEngelen;David B. Whalley#83/6922;Xin Yuan#78/713-1	https://dblp.org/db/conf/lctrts/
+2000	paper	Towards Energy-Aware Iteration Space Tiling	Mahmut T. Kandemir#k/MahmutTKandemir;Narayanan Vijaykrishnan#v/NarayananVijaykrishnan;Mary Jane Irwin#i/MaryJaneIrwin;Hyun Suk Kim#56/4744	https://dblp.org/db/conf/lctrts/
+2000	paper	An Integrated Push/Pull Buffer Management Method in Multimedia Communication Environments	Sungyoung Lee#08/5736-1;Hyonwoo Seung#15/3433;Taewoong Jeon#43/6574	https://dblp.org/db/conf/lctrts/
+2001	session	Organizers		https://dblp.org/db/conf/lctrts/
+2001	talk	Organizing committee	Seongsoo Hong [organizer]#73/5284;Santosh Pande [organizer]#08/6824	https://dblp.org/db/conf/lctrts/
+2001	session	Papers		https://dblp.org/db/conf/lctrts/
+2001	paper	An Accurate Instruction-Level Energy Consumption Model for Embedded RISC Processors	Sheayun Lee#86/796;Andreas Ermedahl#19/774;Sang Lyul Min#34/5109;Naehyuck Chang#84/5634	https://dblp.org/db/conf/lctrts/
+2001	paper	Hybrid Run-time Power Management Technique for Real-time Embedded System with Voltage Scalable Processor	Minyoung Kim#393/5616;Soonhoi Ha#h/SoonhoiHa	https://dblp.org/db/conf/lctrts/
+2001	paper	Power-Aware Design Synthesis Techniques for Distributed Real-Time Systems	Dong-In Kang#73/1324-1;Stephen P. Crago#97/3819;Jinwoo Suh#05/4129	https://dblp.org/db/conf/lctrts/
+2001	paper	Combining Global Code and Data Compaction	Bjorn De Sutter#80/5111;Bruno De Bus#06/5042;Koenraad De Bosschere#b/KoenraadDeBosschere;Saumya K. Debray#d/SKDebray	https://dblp.org/db/conf/lctrts/
+2001	paper	Register Allocation for Banked Register File	Jinpyo Park#49/473;Je-Hyung Lee#26/1867;Soo-Mook Moon#37/4764	https://dblp.org/db/conf/lctrts/
+2001	paper	Loop Transformations for Architectures with Partitioned Register Banks	Xianglong Huang#70/2156;Steve Carr#64/4408;Philip H. Sweany#s/PhilipHSweany	https://dblp.org/db/conf/lctrts/
+2001	paper	ENSEMBLE: A Communication Layer for Embedded Multi-Processor Systems	Sidney Cadot#64/2446;Frits Kuijlman#54/6797;Koen Langendoen#l/KoenLangendoen;Kees van Reeuwijk#68/4685;Henk J. Sips#s/HJSips	https://dblp.org/db/conf/lctrts/
+2001	paper	Embedded Control Systems Development with Giotto	Thomas A. Henzinger#h/ThomasAHenzinger;Benjamin Horowitz#76/3186;Christoph M. Kirsch#k/CMKirsch	https://dblp.org/db/conf/lctrts/
+2001	paper	A Tool for Simulation and Fast Prototyping of Embedded Control Systems	Luigi Palopoli#p/LuigiPalopoli2;Giuseppe Lipari#20/4726;Luca Abeni#21/3170;Marco Di Natale#43/5105;Paolo Ancilotti#99/6401;Fabio Conticelli#11/3596	https://dblp.org/db/conf/lctrts/
+2001	paper	MILAN: A Model Based Integrated Simulation Framework for Desgin of Embedded Suystems	Amol Bakshi#31/3970;Viktor K. Prasanna#p/ViktorKPrasanna;Ákos Lédeczi#l/AkosLedeczi	https://dblp.org/db/conf/lctrts/
+2001	paper	Parametric Timing Analysis	Emilio Vivancos#74/1355;Christopher A. Healy#47/1817;Frank Mueller#46/2933-1;David B. Whalley#83/6922	https://dblp.org/db/conf/lctrts/
+2001	paper	Interval-Based Analysis of Software Processes	Dirk Ziegenbein#73/1337;Fabian Wolf#23/3308;Kai Richter#52/4092-1;Marek Jersak#77/1062;Rolf Ernst#e/RolfErnst	https://dblp.org/db/conf/lctrts/
+2001	paper	Automatic Accurate Live Memory Analysis for Garbage-Collected Languages	Leena Unnikrishnan#72/4585;Scott D. Stoller#09/6787;Yanhong A. Liu#01/3982	https://dblp.org/db/conf/lctrts/
+2001	paper	Generating Decision Trees for Decoding Binaries	Henrik Theiling#12/3193	https://dblp.org/db/conf/lctrts/
+2001	paper	Dealing with Hardware in Embedded Software: A General Framework Based on the Devil Language	Fabrice Mérillon#34/4781;Gilles Muller#27/4405	https://dblp.org/db/conf/lctrts/
+2001	paper	Morphable Cache Architectures: Potential Benefits	Ismail Kadayif#49/3168;Mahmut T. Kandemir#k/MahmutTKandemir;Narayanan Vijaykrishnan#v/NarayananVijaykrishnan;Mary Jane Irwin#i/MaryJaneIrwin;J. Ramanujam#r/JRamanujam	https://dblp.org/db/conf/lctrts/
+2001	paper	Software Pipelining Irregular Loops on the TMS320C6000 VLIW DSP Architecture	Elana D. Granston#28/4888;Eric Stotzer#56/1047;Joe Zbiciak#41/1789	https://dblp.org/db/conf/lctrts/
+2001	paper	ILP-based Instruction Scheduling for IA-64	Daniel Kästner#90/771;Sebastian Winkel#05/3117	https://dblp.org/db/conf/lctrts/
+2001	paper	C Compiler Design for an Industrial Network Processor	Jens Wagner#80/3640;Rainer Leupers#14/6306	https://dblp.org/db/conf/lctrts/
+2001	paper	A Dynamic Programming Approach to Optimal Integrated Code Generation	Christoph W. Keßler#k/ChristophWKessler;Andrzej Bednarski#74/5829	https://dblp.org/db/conf/lctrts/
+2002	session	Organizers		https://dblp.org/db/conf/lctrts/
+2002	talk	Organizing committee	Peter Marwedel [organizer]#m/PeterMarwedel;Srinivas Devadas [organizer]#14/3973	https://dblp.org/db/conf/lctrts/
+2002	session	Papers		https://dblp.org/db/conf/lctrts/
+2002	paper	Systems-on-chip needs for embedded software development: an industrial perspective	Philippe Magarshack#89/2984	https://dblp.org/db/conf/lctrts/
+2002	paper	Energy-conscious compilation based on voltage scaling	Hendra Saputra#10/4868;Mahmut T. Kandemir#k/MahmutTKandemir;Narayanan Vijaykrishnan#v/NarayananVijaykrishnan;Mary Jane Irwin#i/MaryJaneIrwin;Jie S. Hu#16/3004;Chung-Hsing Hsu#00/3441;Ulrich Kremer#19/6266	https://dblp.org/db/conf/lctrts/
+2002	paper	Fractional rate dataflow model and efficient code synthesis for multimedia applications	Hyunok Oh#59/2601;Soonhoi Ha#h/SoonhoiHa	https://dblp.org/db/conf/lctrts/
+2002	paper	Rapid design space exploration of heterogeneous embedded systems using symbolic search and multi-granular simulation	Sumit Mohanty#90/4173;Viktor K. Prasanna#p/ViktorKPrasanna;Sandeep Neema#48/2825;James R. Davis#33/1433	https://dblp.org/db/conf/lctrts/
+2002	paper	Design space optimization of embedded memory systems via data remapping	Krishna V. Palem#41/4448;Rodric M. Rabbah#87/394;Vincent John Mooney#m/VincentJohnMooneyIII;Pinar Korkmaz#72/4156;Kiran Puttaswamy#21/5230	https://dblp.org/db/conf/lctrts/
+2002	paper	Footprint and feature management using aspect-oriented programming techniques	Frank Hunleth#78/6109;Ron Cytron#c/RCytron	https://dblp.org/db/conf/lctrts/
+2002	paper	Generic control flow reconstruction from assembly code	Daniel Kästner#90/771;Stephan Wilhelm#35/5897	https://dblp.org/db/conf/lctrts/
+2002	paper	Profile guided selection of ARM and thumb instructions	Arvind Krishnaswamy#70/4957;Rajiv Gupta#g/RajivGupta	https://dblp.org/db/conf/lctrts/
+2002	paper	Standardization approach of ITRON debugging interface specification and evaluation of its adaptability	Takayuki Wakabayashi#25/457;Hiroaki Takada#40/5811	https://dblp.org/db/conf/lctrts/
+2002	paper	On systematic design of globally consistent executable assertions in embedded software	Arshad Jhumka#45/4421;Martin Hiller#59/4764;Vilgot Claesson#71/5199;Neeraj Suri#s/NeerajSuri	https://dblp.org/db/conf/lctrts/
+2002	paper	Automatic formal verification for scheduled VLIW code	Xiushan Feng#34/2865;Alan J. Hu#01/2712	https://dblp.org/db/conf/lctrts/
+2002	paper	DSPs: why don't they just go away!	Gerhard P. Fettweis#f/GFettweis	https://dblp.org/db/conf/lctrts/
+2002	paper	Energy aware compilation for DSPs with SIMD instructions	Markus Lorenz#14/4454;Lars Wehmeyer#81/3869;Thorsten Dräger#39/938	https://dblp.org/db/conf/lctrts/
+2002	paper	Optimal integrated code generation for clustered VLIW architectures	Christoph W. Keßler#k/ChristophWKessler;Andrzej Bednarski#74/5829	https://dblp.org/db/conf/lctrts/
+2002	paper	Loop fusion for clustered VLIW architectures	Yi Qian#84/4625;Steve Carr#64/4408;Philip H. Sweany#s/PhilipHSweany	https://dblp.org/db/conf/lctrts/
+2002	paper	Compiling with code-size constraints	Mayur Naik#92/6794;Jens Palsberg#p/JPalsberg	https://dblp.org/db/conf/lctrts/
+2002	paper	Efficient register and memory assignment for non-orthogonal architectures via graph coloring and MST algorithms	Jeonghun Cho#61/4769-1;Yunheung Paek#65/3751;David B. Whalley#83/6922	https://dblp.org/db/conf/lctrts/
+2002	paper	Register allocation for irregular architectures	Bernhard Scholz#35/2834;Erik Eckstein#21/3551	https://dblp.org/db/conf/lctrts/
+2002	paper	Inter-task register-allocation for static operating systems	Volker Barthelmann#37/4677	https://dblp.org/db/conf/lctrts/
+2002	paper	VISTA: a system for interactive code improvement	Wankang Zhao#10/956;Baosheng Cai#16/6681;David B. Whalley#83/6922;Mark W. Bailey#b/MarkWBailey;Robert van Engelen#v/RobertAvanEngelen;Xin Yuan#78/713-1;Jason Hiser#88/5011;Jack W. Davidson#d/JWDavidson;Kyle A. Gallivan#g/KyleAGallivan;Douglas L. Jones#22/2057	https://dblp.org/db/conf/lctrts/
+2002	paper	Compiler-directed cache polymorphism	Jie S. Hu#16/3004;Mahmut T. Kandemir#k/MahmutTKandemir;Narayanan Vijaykrishnan#v/NarayananVijaykrishnan;Mary Jane Irwin#i/MaryJaneIrwin;Hendra Saputra#10/4868;Wei Zhang#z/WeiZhang2	https://dblp.org/db/conf/lctrts/
+2002	paper	Quick piping: a fast, high-level model for describing processor pipelines	Christopher W. Milner#43/3493;Jack W. Davidson#d/JWDavidson	https://dblp.org/db/conf/lctrts/
+2002	paper	Application specific compiler/architecture codesign: a case study	Oliver Wahlen#22/5722;Tilman Glökler#16/702;Achim Nohl#68/2057;Andreas Hoffmann#21/4928-2;Rainer Leupers#14/6306;Heinrich Meyr#72/1999	https://dblp.org/db/conf/lctrts/
+2002	paper	When to use a compilation service?	Jeffrey Palm#37/5491;Han Bok Lee#88/4786;Amer Diwan#d/AmerDiwan;J. Eliot B. Moss#m/JEliotBMoss	https://dblp.org/db/conf/lctrts/
+2002	paper	Proxy compilation of dynamically loaded Java classes with MoJo	Matt Newsome#83/3367;Des Watson#64/734	https://dblp.org/db/conf/lctrts/
+2002	paper	Energy-conserving feedback EDF scheduling for embedded systems with real-time constraints	Ajay Dudani#95/3270;Frank Mueller#46/2933-1;Yifan Zhu#94/1593	https://dblp.org/db/conf/lctrts/
+2002	paper	Perfecting preemption threshold scheduling for object-oriented real-time system design: from the perspective of real-time synchronization	Saehwa Kim#44/823;Seongsoo Hong#73/5284;Tae-Hyung Kim#20/6030-3	https://dblp.org/db/conf/lctrts/
+2003	session	Organizers		https://dblp.org/db/conf/lctrts/
+2003	talk	Organizing committee	Frank Mueller [organizer]#;Ulrich Kremer [organizer]#19/6266	https://dblp.org/db/conf/lctrts/
+2003	session	Papers		https://dblp.org/db/conf/lctrts/
+2003	paper	Predicting the impact of optimizations for embedded systems	Min Zhao#67/1336-9;Bruce R. Childers#00/91;Mary Lou Soffa#s/MaryLouSoffa	https://dblp.org/db/conf/lctrts/
+2003	paper	Finding effective optimization phase sequences	Prasad A. Kulkarni#57/7935;Wankang Zhao#10/956;Hwashin Moon#74/5443;Kyunghwan Cho#33/6964;David B. Whalley#83/6922;Jack W. Davidson#d/JWDavidson;Mark W. Bailey#b/MarkWBailey;Yunheung Paek#65/3751;Kyle A. Gallivan#g/KyleAGallivan	https://dblp.org/db/conf/lctrts/
+2003	paper	Advanced copy propagation for arrays	Peter Vanbroekhoven#68/2426;Henk Corporaal#53/6375;Francky Catthoor#61/3302	https://dblp.org/db/conf/lctrts/
+2003	paper	A java virtual machine architecture for very small devices	Nik Shaylor#55/3114;Douglas N. Simon#84/3869;William R. Bush#25/4642	https://dblp.org/db/conf/lctrts/
+2003	paper	Compiling java for low-end embedded systems	Ulrik Pagh Schultz#59/3640;Kim Burgaard#66/5643;Flemming Gram Christensen#33/5788;Jørgen Lindskov Knudsen#34/3840	https://dblp.org/db/conf/lctrts/
+2003	paper	Efficient memory-reference checks for real-time java	Angelo Corsaro#19/6638;Ron Cytron#c/RCytron	https://dblp.org/db/conf/lctrts/
+2003	paper	Data size optimizations for java programs	C. Scott Ananian#62/3800;Martin C. Rinard#r/MartinCRinard	https://dblp.org/db/conf/lctrts/
+2003	paper	Memory safety without runtime checks or garbage collection	Dinakar Dhurjati#15/179;Sumant Kowshik#45/3234;Vikram S. Adve#78/4438;Chris Lattner#88/5676	https://dblp.org/db/conf/lctrts/
+2003	paper	Controlling fragmentation and space consumption in the metronome, a real-time garbage collector for Java	David F. Bacon#b/DavidFBacon;Perry Cheng#78/353;V. T. Rajan#44/3960	https://dblp.org/db/conf/lctrts/
+2003	paper	Time-triggered garbage collection: robust and adaptive real-time GC scheduling for embedded systems	Sven Gestegard Robertz#82/5315;Roger Henriksson#55/2294	https://dblp.org/db/conf/lctrts/
+2003	paper	Phased scheduling of stream programs	Michal Karczmarek#46/5869;William Thies#24/1462;Saman P. Amarasinghe#a/SPAmarasinghe	https://dblp.org/db/conf/lctrts/
+2003	paper	Schedulability-driven frame packing for multi-cluster distributed embedded systems	Paul Pop#32/2105;Petru Eles#e/PetruEles;Zebo Peng#p/ZeboPeng	https://dblp.org/db/conf/lctrts/
+2003	paper	Robustness analysis of avionics embedded systems	Yamine Aït Ameur#a/YamineAitAmeur;Gérard Bel#46/4905;Frédéric Boniol#34/131;S. Pairault#32/7046;Virginie Wiels#w/VirginieWiels	https://dblp.org/db/conf/lctrts/
+2003	paper	Time weaver: a software-through-models framework for embedded real-time systems	Dionisio de Niz#45/3063;Raj Rajkumar#16/36	https://dblp.org/db/conf/lctrts/
+2003	paper	Transport layer abstraction in event channels for embedded systems	Ravi Pratap#88/1885;Ron Cytron#c/RCytron;David C. Sharp#54/2928;Edward Pla#99/102	https://dblp.org/db/conf/lctrts/
+2003	paper	From simulink to SCADE/lustre to TTA: a layered approach for distributed embedded applications	Paul Caspi#19/4978;Adrian Curic#21/1056;Aude Maignan#17/4789;Christos Sofronis#73/5349;Stavros Tripakis#85/6852;Peter Niebert#n/PeterNiebert	https://dblp.org/db/conf/lctrts/
+2003	paper	On efficient program synthesis from statecharts	Andrzej Wasowski#18/3339	https://dblp.org/db/conf/lctrts/
+2003	paper	Generating embedded software from hierarchical hybrid models	Rajeev Alur#a/RAlur;Franjo Ivancic#i/FranjoIvancic;Jesung Kim#78/5324;Insup Lee#l/InsupLee;Oleg Sokolsky#31/4030	https://dblp.org/db/conf/lctrts/
+2003	paper	An algorithm for mapping loops onto coarse-grained reconfigurable architectures	Jong-eun Lee#64/5375;Kiyoung Choi#53/2459;Nikil D. Dutt#d/NikilDDutt	https://dblp.org/db/conf/lctrts/
+2003	paper	Profiling tools for hardware/software partitioning of embedded applications	Dinesh C. Suresh#21/3356;Walid A. Najjar#n/WalidANajjar;Frank Vahid#v/FrankVahid;Jason R. Villarreal#05/1081;Greg Stitt#15/1667	https://dblp.org/db/conf/lctrts/
+2003	paper	A graph covering algorithm for a coarse grain reconfigurable system	Yuanqing Guo#18/5966;Gerard J. M. Smit#s/GerardJMSmit;Hajo Broersma#b/HajoBroersma;Paul M. Heysters#36/3099	https://dblp.org/db/conf/lctrts/
+2003	paper	Tamper-resistant whole program partitioning	Tao Zhang#15/4777-0037;Santosh Pande#08/6824;Antonio Valverde Garcia#35/2198	https://dblp.org/db/conf/lctrts/
+2003	paper	Storage assignment optimizations through variable coalescence for embedded processors	Xiaotong Zhuang#71/1318;ChokSheak Lau#66/862;Santosh Pande#08/6824	https://dblp.org/db/conf/lctrts/
+2003	paper	A DISE implementation of dynamic code decompression	Marc L. Corliss#67/6979;E. Christopher Lewis#58/5295;Amir Roth#19/4907	https://dblp.org/db/conf/lctrts/
+2003	paper	On the side-effects of code abstraction	Bjorn De Sutter#80/5111;Hans Vandierendonck#34/1350;Bruno De Bus#06/5042;Koenraad De Bosschere#b/KoenraadDeBosschere	https://dblp.org/db/conf/lctrts/
+2003	paper	Enhancing the performance of 16-bit code using augmenting instructions	Arvind Krishnaswamy#70/4957;Rajiv Gupta#g/RajivGupta	https://dblp.org/db/conf/lctrts/
+2003	paper	Energy-balanced task allocation for collaborative processing in networked embedded systems	Yang Yu#46/2181-9;Viktor K. Prasanna#p/ViktorKPrasanna	https://dblp.org/db/conf/lctrts/
+2003	paper	Adapting instruction level parallelism for optimizing leakage in VLIW architectures	Hyun Suk Kim#56/4744;Narayanan Vijaykrishnan#v/NarayananVijaykrishnan;Mahmut T. Kandemir#k/MahmutTKandemir;Mary Jane Irwin#i/MaryJaneIrwin	https://dblp.org/db/conf/lctrts/
+2003	paper	Energy management for real-time embedded applications with compiler support	Nevine AbouGhazaleh#95/3498;Bruce R. Childers#00/91;Daniel Mossé#m/DanielMosse;Rami G. Melhem#m/RamiGMelhem;Matthew Craven#69/2465	https://dblp.org/db/conf/lctrts/
+2004	session	Organizers		https://dblp.org/db/conf/lctrts/
+2004	talk	Organizing committee	David B. Whalley [organizer]#83/6922;Ron Cytron [organizer]#c/RCytron	https://dblp.org/db/conf/lctrts/
+2004	session	Papers		https://dblp.org/db/conf/lctrts/
+2004	paper	GraalBench: a 3D graphics benchmark suite for mobile phones	Iosif Antochi#95/6029;Ben H. H. Juurlink#82/2282;Stamatis Vassiliadis#v/SVassiliadis;Petri Liuha#80/6741	https://dblp.org/db/conf/lctrts/
+2004	paper	Modeling and simulating electronic textile applications	Thomas Martin#93/5103-1;Mark T. Jones#j/MarkTJones;Joshua Nathaniel Edmison#03/2578;Tanwir Sheikh#39/3497;Zahi Nakad#48/4927	https://dblp.org/db/conf/lctrts/
+2004	paper	Spinach: a liberty-based simulator for programmable network interface architectures	Paul Willmann#46/449;Michael Brogioli#65/6353;Vijay S. Pai#05/4510	https://dblp.org/db/conf/lctrts/
+2004	paper	NDL: a domain-specific language for device drivers	Christopher L. Conway#45/5558;Stephen A. Edwards#60/5638	https://dblp.org/db/conf/lctrts/
+2004	paper	Asynchronous software thread integration for efficient software	Nagendra J. Kumar#62/6704;Siddhartha Shivshankar#36/250;Alexander G. Dean#91/3469	https://dblp.org/db/conf/lctrts/
+2004	paper	A formal concurrency model based architecture description language for synthesis of software development tools	Wei Qin#79/4816;Subramanian Rajagopalan#98/6839;Sharad Malik#79/6934	https://dblp.org/db/conf/lctrts/
+2004	paper	Procrastination scheduling in fixed priority real-time systems	Ravindra Jejurikar#74/2496;Rajesh K. Gupta#213/9138-1	https://dblp.org/db/conf/lctrts/
+2004	paper	Power-efficient prefetching via bit-differential offset assignment on embedded processors	Xiaotong Zhuang#71/1318;Santosh Pande#08/6824	https://dblp.org/db/conf/lctrts/
+2004	paper	Speculative software management of datapath-width for energy optimization	Gilles Pokam#78/3196;Olivier Rochecouste#49/3079;André Seznec#08/6044;François Bodin#62/1166	https://dblp.org/db/conf/lctrts/
+2004	paper	Dynamic voltage scaling for real-time multi-task scheduling using buffers	Chaeseok Im#38/1466;Soonhoi Ha#h/SoonhoiHa	https://dblp.org/db/conf/lctrts/
+2004	paper	A trace-based binary compilation framework for energy-aware computing	Lian Li#l/LianLi0002;Jingling Xue#x/JinglingXue	https://dblp.org/db/conf/lctrts/
+2004	paper	ESys.Net: a new solution for embedded systems modeling and simulation	James Lapalme#39/244;El Mostapha Aboulhamid#a/EMAboulhamid;Gabriela Nicolescu#39/1586;Luc Charest#66/1115;François R. Boyer#62/5970;J. P. David#39/6170;Guy Bois#06/336	https://dblp.org/db/conf/lctrts/
+2004	paper	XTREM: a power simulator for the Intel XScale® core	Gilberto Contreras#57/6257;Margaret Martonosi#m/MargaretMartonosi;Jinzhan Peng#54/6166;Roy Ju#j/RoyDzChingJu;Guei-Yuan Lueh#14/6629	https://dblp.org/db/conf/lctrts/
+2004	paper	Feedback driven instruction-set extension	Uwe Kastens#k/UweKastens;Dinh Khoi Le#50/329;Adrian Slowik#s/AdrianSlowik;Michael Thies#64/2055	https://dblp.org/db/conf/lctrts/
+2004	paper	Compositional static instruction cache simulation	Kaustubh Patil#45/1495;Kiran Seth#79/6441;Frank Mueller#46/2933-1	https://dblp.org/db/conf/lctrts/
+2004	paper	Measuring the cache interference cost in preemptive real-time systems	Johan Stärner#56/6047;Lars Asplund#95/1104	https://dblp.org/db/conf/lctrts/
+2004	paper	Adaptive code unloading for resource-constrained JVMs	Lingli Zhang#56/3054;Chandra Krintz#87/1311	https://dblp.org/db/conf/lctrts/
+2004	paper	Advanced control flow in Java card programming	Peng Li#83/6353;Steve Zdancewic#99/3437	https://dblp.org/db/conf/lctrts/
+2004	paper	Generating fast code from concurrent program dependence graphs	Jia Zeng#31/435;Cristian Soviani#16/4711;Stephen A. Edwards#60/5638	https://dblp.org/db/conf/lctrts/
+2004	paper	EMBARC: an efficient memory bank assignment algorithm for retargetable compilers	Jason Hiser#88/5011;Jack W. Davidson#d/JWDavidson	https://dblp.org/db/conf/lctrts/
+2004	paper	Hardware-managed register allocation for embedded processors	Xiaotong Zhuang#71/1318;Tao Zhang#15/4777-0037;Santosh Pande#08/6824	https://dblp.org/db/conf/lctrts/
+2004	paper	A retargetable register allocation framework for embedded processors	Jean-Marc Daveau#64/1256;Thomas Thery#23/670;Thierry Lepley#68/5201;Miguel Santana#59/1374	https://dblp.org/db/conf/lctrts/
+2004	paper	Link-time optimization of ARM binaries	Bruno De Bus#06/5042;Bjorn De Sutter#80/5111;Ludo Van Put#72/3224;Dominique Chanet#17/5114;Koen De Bosschere#b/KoenraadDeBosschere	https://dblp.org/db/conf/lctrts/
+2004	paper	Optimizing for space and time usage with speculative partial redundancy elimination	Bernhard Scholz#35/2834;R. Nigel Horspool#h/RNigelHorspool;Jens Knoop#k/JensKnoop	https://dblp.org/db/conf/lctrts/
+2004	paper	Finding effective compilation sequences	L. Almagor#63/2534;Keith D. Cooper#c/KeithDCooper;Alexander Grosul#55/1333;Timothy J. Harvey#80/1650;Steven W. Reeves#66/4202;Devika Subramanian#99/5507;Linda Torczon#t/LindaTorczon;Todd Waterman#52/3801	https://dblp.org/db/conf/lctrts/
+2004	paper	Code protection for resource-constrained embedded devices	Hendra Saputra#10/4868;Guangyu Chen#c/GuangyuChen;Richard R. Brooks#20/1880;Narayanan Vijaykrishnan#v/NarayananVijaykrishnan;Mahmut T. Kandemir#k/MahmutTKandemir;Mary Jane Irwin#i/MaryJaneIrwin	https://dblp.org/db/conf/lctrts/
+2004	paper	Input data reuse in compiling window operations onto reconfigurable hardware	Zhi Guo#91/4165;Betul Buyukkurt#39/3443;Walid A. Najjar#n/WalidANajjar	https://dblp.org/db/conf/lctrts/
+2004	paper	Flattening statecharts without explosions	Andrzej Wasowski#18/3339	https://dblp.org/db/conf/lctrts/
+2005	session	Organizers		https://dblp.org/db/conf/lctrts/
+2005	talk	Organizing committee	Yunheung Paek [organizer]#65/3751;Rajiv Gupta [organizer]#181/2697	https://dblp.org/db/conf/lctrts/
+2005	session	Papers		https://dblp.org/db/conf/lctrts/
+2005	paper	Energy-efficient policies for embedded clusters	Ruibin Xu#50/2373;Dakai Zhu#64/4129;Cosmin Rusu#21/6217;Rami G. Melhem#m/RamiGMelhem;Daniel Mossé#m/DanielMosse	https://dblp.org/db/conf/lctrts/
+2005	paper	Efficient application migration under compiler guidance	Kun Zhang#96/3115-6;Santosh Pande#08/6824	https://dblp.org/db/conf/lctrts/
+2005	paper	Composable code generation for distributed giotto	Thomas A. Henzinger#h/ThomasAHenzinger;Christoph M. Kirsch#k/CMKirsch;Slobodan Matic#12/3100	https://dblp.org/db/conf/lctrts/
+2005	paper	Transparent distribution of real-time components based on logical execution time	Emilia Farcas#64/128;Claudiu Farcas#97/4341;Wolfgang Pree#17/1486;Josef Templ#83/3082	https://dblp.org/db/conf/lctrts/
+2005	paper	Software design patterns for TinyOS	David Gay#98/3981;Philip Alexander Levis#91/2665;David E. Culler#c/DavidECuller	https://dblp.org/db/conf/lctrts/
+2005	paper	Preventing interrupt overload	John Regehr#r/JohnRegehr;Usit Duongsaa#60/523	https://dblp.org/db/conf/lctrts/
+2005	paper	Nonintrusive precision instrumentation of microcontroller software	Ben L. Titzer#t/BenTitzer;Jens Palsberg#p/JPalsberg	https://dblp.org/db/conf/lctrts/
+2005	paper	ACME: adaptive compilation made efficient	Keith D. Cooper#c/KeithDCooper;Alexander Grosul#55/1333;Timothy J. Harvey#80/1650;Steven W. Reeves#66/4202;Devika Subramanian#99/5507;Linda Torczon#t/LindaTorczon;Todd Waterman#52/3801	https://dblp.org/db/conf/lctrts/
+2005	paper	Probabilistic source-level optimisation of embedded programs	Björn Franke#56/4341;Michael F. P. O'Boyle#07/521;John Thomson#77/6300;Grigori Fursin#61/2980	https://dblp.org/db/conf/lctrts/
+2005	paper	On the design of the local variable cache in a hardware translation-based java virtual machine	Hitoshi Oi#38/1597	https://dblp.org/db/conf/lctrts/
+2005	paper	System-wide compaction and specialization of the linux kernel	Dominique Chanet#17/5114;Bjorn De Sutter#80/5111;Bruno De Bus#06/5042;Ludo Van Put#72/3224;Koen De Bosschere#b/KoenraadDeBosschere	https://dblp.org/db/conf/lctrts/
+2005	paper	A dictionary construction technique for code compression systems with echo instructions	Philip Brisk#12/2711;Jamie Macbeth#158/6217;Ani Nahapetian#n/AniNahapetian;Majid Sarrafzadeh#s/MajidSarrafzadeh	https://dblp.org/db/conf/lctrts/
+2005	paper	Cache aware optimization of stream programs	Janis Sermulins#07/1637;William Thies#24/1462;Rodric M. Rabbah#87/394;Saman P. Amarasinghe#a/SPAmarasinghe	https://dblp.org/db/conf/lctrts/
+2005	paper	Static strands: safely collapsing dependence chains for increasing embedded power efficiency	Peter G. Sassone#55/3537;D. Scott Wills#44/3301;Gabriel H. Loh#03/2782	https://dblp.org/db/conf/lctrts/
+2005	paper	Complementing software pipelining with software thread integration	Won So#70/6315;Alexander G. Dean#91/3469	https://dblp.org/db/conf/lctrts/
+2005	paper	Generation of permutations for SIMD processors	Alexei Kudriavtsev#59/3525;Peter M. Kogge#30/6540	https://dblp.org/db/conf/lctrts/
+2005	paper	Scalable precision cache analysis for preemptive scheduling	Jan Staschulat#60/1625;Rolf Ernst#e/RolfErnst	https://dblp.org/db/conf/lctrts/
+2005	paper	A sample-based cache mapping scheme	Rong Xu#89/3377;Zhiyuan Li#l/ZhiyuanLi-1	https://dblp.org/db/conf/lctrts/
+2005	paper	WCRT analysis for a uniprocessor with a unified prioritized cache	Yudong Tan#63/301;Vincent John Mooney III#m/VincentJohnMooneyIII	https://dblp.org/db/conf/lctrts/
+2005	paper	Syncopation: generational real-time garbage collection in the metronome	David F. Bacon#b/DavidFBacon;Perry Cheng#78/353;David Grove#65/2846;Martin T. Vechev#93/2189	https://dblp.org/db/conf/lctrts/
+2005	paper	Static determination of allocation rates to support real-time garbage collection	Tobias Mann#86/237;Morgan Deters#16/1191;Rob LeGrand#84/5753;Ron Cytron#c/RCytron	https://dblp.org/db/conf/lctrts/
+2005	paper	Feedback EDF scheduling exploiting hardware-assisted asynchronous dynamic voltage scaling	Yifan Zhu#94/1593;Frank Mueller#46/2933-1	https://dblp.org/db/conf/lctrts/
+2005	paper	Compiling for memory emergency	Mahmut T. Kandemir#k/MahmutTKandemir;Guangyu Chen#c/GuangyuChen;Ismail Kadayif#49/3168	https://dblp.org/db/conf/lctrts/
+2005	paper	Upper bound for defragmenting buddy heaps	Delvin C. Defoe#61/2703;Sharath R. Cholleti#77/1989;Ron Cytron#c/RCytron	https://dblp.org/db/conf/lctrts/
+2005	paper	An energy efficient garbage collector for java embedded devices	Paul A. Griffin#41/6219;Witawas Srisa-an#72/4170;J. Morris Chang#30/3984	https://dblp.org/db/conf/lctrts/
+2006	session	Organizers		https://dblp.org/db/conf/lctrts/
+2006	talk	Organizing committee	Mary Jane Irwin [organizer]#i/MaryJaneIrwin;Koen De Bosschere [organizer]#b/KoenraadDeBosschere	https://dblp.org/db/conf/lctrts/
+2006	session	Papers		https://dblp.org/db/conf/lctrts/
+2006	paper	Embedded systems in the wild: ZebraNet software, hardware, and deployment experiences	Margaret Martonosi#m/MargaretMartonosi	https://dblp.org/db/conf/lctrts/
+2006	paper	Feedback linking: optimizing object code layout for updates	Carl von Platen#60/4607;Johan Eker#58/2502	https://dblp.org/db/conf/lctrts/
+2006	paper	Minimizing downtime in seamless migrations of mobile applications	Kun Zhang#96/3115-6;Santosh Pande#08/6824	https://dblp.org/db/conf/lctrts/
+2006	paper	Storing a persistent transactional object heap on flash memory	Michal Spivak#42/2285;Sivan Toledo#33/6491	https://dblp.org/db/conf/lctrts/
+2006	paper	Deriving abstract transfer functions for analyzing embedded software	John Regehr#r/JohnRegehr;Usit Duongsaa#60/523	https://dblp.org/db/conf/lctrts/
+2006	paper	Pluggable abstract domains for analyzing embedded software	Nathan Cooprider#43/6306;John Regehr#r/JohnRegehr	https://dblp.org/db/conf/lctrts/
+2006	paper	Field-sensitive value analysis of embedded C programs with union types and pointer arithmetics	Antoine Miné#68/1479	https://dblp.org/db/conf/lctrts/
+2006	paper	Reducing the cost of conditional transfers of control by using comparison specifications	William C. Kreahling#30/211;Stephen Hines#h/StephenRoderickHines;David B. Whalley#83/6922;Gary S. Tyson#99/123	https://dblp.org/db/conf/lctrts/
+2006	paper	Effective thread management on network processors with compiler analysis	Xiaotong Zhuang#71/1318;Santosh Pande#08/6824	https://dblp.org/db/conf/lctrts/
+2006	paper	In search of near-optimal optimization phase orderings	Prasad A. Kulkarni#57/7935;David B. Whalley#83/6922;Gary S. Tyson#99/123;Jack W. Davidson#d/JWDavidson	https://dblp.org/db/conf/lctrts/
+2006	paper	An EDF schedulability test for periodic tasks on reconfigurable hardware devices	Klaus Danne#95/5648;Marco Platzner#68/3728	https://dblp.org/db/conf/lctrts/
+2006	paper	Faster WCET flow analysis by program slicing	Christer Sandberg#48/3580;Andreas Ermedahl#19/774;Jan Gustafsson#37/1069;Björn Lisper#11/65	https://dblp.org/db/conf/lctrts/
+2006	paper	Synthesizing safe state machines from Esterel	Steffen Prochnow#08/1142;Claus Traulsen#47/1326;Reinhard von Hanxleden#17/1867	https://dblp.org/db/conf/lctrts/
+2006	paper	Efficient code generation from SHIM models	Stephen A. Edwards#60/5638;Olivier Tardieu#93/5732	https://dblp.org/db/conf/lctrts/
+2006	paper	Generating optimized code from SCR specifications	Tom Rothamel#02/4337;Yanhong A. Liu#01/3982;Constance L. Heitmeyer#h/ConstanceLHeitmeyer;Elizabeth I. Leonard#99/5383	https://dblp.org/db/conf/lctrts/
+2006	paper	Effective compiler generation by architecture description	Stefan Farfeleder#47/4639;Andreas Krall#k/AndreasKrall;Edwin Steiner#61/3361;Florian Brandner#49/1704	https://dblp.org/db/conf/lctrts/
+2006	paper	Procrastination for leakage-aware rate-monotonic scheduling on a dynamic voltage scaling processor	Jian-Jia Chen#70/1961;Tei-Wei Kuo#07/3181	https://dblp.org/db/conf/lctrts/
+2006	paper	Compiler-directed thermal management for VLIW functional units	Madhu Mutyam#m/MadhuMutyam;Feihui Li#l/FeihuiLi;Narayanan Vijaykrishnan#v/NarayananVijaykrishnan;Mahmut T. Kandemir#k/MahmutTKandemir;Mary Jane Irwin#i/MaryJaneIrwin	https://dblp.org/db/conf/lctrts/
+2006	paper	Bypass aware instruction scheduling for register file power reduction	Sanghyun Park#45/2752;Aviral Shrivastava#74/1669;Nikil D. Dutt#d/NikilDDutt;Alexandru Nicolau#n/AlexandruNicolau;Yunheung Paek#65/3751;Eugene Earlie#75/1486	https://dblp.org/db/conf/lctrts/
+2006	paper	Area and delay estimation for FPGA implementation of coarse-grained reconfigurable architectures	Leipo Yan#51/4383;Thambipillai Srikanthan#23/1694;Niu Gang#41/3910	https://dblp.org/db/conf/lctrts/
+2006	paper	BOTS: a constraint-based component system for synthesizing scalable software systems	Raju Pandey#26/1479;Jeffrey Wu#37/2146	https://dblp.org/db/conf/lctrts/
+2006	paper	Optimizing compiler for shared-memory multiple SIMD architecture	Weihua Zhang#21/1909-1;Xinglong Qian#65/3193;Ye Wang#44/6292;Binyu Zang#86/680;Chuanqi Zhu#z/ChuanqiZhu	https://dblp.org/db/conf/lctrts/
+2007	session	Organizers		https://dblp.org/db/conf/lctrts/
+2007	talk	Organizing committee	Santosh Pande [organizer]#08/6824;Zhiyuan Li [organizer]#39/7780	https://dblp.org/db/conf/lctrts/
+2007	session	Papers		https://dblp.org/db/conf/lctrts/
+2007	paper	A type system for preventing data races and deadlocks in the java virtual machine language: 1	Pratibha Permandla#83/6463;Michael Roberson#58/1518;Chandrasekhar Boyapati#14/4805	https://dblp.org/db/conf/lctrts/
+2007	paper	Automated fault localization with statistically suspicious program states	Tai-Yi Huang#08/2490;Pin-Chuan Chou#12/407;Cheng-Han Tsai#95/4883;Hsin-An Chen#44/6738	https://dblp.org/db/conf/lctrts/
+2007	paper	Frequency-aware energy optimization for real-time periodic and aperiodic tasks	Xiliang Zhong#92/5561;Cheng-Zhong Xu#181/2765-1	https://dblp.org/db/conf/lctrts/
+2007	paper	DVSleak: combining leakage reduction and voltage scaling in feedback EDF scheduling	Yifan Zhu#94/1593;Frank Mueller#46/2933-1	https://dblp.org/db/conf/lctrts/
+2007	paper	Integrated CPU and l2 cache voltage scaling using machine learning	Nevine AbouGhazaleh#95/3498;Alexandre Peixoto Ferreira#82/3610;Cosmin Rusu#21/6217;Ruibin Xu#50/2373;Frank Liberato#76/5608;Bruce R. Childers#00/91;Daniel Mossé#m/DanielMosse;Rami G. Melhem#m/RamiGMelhem	https://dblp.org/db/conf/lctrts/
+2007	paper	Java takes flight: time-portable real-time programming with exotasks	Joshua S. Auerbach#42/5946;David F. Bacon#b/DavidFBacon;Daniel T. Iercan#36/1601;Christoph M. Kirsch#k/CMKirsch;V. T. Rajan#44/3960;Harald Röck#30/1905;Rainer Trummer#02/3926	https://dblp.org/db/conf/lctrts/
+2007	paper	Java client ahead-of-time compiler for embedded systems	SungHyun Hong#41/45;Jin-Chul Kim#58/4519;Jin Woo Shin#98/4353;Soo-Mook Moon#37/4764;Hyeong-Seok Oh#89/3640;Jaemok Lee#24/4437;Hyung-Kyu Choi#01/3060	https://dblp.org/db/conf/lctrts/
+2007	paper	Bee+Cl@k: an implementation of lattice-based array contraction in the source-to-source translator rose	Christophe Alias#93/5457;Fabrice Baray#88/5253;Alain Darte#d/AlainDarte	https://dblp.org/db/conf/lctrts/
+2007	paper	Combining source-to-source transformations and processor instruction set extensions for the automated design-space exploration of embedded systems	Richard Vincent Bennett#75/1520;Alastair Colin Murray#82/718;Björn Franke#56/4341;Nigel P. Topham#38/4020	https://dblp.org/db/conf/lctrts/
+2007	paper	Optimistic coalescing for heterogeneous register architectures	Minwook Ahn#28/6013;Jooyeon Lee#70/744;Yunheung Paek#65/3751	https://dblp.org/db/conf/lctrts/
+2007	paper	On the complexity of spill everywhere under SSA form	Florent Bouchez#72/1054;Alain Darte#d/AlainDarte;Fabrice Rastello#76/848	https://dblp.org/db/conf/lctrts/
+2007	paper	Tetris: a new register pressure control technique for VLIW processors	Weifeng Xu#28/5782;Russell Tessier#23/2353	https://dblp.org/db/conf/lctrts/
+2007	paper	Hierarchical real-time garbage collection	Filip Pizlo#78/6281;Antony L. Hosking#h/AntonyLHosking;Jan Vitek#v/JanVitek	https://dblp.org/db/conf/lctrts/
+2007	paper	Issues and challenges in compiling for the CBEA	Kathryn M. O'Brien#18/2181	https://dblp.org/db/conf/lctrts/
+2007	paper	Safe worst-case execution time analysis by abstract interpretation of executable code	Daniel Kästner#90/771	https://dblp.org/db/conf/lctrts/
+2007	paper	Enabling seamless mobility: an enablers, experiences and tools perspective	Jonathan Engelsma#82/6127	https://dblp.org/db/conf/lctrts/
+2007	paper	Joint throughput and energy optimization for pipelined execution of embedded streaming applications	Po-Kuan Huang#26/6007;Matin Hashemi#67/3360;Soheil Ghiasi#66/2193	https://dblp.org/db/conf/lctrts/
+2007	paper	Interface synthesis for heterogeneous multi-core systems from transaction level models	Hansu Cho#83/4142;Samar Abdi#43/5508;Daniel Gajski#g/DanielDGajski	https://dblp.org/db/conf/lctrts/
+2007	paper	Automatic generation of embedded communication SW for heterogeneous MPSoC platforms	Ines Viskic#22/5928;Samar Abdi#43/5508;Daniel D. Gajski#g/DanielDGajski	https://dblp.org/db/conf/lctrts/
+2007	paper	Enabling compiler flow for embedded VLIW DSP processors with distributed register files	Chung-Kai Chen#39/6441;Ling-Hua Tseng#94/526;Shih-Chang Chen#54/6079;Young-Jia Lin#66/5157;Yi-Ping You#82/1401;Chia-Han Lu#31/1876;Jenq Kuen Lee#42/3701	https://dblp.org/db/conf/lctrts/
+2007	paper	Analyzing the real-time behaviour of deeply embedded event driven systems	Karsten Walther#13/1564;René Herzog#78/4943;Jörg Nolte#85/1892	https://dblp.org/db/conf/lctrts/
+2007	paper	Generalizing parametric timing analysis	Joel Coffman#51/2518;Christopher A. Healy#47/1817;Frank Mueller#46/2933-1;David B. Whalley#83/6922	https://dblp.org/db/conf/lctrts/
+2007	paper	Compiler-directed application mapping for NoC based chip multiprocessors	Guangyu Chen#c/GuangyuChen;Feihui Li#l/FeihuiLi;Mahmut T. Kandemir#k/MahmutTKandemir	https://dblp.org/db/conf/lctrts/
+2007	paper	Stream execution on wide-issue clustered VLIW architectures	Shan Yan#70/6962;Bill Lin#l/BillLin	https://dblp.org/db/conf/lctrts/
+2007	paper	Code and data partitioning for fine-grain parallelism	Michael L. Chu#41/5823;Scott A. Mahlke#m/SAMahlke	https://dblp.org/db/conf/lctrts/
+2007	paper	Addressing instruction fetch bottlenecks by using an instruction register file	Stephen Roderick Hines#h/StephenRoderickHines;Gary S. Tyson#99/123;David B. Whalley#83/6922	https://dblp.org/db/conf/lctrts/
+2007	paper	WCET analysis of instruction caches with prefetching	Jun Yan#89/5901-8;Wei Zhang#z/WeiZhang2	https://dblp.org/db/conf/lctrts/
+2007	paper	External memory page remapping for embedded multimedia systems	Ke Ning#26/2500;David R. Kaeli#k/DavidRKaeli	https://dblp.org/db/conf/lctrts/
+2007	paper	Dynamic data scratchpad memory management for a memory subsystem with an MMU	Hyungmin Cho#70/3243;Bernhard Egger#40/2471-2;Jaejin Lee#30/880;Heonshik Shin#08/4789	https://dblp.org/db/conf/lctrts/
+2007	paper	Scratchpad allocation for data aggregates in superperfect graphs	Lian Li#l/LianLi0002;Quan Hoang Nguyen#27/4464;Jingling Xue#x/JinglingXue	https://dblp.org/db/conf/lctrts/
+2007	paper	SWL: a search-while-load demand paging scheme with NAND flash memory	Jihyun In#20/2559;Ilhoon Shin#67/4890;Hyojun Kim#89/2022	https://dblp.org/db/conf/lctrts/
+2007	paper	Optimizing software cache performance of packet processing applications	Qin Wang#35/1647;Junpu Chen#72/3514;Weihua Zhang#21/1909-1;Min Yang#02/1640-2;Binyu Zang#86/680	https://dblp.org/db/conf/lctrts/
+2007	paper	Compiler-managed partitioned data caches for low power	Rajiv A. Ravindran#29/3904;Michael L. Chu#41/5823;Scott A. Mahlke#m/SAMahlke	https://dblp.org/db/conf/lctrts/
+2008	session	Organizers		https://dblp.org/db/conf/lctrts/
+2008	talk	Organizing committee	Krisztián Flautner [organizer]#16/1848;John Regehr [organizer]#r/JohnRegehr	https://dblp.org/db/conf/lctrts/
+2008	session	Papers		https://dblp.org/db/conf/lctrts/
+2008	paper	Flexible task graphs: a unified restricted thread programming model for java	Joshua S. Auerbach#42/5946;David F. Bacon#b/DavidFBacon;Rachid Guerraoui#g/RachidGuerraoui;Jesper Honig Spring#92/3296;Jan Vitek#v/JanVitek	https://dblp.org/db/conf/lctrts/
+2008	paper	Enhanced hot spot detection heuristics for embedded java just-in-time compilers	Seong-Won Lee#49/1433;Soo-Mook Moon#37/4764;Seong-Moo Kim#18/5000	https://dblp.org/db/conf/lctrts/
+2008	paper	Impact of JVM superoperators on energy consumption in resource-constrained embedded systems	Carmen Badea#24/4247;Alexandru Nicolau#n/AlexandruNicolau;Alexander V. Veidenbaum#v/AlexanderVVeidenbaum	https://dblp.org/db/conf/lctrts/
+2008	paper	Generalized instruction selection using SSA-graphs	Dietmar Ebner#27/6365;Florian Brandner#49/1704;Bernhard Scholz#35/2834;Andreas Krall#k/AndreasKrall;Peter Wiedermann#20/5101;Albrecht Kadlec#88/4651	https://dblp.org/db/conf/lctrts/
+2008	paper	Compiler driven data layout optimization for regular/irregular array access patterns	Doosan Cho#35/4368;Sudeep Pasricha#68/2349;Ilya Issenin#57/1731;Nikil D. Dutt#d/NikilDDutt;Yunheung Paek#65/3751;SunJun Ko#34/3249	https://dblp.org/db/conf/lctrts/
+2008	paper	Relative competitive analysis of cache replacement policies	Jan Reineke#67/3331;Daniel Grund#30/6085	https://dblp.org/db/conf/lctrts/
+2008	paper	Robust and sustainable schedulability analysis of embedded software	Madhukar Anand#63/4816;Insup Lee#l/InsupLee	https://dblp.org/db/conf/lctrts/
+2008	paper	Improving performance and reducing energy-delay with adaptive resource resizing for out-of-order embedded processors	Houman Homayoun#63/3012;Sudeep Pasricha#68/2349;Mohammad A. Makhzan#83/7356;Alexander V. Veidenbaum#v/AlexanderVVeidenbaum	https://dblp.org/db/conf/lctrts/
+2008	paper	A domain specific interconnect for reconfigurable computing	Sanjay V. Rajopadhye#r/SanjayVRajopadhye;Gautam Gupta#55/4176;Lakshminarayanan Renganarayanan#68/674	https://dblp.org/db/conf/lctrts/
+2008	paper	FaCSim: a fast and cycle-accurate architecture simulator for embedded systems	Jaejin Lee#30/880;Junghyun Kim#39/2901;Choonki Jang#33/5301;Seungkyun Kim#34/644;Bernhard Egger#40/2471-2;Kwangsub Kim#56/3132;Sangyong Han#h/SangyongHan	https://dblp.org/db/conf/lctrts/
+2008	paper	A type system for the automatic distribution of higher-order synchronous dataflow programs	Gwenaël Delaval#60/5922;Alain Girault#23/6352;Marc Pouzet#96/3114	https://dblp.org/db/conf/lctrts/
+2008	paper	EventScript: an event-processing language based on regular expressions with actions	Norman H. Cohen#13/1670;Karl Trygve Kalleberg#82/561	https://dblp.org/db/conf/lctrts/
+2008	paper	Clock-directed modular code generation for synchronous data-flow languages	Dariusz Biernacki#03/6365;Jean-Louis Colaço#45/6974;Grégoire Hamon#29/1298;Marc Pouzet#96/3114	https://dblp.org/db/conf/lctrts/
+2008	paper	Design and evaluation of a compiler for embedded stream programs	Ryan Newton#34/3982;Lewis Girod#16/1646;Michael B. Craig#39/4902;Samuel Madden#m/SamuelMadden;J. Gregory Morrisett#m/JGMorrisett	https://dblp.org/db/conf/lctrts/
+2008	paper	Post-pass periodic register allocation to minimise loop unrolling degree	Mounira Bachir#98/1096;Sid Ahmed Ali Touati#70/4274;Albert Cohen#81/858-1	https://dblp.org/db/conf/lctrts/
+2008	paper	Placement-and-routing-based register allocation for coarse-grained reconfigurable arrays	Bjorn De Sutter#80/5111;Paul Coene#56/4414;Tom Vander Aa#44/590;Bingfeng Mei#78/3930	https://dblp.org/db/conf/lctrts/
+2008	paper	Optimizing scientific application loops on stream processors	Li Wang#58/6810-27;Xuejun Yang#98/6478;Jingling Xue#x/JinglingXue;Yu Deng#96/5406-1;Xiaobo Yan#42/5430;Tao Tang#35/1524-1;Quan Hoang Nguyen#27/4464	https://dblp.org/db/conf/lctrts/
+2009	session	Organizers		https://dblp.org/db/conf/lctrts/
+2009	talk	Organizing committee	Christoph M. Kirsch [organizer]#k/CMKirsch;Mahmut T. Kandemir [organizer]#k/MahmutTKandemir	https://dblp.org/db/conf/lctrts/
+2009	session	Papers		https://dblp.org/db/conf/lctrts/
+2009	paper	Modulo scheduling without overlapped lifetimes	Eric Stotzer#56/1047;Ernst L. Leiss#68/6989	https://dblp.org/db/conf/lctrts/
+2009	paper	Synchronous objects with scheduling policies: introducing safe shared memory in lustre	Paul Caspi#19/4978;Jean-Louis Colaço#45/6974;Léonard Gérard#10/7126;Marc Pouzet#96/3114;Pascal Raymond#74/1263	https://dblp.org/db/conf/lctrts/
+2009	paper	Recurrence cycle aware modulo scheduling for coarse-grained reconfigurable architectures	Taewook Oh#65/6113;Bernhard Egger#40/2471-2;Hyunchul Park#60/776-1;Scott A. Mahlke#m/SAMahlke	https://dblp.org/db/conf/lctrts/
+2009	paper	PTIDES on flexible task graph: real-time embedded systembuilding from theory to practice	Jia Zou#08/4537-2;Joshua S. Auerbach#42/5946;David F. Bacon#b/DavidFBacon;Edward A. Lee#83/846	https://dblp.org/db/conf/lctrts/
+2009	paper	A compiler optimization to reduce soft errors in register files	Jongeun Lee#64/5375;Aviral Shrivastava#74/1669	https://dblp.org/db/conf/lctrts/
+2009	paper	Raced profiles: efficient selection of competing compiler optimizations	Hugh Leather#47/5535;Michael F. P. O'Boyle#07/521;Bruce Worton#92/7124	https://dblp.org/db/conf/lctrts/
+2009	paper	Eliminating the call stack to save RAM	Xuejun Yang#98/6478;Nathan Cooprider#43/6306;John Regehr#r/JohnRegehr	https://dblp.org/db/conf/lctrts/
+2009	paper	Live-range unsplitting for faster optimal coalescing	Sandrine Blazy#b/SandrineBlazy;Benoît Robillard#96/7125	https://dblp.org/db/conf/lctrts/
+2009	paper	Push-assisted migration of real-time tasks in multi-core processors	Abhik Sarkar#64/7125;Frank Mueller#46/2933-1;Harini Ramaprasad#24/5019;Sibin Mohan#60/5790	https://dblp.org/db/conf/lctrts/
+2009	paper	Software transactional memory for multicore embedded systems	Jennifer Mankin#99/5419;David R. Kaeli#k/DavidRKaeli;John Ardini#10/7125	https://dblp.org/db/conf/lctrts/
+2009	paper	Synergistic execution of stream programs on multicores with accelerators	Abhishek Udupa#26/7125;R. Govindarajan#45/3592;Matthew J. Thazhuthaveetil#16/2803	https://dblp.org/db/conf/lctrts/
+2009	paper	Towards device emulation code generation	Thomas Heinz#27/1893-1;Reinhard Wilhelm#w/ReinhardWilhelm	https://dblp.org/db/conf/lctrts/
+2009	paper	Guaranteeing instruction fetch behavior with a lookahead instruction fetch engine (LIFE)	Stephen Roderick Hines#h/StephenRoderickHines;Yuval Peress#38/6423;Peter Gavin#14/7126;David B. Whalley#83/6922;Gary S. Tyson#99/123	https://dblp.org/db/conf/lctrts/
+2009	paper	Debugging FPGA-based packet processing systems through transaction-level communication-centric monitoring	Paul Edward McKechnie#12/6922;Michaela Blott#40/6407;Wim Vanderbauwhede#11/2815	https://dblp.org/db/conf/lctrts/
+2009	paper	Tracing interrupts in embedded software	Giovani Gracioli#40/3248;Sebastian Fischmeister#59/4811	https://dblp.org/db/conf/lctrts/
+2009	paper	Addressing the challenges of DBT for the ARM architecture	Ryan W. Moore#06/7126;José Baiocchi#75/6685;Bruce R. Childers#00/91;Jack W. Davidson#d/JWDavidson;Jason Hiser#88/5011	https://dblp.org/db/conf/lctrts/
+2009	paper	Integrating hardware and software information flow analyses	Colin J. Fidge#f/ColinJFidge;Diane Corney#06/198	https://dblp.org/db/conf/lctrts/
+2009	paper	Specification and verification of time requirements with CCSL and Esterel	Charles André#40/371;Frédéric Mallet#99/4576	https://dblp.org/db/conf/lctrts/
+2010	session	Organizers		https://dblp.org/db/conf/lctrts/
+2010	talk	Organizing committee	Jaejin Lee [organizer]#30/880;Bruce R. Childers [organizer]#00/91	https://dblp.org/db/conf/lctrts/
+2010	session	Papers		https://dblp.org/db/conf/lctrts/
+2010	paper	Analysis and approximation for bank selection instruction minimization on partitioned memory architecture	Minming Li#78/6881;Chun Jason Xue#x/ChunJasonXue;Tiantian Liu#85/7672-1;Yingchao Zhao#55/6332	https://dblp.org/db/conf/lctrts/
+2010	paper	Versatile system-level memory-aware platform description approach for embedded MPSoCs	Robert Pyka#70/396;Felipe Klein#70/3040;Peter Marwedel#m/PeterMarwedel;Stylianos Mamagkakis#m/StylianosMamagkakis	https://dblp.org/db/conf/lctrts/
+2010	paper	Operation and data mapping for CGRAs with multi-bank memory	Yongjoo Kim#74/5634;Jongeun Lee#64/5375;Aviral Shrivastava#74/1669;Yunheung Paek#65/3751	https://dblp.org/db/conf/lctrts/
+2010	paper	Look into details: the benefits of fine-grain streaming buffer analysis	Mohammad H. Foroozannejad#21/7986;Matin Hashemi#67/3360;Trevor L. Hodges#22/7986;Soheil Ghiasi#66/2193	https://dblp.org/db/conf/lctrts/
+2010	paper	Modeling structured event streams in system level performance analysis	Simon Perathoner#37/2124;Tobias Rein#44/3823;Lothar Thiele#t/LotharThiele;Kai Lampka#04/489;Jonas Rox#44/893	https://dblp.org/db/conf/lctrts/
+2010	paper	Translating concurrent action oriented specifications to synchronous guarded actions	Jens Brandt#b/JensBrandt;Klaus Schneider#180/3233-1;Sandeep K. Shukla#s/SKShukla	https://dblp.org/db/conf/lctrts/
+2010	paper	Contracts for modular discrete controller synthesis	Gwenaël Delaval#60/5922;Hervé Marchand#44/4811;Éric Rutten#97/1236	https://dblp.org/db/conf/lctrts/
+2010	paper	Semi-automatic derivation of timing models for WCET analysis	Marc Schlickling#18/5074;Markus Pister#16/273-2	https://dblp.org/db/conf/lctrts/
+2010	paper	Design exploration and automatic generation of MPSoC platform TLMs from Kahn Process Network applications	Ines Viskic#22/5928;Lochi Yu#47/1990;Daniel Gajski#g/DanielDGajski	https://dblp.org/db/conf/lctrts/
+2010	paper	Compiler directed network-on-chip reliability enhancement for chip multiprocessors	Ozcan Ozturk#89/1795-1;Mahmut T. Kandemir#k/MahmutTKandemir;Mary Jane Irwin#i/MaryJaneIrwin;Sri Hari Krishna Narayanan#60/858	https://dblp.org/db/conf/lctrts/
+2010	paper	Improving both the performance benefits and speed of optimization phase sequence searches	Prasad A. Kulkarni#57/7935;Michael R. Jantz#48/7986;David B. Whalley#83/6922	https://dblp.org/db/conf/lctrts/
+2010	paper	An efficient code update scheme for DSP applications in mobile embedded systems	Weijia Li#22/3539;Youtao Zhang#z/YoutaoZhang	https://dblp.org/db/conf/lctrts/
+2010	paper	Elastic computing: a framework for transparent, portable, and adaptive multi-core heterogeneous computing	John Robert Wernsing#08/7942;Greg Stitt#15/1667	https://dblp.org/db/conf/lctrts/
+2010	paper	Integrating safety analysis into the model-based development toolchain of automotive embedded systems	Matthias Biehl#13/603;De-Jiu Chen#30/2219;Martin Törngren#95/1411	https://dblp.org/db/conf/lctrts/
+2010	paper	Sampling-based program execution monitoring	Sebastian Fischmeister#59/4811;Yanmeng Ba#63/7986	https://dblp.org/db/conf/lctrts/
+2010	paper	Cache vulnerability equations for protecting data in embedded processor caches from soft errors	Aviral Shrivastava#74/1669;Jongeun Lee#64/5375;Reiley Jeyapaul#81/3886	https://dblp.org/db/conf/lctrts/
+2010	paper	Resilience analysis: tightening the CRPD bound for set-associative caches	Sebastian Altmeyer#62/3654;Claire Maiza#64/2083;Jan Reineke#67/3331	https://dblp.org/db/conf/lctrts/
+2010	paper	RNFTL: a reuse-aware NAND flash translation layer for flash memory	Yi Wang#67/6649-3;Duo Liu#91/620-2;Meng Wang#93/6765-5;Zhiwei Qin#49/7790-4;Zili Shao#08/6845;Yong Guan#04/606	https://dblp.org/db/conf/lctrts/
+2011	session	Organizers		https://dblp.org/db/conf/lctrts/
+2011	talk	Organizing committee	Jan Vitek [organizer]#v/JanVitek;Bjorn De Sutter [organizer]#80/5111	https://dblp.org/db/conf/lctrts/
+2011	session	Papers		https://dblp.org/db/conf/lctrts/
+2011	paper	Scheduling of stream-based real-time applications for heterogeneous systems	Bruno Virlet#47/9418;Xing Zhou#23/6266-2;Jean-Pierre Giacalone#80/9417;Bob Kuhn#44/2015;María Jesús Garzarán#95/6451;David A. Padua#p/DavidAPadua	https://dblp.org/db/conf/lctrts/
+2011	paper	Static bus schedule aware scratchpad allocation in multiprocessors	Sudipta Chattopadhyay#21/7660-1;Abhik Roychoudhury#04/5884	https://dblp.org/db/conf/lctrts/
+2011	paper	Task-level analysis for a language with async/finish parallelism	Elvira Albert#a/ElviraAlbert;Puri Arenas#a/PuriArenas;Samir Genaim#24/2865;Damiano Zanardini#z/DamianoZanardini	https://dblp.org/db/conf/lctrts/
+2011	paper	A low-cost wear-leveling algorithm for block-mapping solid-state disks	Li-Pin Chang#78/2863;Li-Chun Huang#48/3728	https://dblp.org/db/conf/lctrts/
+2011	paper	An approach to improving the structure of error-handling code in the linux kernel	Suman Saha#96/893-2;Julia Lawall#l/JuliaLLawall;Gilles Muller#27/4405	https://dblp.org/db/conf/lctrts/
+2011	paper	Targeting complex embedded architectures by combining the multicore communications API (mcapi) with compile-time virtualisation	Ian Gray#05/7454;Neil C. Audsley#06/898	https://dblp.org/db/conf/lctrts/
+2011	paper	Divide and recycle: types and compilation for a hybrid synchronous language	Albert Benveniste#14/6732;Timothy Bourke#72/6450;Benoît Caillaud#c/BenoitCaillaud;Marc Pouzet#96/3114	https://dblp.org/db/conf/lctrts/
+2011	paper	Static analysis of synchronous programs in signal for efficient design of multi-clocked embedded systems	Abdoulaye Gamatié#g/AbdoulayeGamatie;Laure Gonnord#28/3884	https://dblp.org/db/conf/lctrts/
+2011	paper	Synchronous programming of device drivers for global resource control in embedded operating systems	Nicolas Berthier#65/9419;Florence Maraninchi#m/FlorenceMaraninchi;Laurent Mounier#07/2632	https://dblp.org/db/conf/lctrts/
+2011	paper	Dependence-based multi-level tracing and replay for wireless sensor networks debugging	Man Wang#23/4443;Zhiyuan Li#l/ZhiyuanLi-1;Feng Li#92/2954-45;Xiaobing Feng#f/XiaobingFeng2;Saurabh Bagchi#57/95;Yung-Hsiang Lu#12/5138	https://dblp.org/db/conf/lctrts/
+2011	paper	Lowering overhead in sampling-based execution monitoring and tracing	Johnson J. Thomas#64/9415;Sebastian Fischmeister#59/4811;Deepak Kumar#66/3984	https://dblp.org/db/conf/lctrts/
+2011	paper	Software debugging and testing using the abstract diagnosis theory	Samaneh Navabpour#56/7639;Borzoo Bonakdarpour#59/6397;Sebastian Fischmeister#59/4811	https://dblp.org/db/conf/lctrts/
+2011	paper	Cache persistence analysis: a novel approachtheory and practice	Christoph Cullmann#34/5800	https://dblp.org/db/conf/lctrts/
+2011	paper	Predictable task migration for locked caches in multi-core systems	Abhik Sarkar#64/7125;Frank Mueller#46/2933-1;Harini Ramaprasad#24/5019	https://dblp.org/db/conf/lctrts/
+2011	paper	Precise and efficient parametric path analysis	Ernst Althaus#16/6942;Sebastian Altmeyer#62/3654;Rouven Naujoks#n/RouvenNaujoks	https://dblp.org/db/conf/lctrts/
+2011	paper	An instruction-scheduling-aware data partitioning technique for coarse-grained reconfigurable architectures	Choonki Jang#33/5301;Jungwon Kim#68/6972;Jaejin Lee#30/880;Hee-Seok Kim#86/9415;Donghoon Yoo#123/7766;Sukjin Kim#01/9050;Hongseok Kim#38/2634;Soojung Ryu#33/9419	https://dblp.org/db/conf/lctrts/
+2011	paper	Global productiveness propagation: a code optimization technique to speculatively prune useless narrow computations	Indu Bhagat#67/9416;Enric Gibert#01/300;F. Jesús Sánchez#43/6635;Antonio González#g/AntonioGonzalez1	https://dblp.org/db/conf/lctrts/
+2012	session	Organizers		https://dblp.org/db/conf/lctrts/
+2012	talk	Organizing committee	Reinhard Wilhelm [organizer]#w/ReinhardWilhelm;Heiko Falk [organizer]#65/6364;Wang Yi [organizer]#287/5140	https://dblp.org/db/conf/lctrts/
+2012	session	Papers		https://dblp.org/db/conf/lctrts/
+2012	paper	Rethinking Java call stack design for tiny embedded devices	Faisal Aslam#21/3111;Ghufran Baig#115/5126;Mubashir Adnan Qureshi#115/5150;Zartash Afzal Uzmi#75/3860;Luminous Fennell#04/8215;Peter Thiemann#t/PeterThiemann;Christian Schindelhauer#s/ChristianSchindelhauer;Elmar Haussmann#81/8216	https://dblp.org/db/conf/lctrts/
+2012	paper	Lightweight generics in embedded systems through static analysis	Olivier Sallenave#115/5148;Roland Ducournau#09/4308	https://dblp.org/db/conf/lctrts/
+2012	paper	Efficiently parallelizing instruction set simulation of embedded multi-core processors using region-based just-in-time dynamic binary translation	Stephen C. Kyle#24/9698;Igor Böhm#02/8025;Björn Franke#56/4341;Hugh Leather#47/5535;Nigel P. Topham#38/4020	https://dblp.org/db/conf/lctrts/
+2012	paper	WCET-aware re-scheduling register allocation for real-time embedded systems with clustered VLIW architecture	Yazhi Huang#23/9256;Mengying Zhao#73/11467;Chun Jason Xue#x/ChunJasonXue	https://dblp.org/db/conf/lctrts/
+2012	paper	WCET-aware data selection and allocation for scratchpad memory	Qing Wan#82/5911;Hui Wu#17/995-1;Jingling Xue#x/JinglingXue	https://dblp.org/db/conf/lctrts/
+2012	paper	A modular memory optimization for synchronous data-flow languages: application to arrays in a lustre compiler	Léonard Gérard#10/7126;Adrien Guatto#115/5143;Cédric Pasteur#00/8369;Marc Pouzet#96/3114	https://dblp.org/db/conf/lctrts/
+2012	paper	Mapping a data-flow programming model onto heterogeneous platforms	Alina Simion Sbîrlea#57/9569;Yi Zou#19/2439-1;Zoran Budimlic#86/3482;Jason Cong#c/JasonCong;Vivek Sarkar#s/VivekSarkar	https://dblp.org/db/conf/lctrts/
+2012	paper	FORMLESS: scalable utilization of embedded manycores in streaming applications	Matin Hashemi#67/3360;Mohammad H. Foroozannejad#21/7986;Soheil Ghiasi#66/2193;Christoph Etzel#115/5136	https://dblp.org/db/conf/lctrts/
+2012	paper	Profile-guided deployment of stream programs on multicores	Sardar M. Farhad#52/9256;Yousun Ko#34/7542-1;Bernd Burgstaller#50/2220;Bernhard Scholz#35/2834	https://dblp.org/db/conf/lctrts/
+2012	paper	Improving dynamic prediction accuracy through multi-level phase analysis	Zhenman Fang#44/10032;Jiaxin Li#69/327;Weihua Zhang#21/1909-1;Yi Li#59/871;Haibo Chen#31/6601-1;Binyu Zang#86/680	https://dblp.org/db/conf/lctrts/
+2012	paper	Efficient soft error protection for commodity embedded microprocessors using profile information	Daya Shanker Khudia#48/10661;Griffin Wright#115/5138;Scott A. Mahlke#m/SAMahlke	https://dblp.org/db/conf/lctrts/
+2012	paper	Compiler-assisted preferred caching for embedded systems with STT-RAM based hybrid cache	Qing'an Li#63/8378;Mengying Zhao#73/11467;Chun Jason Xue#x/ChunJasonXue;Yanxiang He#57/8174	https://dblp.org/db/conf/lctrts/
+2012	paper	"Smart" design space sampling to predict Pareto-optimal solutions	Marcela Zuluaga#62/4155;Andreas Krause#87/1831-1;Peter A. Milder#92/1970;Markus Püschel#37/6355	https://dblp.org/db/conf/lctrts/
+2012	paper	An operational semantics for Simulink's simulation engine	Olivier Bouissou#56/6515;Alexandre Chapoutot#79/7144	https://dblp.org/db/conf/lctrts/
+2012	paper	Symbolic consistency checking of OpenMp parallel programs	Fang Yu#44/3505-1;Shun-Ching Yang#26/1963;Farn Wang#27/3868;Guan-Cheng Chen#115/5114;Che-Chang Chan#115/5142	https://dblp.org/db/conf/lctrts/
+2012	paper	Creating portable, repeatable, realistic benchmarks for embedded systems and the challenges thereof	Shay Gal-On#42/4865;Markus Levy#27/5276	https://dblp.org/db/conf/lctrts/
+2013	session	Organizers		https://dblp.org/db/conf/lctrts/
+2013	talk	Organizing committee	Björn Franke [organizer]#56/4341;Jingling Xue [organizer]#x/JinglingXue	https://dblp.org/db/conf/lctrts/
+2013	session	Papers		https://dblp.org/db/conf/lctrts/
+2013	paper	HW/SW co-designed acceleration of dynamic languages	Youfeng Wu#14/318	https://dblp.org/db/conf/lctrts/
+2013	paper	Low cost control flow protection using abstract control signatures	Daya Shanker Khudia#48/10661;Scott A. Mahlke#m/SAMahlke	https://dblp.org/db/conf/lctrts/
+2013	paper	Boosting efficiency of fault detection and recovery throughapplication-specific comparison and checkpointing	Hao Chen#175/3324;Chengmo Yang#06/4401	https://dblp.org/db/conf/lctrts/
+2013	paper	A JVM for soft-error-prone embedded systems	Isabella Stilkerich#130/7752;Michael Strotz#130/7691;Christoph Erhardt#43/11521;Martin Hoffmann#99/4760-1;Daniel Lohmann#57/863;Fabian Scheler#09/4142;Wolfgang Schröder-Preikschat#26/6488	https://dblp.org/db/conf/lctrts/
+2013	paper	Improving processor efficiency by statically pipelining instructions	Ian Finlayson#115/6831;Brandon Davis#130/7765;Peter Gavin#14/7126;Gang-Ryung Uh#26/2665;David B. Whalley#83/6922;Magnus Själander#53/1727;Gary S. Tyson#99/123	https://dblp.org/db/conf/lctrts/
+2013	paper	LUCAS: latency-adaptive unified cluster assignment and instruction scheduling	Vasileios Porpodas#23/391;Marcelo Cintra#73/5470	https://dblp.org/db/conf/lctrts/
+2013	paper	Practical speculative parallelization of variable-length decompression algorithms	Hakbeom Jang#130/7699;Channoh Kim#130/7653;Jae W. Lee#21/4685	https://dblp.org/db/conf/lctrts/
+2013	paper	Program performance spectrum	Sudipta Chattopadhyay#21/7660-1;Lee Kee Chong#123/2930;Abhik Roychoudhury#04/5884	https://dblp.org/db/conf/lctrts/
+2013	paper	Non-intrusive program tracing and debugging of deployed embedded systems through side-channel analysis	Carlos Moreno#30/9973-2;Sebastian Fischmeister#59/4811;M. Anwar Hasan#h/MAnwarHasan	https://dblp.org/db/conf/lctrts/
+2013	paper	The role of C in the dark ages of multi-core	Marcel Beemster#68/2144	https://dblp.org/db/conf/lctrts/
+2013	paper	FTL2: a hybrid flash translation layer with logging for write reduction in flash memory	Tianzheng Wang#57/10948-1;Duo Liu#91/620-2;Yi Wang#67/6649-3;Zili Shao#08/6845	https://dblp.org/db/conf/lctrts/
+2013	paper	Compiler directed write-mode selection for high performance low power volatile PCM	Qing'an Li#63/8378;Lei Jiang#96/1994-1;Youtao Zhang#z/YoutaoZhang;Yanxiang He#57/8174;Chun Jason Xue#x/ChunJasonXue	https://dblp.org/db/conf/lctrts/
+2013	paper	BLog: block-level log-block management for NAND flash memorystorage systems	Yong Guan#04/606;Guohui Wang#48/2396;Yi Wang#67/6649-3;Renhai Chen#119/3383;Zili Shao#08/6845	https://dblp.org/db/conf/lctrts/
+2013	paper	A two-step optimization technique for functions placement, partitioning, and priority assignment in distributed systems	Asma Mehiaoui#119/1695;Ernest Wozniak#52/10404;Sara Tucci Piergiovanni#p/SaraTucciPiergiovanni;Chokri Mraidha#29/6918;Marco Di Natale#43/5105;Haibo Zeng#63/2279-1;Jean-Philippe Babau#99/4747;Laurent Lemarchand#03/980;Sébastien Gérard#g/SebastienGerard	https://dblp.org/db/conf/lctrts/
+2013	paper	Buffer minimization in earliest-deadline first scheduling of dataflow graphs	Adnan Bouakaz#50/9578;Jean-Pierre Talpin#46/4798	https://dblp.org/db/conf/lctrts/
+2013	paper	Automatic dataflow model extraction from modal real-time stream processing applications	Stefan J. Geuns#90/10051;Joost P. H. M. Hausmans#99/10052;Marco Jan Gerrit Bekooij#87/3783	https://dblp.org/db/conf/lctrts/
+2013	paper	Portable mapping of openMP to multicore embedded systems using MCA APIs	Cheng Wang#54/2062-1;Sunita Chandrasekaran#28/2826;Peng Sun#88/619;Barbara M. Chapman#c/BarbaraMChapman;Jim Holt#10/2200	https://dblp.org/db/conf/lctrts/
+2013	paper	Combined WCET analysis of bitcode and machine code using control-flow relation graphs	Benedikt Huber#15/7557;Daniel Prokesch#116/9270;Peter P. Puschner#90/3050	https://dblp.org/db/conf/lctrts/
+2014	session	Organizers		https://dblp.org/db/conf/lctrts/
+2014	talk	Organizing committee	Youtao Zhang [organizer]#z/YoutaoZhang;Prasad A. Kulkarni [organizer]#57/7935	https://dblp.org/db/conf/lctrts/
+2014	session	Papers		https://dblp.org/db/conf/lctrts/
+2014	paper	Energy efficient data access techniques	David B. Whalley#83/6922	https://dblp.org/db/conf/lctrts/
+2014	paper	Efficient code generation in a region-based dynamic binary translator	Tom Spink#146/4572;Harry Wagstaff#130/1355;Björn Franke#56/4341;Nigel P. Topham#38/4020	https://dblp.org/db/conf/lctrts/
+2014	paper	CASM: optimized compilation of abstract state machines	Roland Lezuo#116/5057;Philipp Paulweber#146/4559;Andreas Krall#k/AndreasKrall	https://dblp.org/db/conf/lctrts/
+2014	paper	Combinatorial spill code optimization and ultimate coalescing	Roberto Castañeda Lozano#38/8779;Mats Carlsson#c/MCarlsson;Gabriel Hjort Blindell#131/6604;Christian Schulte#s/ChristianSchulte	https://dblp.org/db/conf/lctrts/
+2014	paper	Cache-related preemption delay analysis for FIFO caches	Clément Ballabriga#59/4983;Lee Kee Chong#123/2930;Abhik Roychoudhury#04/5884	https://dblp.org/db/conf/lctrts/
+2014	paper	How to compute worst-case execution time by optimization modulo theory and a clever encoding of program semantics	Julien Henry#116/3006;Mihail Asavoae#45/8611;David Monniaux#m/DavidMonniaux;Claire Maiza#64/2083	https://dblp.org/db/conf/lctrts/
+2014	paper	WCET: aware dynamic instruction cache locking	Wenguang Zheng#23/10176;Hui Wu#17/995-1	https://dblp.org/db/conf/lctrts/
+2014	paper	Exploration of compiler optimization sequences using clustering-based selection	Luiz G. A. Martins#53/7538;Ricardo Nobre#91/11134;Alexandre C. B. Delbem#92/3940;Eduardo Marques#76/5247;João M. P. Cardoso#61/4222	https://dblp.org/db/conf/lctrts/
+2014	paper	Partitioning data-parallel programs for heterogeneous MPSoCs: time and energy design space exploration	Kiran Chandramohan#32/8325;Michael F. P. O'Boyle#07/521	https://dblp.org/db/conf/lctrts/
+2014	paper	Energy efficient data access and storage through HW/SW co-design	Minyi Guo#99/6797	https://dblp.org/db/conf/lctrts/
+2014	paper	Exploiting function similarity for code size reduction	Tobias J. K. Edler von Koch#15/8025;Björn Franke#56/4341;Pranav Bhandarkar#146/4567;Anshuman Dasgupta#13/6357	https://dblp.org/db/conf/lctrts/
+2014	paper	ASAC: automatic sensitivity analysis for approximate computing	Pooja Roy#146/4568;Rajarshi Ray#33/9703;Chundong Wang#09/11157;Weng-Fai Wong#37/1143	https://dblp.org/db/conf/lctrts/
+2014	paper	em-SPADE: a compiler extension for checking rules extracted from processor specifications	Sandeep Chaudhary#146/4576;Sebastian Fischmeister#59/4811;Lin Tan#13/3957-1	https://dblp.org/db/conf/lctrts/
+2014	paper	VOBLA: a vehicle for optimized basic linear algebra	Ulysse Beaugnon#146/4574;Alexey Kravets#126/5220;Sven van Haastregt#07/1141;Riyadh Baghdadi#56/10541;David Tweed#97/3919;Javed Absar#a/JavedAbsar;Anton Lokhmotov#40/1088	https://dblp.org/db/conf/lctrts/
+2014	paper	A framework to schedule parametric dataflow applications on many-core platforms	Vagelis Bebelis#137/2969;Pascal Fradet#47/5595;Alain Girault#23/6352	https://dblp.org/db/conf/lctrts/
+2014	paper	Improving performance of loops on DIAM-based VLIW architectures	Jinyong Lee#63/9607;Jongwon Lee#78/2849;Jongeun Lee#64/5375;Yunheung Paek#65/3751	https://dblp.org/db/conf/lctrts/
+2014	paper	Superoptimization of memory subsystems	Joseph G. Wingbermuehle#37/10372;Ron K. Cytron#c/RCytron;Roger D. Chamberlain#12/2696	https://dblp.org/db/conf/lctrts/
+2014	paper	Lightweight and block-level concurrent sweeping for javascript garbage collection	Hongjune Kim#140/2242;Seonmyeong Bak#146/4566;Jaejin Lee#30/880	https://dblp.org/db/conf/lctrts/
+2015	session	Organizers		https://dblp.org/db/conf/lctrts/
+2015	talk	Organizing committee	Sam H. Noh [organizer]#81/970;Sebastian Fischmeister [organizer]#59/4811;Jason Xue [organizer]#447/5264	https://dblp.org/db/conf/lctrts/
+2015	session	Papers		https://dblp.org/db/conf/lctrts/
+2015	paper	Optimizing Transfers of Control in the Static Pipeline Architecture	Ryan Baird#162/9947;Peter Gavin#14/7126;Magnus Själander#53/1727;David B. Whalley#83/6922;Gang-Ryung Uh#26/2665	https://dblp.org/db/conf/lctrts/
+2015	paper	Clover: Compiler Directed Lightweight Soft Error Resilience	Qingrui Liu#123/4248;Changhee Jung#85/2308;Dongyoon Lee#90/4053;Devesh Tiwari#76/9083	https://dblp.org/db/conf/lctrts/
+2015	paper	Improving Data Access Efficiency by Using Context-Aware Loads and Stores	Alen Bardizbanyan#84/9350;Magnus Själander#53/1727;David B. Whalley#83/6922;Per Larsson-Edefors#80/3712	https://dblp.org/db/conf/lctrts/
+2015	paper	A Practical Getaway: Applications of Escape Analysis in Embedded Real-Time Systems	Isabella Stilkerich#130/7752;Clemens Lang#163/0038;Christoph Erhardt#43/11521;Michael Stilkerich#13/2086	https://dblp.org/db/conf/lctrts/
+2015	paper	Free Rider: A Tool for Retargeting Platform-Specific Intrinsic Functions	Stanislav Manilov#163/0006;Björn Franke#56/4341;Anthony Magrath#163/0002;Cedric Andrieu#162/9964	https://dblp.org/db/conf/lctrts/
+2015	paper	Cross-Kernel Control-Flow-Graph Analysis for Event-Driven Real-Time Systems	Christian Dietrich#30/5956-1;Martin Hoffmann#99/4760-1;Daniel Lohmann#57/863	https://dblp.org/db/conf/lctrts/
+2015	paper	Enabling Efficient Alias Speculation	Soumyadeep Ghosh#33/9698;Yongjun Park#23/7453-1;Arun Raman#00/6642	https://dblp.org/db/conf/lctrts/
+2015	paper	WCET-Aware Dynamic D-cache Locking for A Single Task	Wenguang Zheng#23/10176;Hui Wu#17/995-1	https://dblp.org/db/conf/lctrts/
+2015	paper	StarL: Towards a Unified Framework for Programming, Simulating and Verifying Distributed Robotic Systems	Yixiao Lin#159/1705;Sayan Mitra#07/3797-1	https://dblp.org/db/conf/lctrts/
+2015	paper	Improving the Precision of Abstract Interpretation Based Cache Persistence Analysis	Zhenkai Zhang#117/0017-2;Xenofon D. Koutsoukos#11/5453	https://dblp.org/db/conf/lctrts/
+2015	paper	Implementation-Aware Model Analysis: The Case of Buffer-Throughput Tradeoff in Streaming Applications	Kamyar Mirzazad Barijough#163/0024;Matin Hashemi#67/3360;Volodymyr Khibin#161/1706;Soheil Ghiasi#66/2193	https://dblp.org/db/conf/lctrts/
+2015	paper	Secure and Durable (SEDURA): An Integrated Encryption and Wear-leveling Framework for PCM-based Main Memory	Chen Liu#10/2639-13;Chengmo Yang#06/4401	https://dblp.org/db/conf/lctrts/
+2015	paper	Semantics Driven Hardware Design, Implementation, and Verification with ReWire	Adam M. Procter#03/3429;William L. Harrison#47/2439;Ian Graves#90/4445;Michela Becchi#65/983;Gerard Allwein#75/4741	https://dblp.org/db/conf/lctrts/
+2015	paper	TrilobiteG: A programming architecture for autonomous underwater vehicles	Hans Christian Woithe#32/7744;Ulrich Kremer#19/6266	https://dblp.org/db/conf/lctrts/
+2016	session	Organizers		https://dblp.org/db/conf/lctrts/
+2016	talk	Organizing committee	Tei-Wei Kuo [organizer]#07/3181;David B. Whalley [organizer]#83/6922	https://dblp.org/db/conf/lctrts/
+2016	session	Papers		https://dblp.org/db/conf/lctrts/
+2016	paper	Efficient asynchronous interrupt handling in a full-system instruction set simulator	Tom Spink#146/4572;Harry Wagstaff#130/1355;Björn Franke#56/4341	https://dblp.org/db/conf/lctrts/
+2016	paper	Code cache management in managed language VMs to reduce memory consumption for embedded systems	Forrest J. Robinson#169/6840;Michael R. Jantz#48/7986;Prasad A. Kulkarni#57/7935	https://dblp.org/db/conf/lctrts/
+2016	paper	A graph-based iterative compiler pass selection and phase ordering approach	Ricardo Nobre#91/11134;Luiz G. A. Martins#53/7538;João M. P. Cardoso#61/4222	https://dblp.org/db/conf/lctrts/
+2016	paper	Translation validation of loop and arithmetic transformations in the presence of recurrences	Kunal Banerjee#30/10015;Chittaranjan A. Mandal#m/ChittaranjanAMandal;Dipankar Sarkar#32/6411-1	https://dblp.org/db/conf/lctrts/
+2016	paper	Loop-oriented array- and field-sensitive pointer analysis for automatic SIMD vectorization	Yulei Sui#58/10567;Xiaokang Fan#174/4960;Hao Zhou#63/778-9;Jingling Xue#x/JinglingXue	https://dblp.org/db/conf/lctrts/
+2016	paper	Generalized cache tiling for dataflow programs	Lukasz Domagala#117/6076;Duco van Amstel#144/4822;Fabrice Rastello#76/848	https://dblp.org/db/conf/lctrts/
+2016	paper	Symbolic execution for memory consumption analysis	Duc-Hiep Chu#29/10300;Joxan Jaffar#j/JoxanJaffar;Rasool Maghareh#179/3189	https://dblp.org/db/conf/lctrts/
+2016	paper	TIC: a scalable model checking based approach to WCET estimation	Ravindra Metta#31/8072;Martin Becker#21/3320-1;Prasad Bokil#06/4957;Samarjit Chakraborty#c/SamarjitChakraborty;R. Venkatesh#77/2661-1	https://dblp.org/db/conf/lctrts/
+2016	paper	Compensate or ignore? meeting control robustness requirements through adaptive soft-error handling	Kuan-Hsun Chen#163/9343;Björn Bönninghoff#151/6202;Jian-Jia Chen#70/1961;Peter Marwedel#m/PeterMarwedel	https://dblp.org/db/conf/lctrts/
+2016	paper	Opportunity for compute partitioning in pursuit of energy-efficient systems	Prasenjit Chakraborty#94/7530;Gautam Doshi#31/840;Shashank Shekhar#18/6368;Vikrant Kumar#25/9661	https://dblp.org/db/conf/lctrts/
+2016	paper	Compiling a gesture recognition application for a low-power spatial architecture	Phitchaya Mangpo Phothilimthana#127/3128;Michael Schuldt#14/5983;Rastislav Bodík#20/1858	https://dblp.org/db/conf/lctrts/
+2016	paper	A machine learning approach to mapping streaming workloads to dynamic multicore processors	Paul-Jules Micolet#180/8059;Aaron Smith#19/3885;Christophe Dubach#54/4040	https://dblp.org/db/conf/lctrts/
+2017	session	Organizers		https://dblp.org/db/conf/lctrts/
+2017	talk	Organizing committee	Vijay Nagarajan [organizer]#24/1972;Zili Shao [organizer]#08/6845	https://dblp.org/db/conf/lctrts/
+2017	session	Papers		https://dblp.org/db/conf/lctrts/
+2017	paper	AOT vs. JIT: impact of profile data on code quality	April W. Wade#201/3149;Prasad A. Kulkarni#57/7935;Michael R. Jantz#48/7986	https://dblp.org/db/conf/lctrts/
+2017	paper	Adaptive optimization for OpenCL programs on embedded heterogeneous systems	Ben Taylor#40/9588-1;Vicent Sanz Marco#201/3145;Zheng Wang#w/ZhengWang1	https://dblp.org/db/conf/lctrts/
+2017	paper	Auto-vectorization for image processing DSLs	Oliver Reiche#144/4471;Christof Kobylko#52/10536;Frank Hannig#94/1143;Jürgen Teich#t/JurgenTeich	https://dblp.org/db/conf/lctrts/
+2017	paper	Dynamic translation of structured Loads/Stores and register mapping for architectures with SIMD extensions	Sheng-Yu Fu#161/0803;Ding-Yong Hong#43/4596;Yu-Ping Liu#47/10679;Jan-Jan Wu#89/1978;Wei-Chung Hsu#06/6368	https://dblp.org/db/conf/lctrts/
+2017	paper	Optimal functional unit assignment and voltage selection for pipelined MPSoC with guaranteed probability on time performance	Weiwen Jiang#151/4529;Edwin Hsing-Mean Sha#27/2376;Qingfeng Zhuge#73/1987;Hailiang Dong#201/3162;Xianzhang Chen#159/6715	https://dblp.org/db/conf/lctrts/
+2017	paper	Integrated IoT programming with selective abstraction	Gyeongmin Lee#191/5079;Seonyeong Heo#173/9818;Bongjun Kim#21/7195;Jong Kim#46/2217;Hanjun Kim#29/7934	https://dblp.org/db/conf/lctrts/
+2017	paper	Towards SMT-based LTL model checking of clock constraint specification language for real-time and embedded systems	Min Zhang#83/5342-2;Yunhui Ying#201/3117	https://dblp.org/db/conf/lctrts/
+2017	paper	Integrating task scheduling and cache locking for multicore real-time embedded systems	Wenguang Zheng#23/10176;Hui Wu#17/995-1;Chuanyao Nie#190/5650	https://dblp.org/db/conf/lctrts/
+2017	paper	Towards memory-efficient processing-in-memory architecture for convolutional neural networks	Yi Wang#67/6649-3;Mingxu Zhang#56/10207;Jing Yang#62/5839-18	https://dblp.org/db/conf/lctrts/
+2017	paper	Unified nvTCAM and sTCAM architecture for improving packet matching performance	Xianzhong Ding#198/7795;Zhiyong Zhang#03/5274-6;Zhiping Jia#99/6654;Lei Ju#97/3791-1;Mengying Zhao#73/11467;Huawei Huang#83/179	https://dblp.org/db/conf/lctrts/
+2017	paper	A lightweight progress maximization scheduler for non-volatile processor under unstable energy harvesting	Chen Pan#77/3991;Mimi Xie#151/6207;Yongpan Liu#15/2486;Yanzhi Wang#45/7737-1;Chun Jason Xue#x/ChunJasonXue;Yuangang Wang#53/6822;Yiran Chen#80/1641;Jingtong Hu#37/3401	https://dblp.org/db/conf/lctrts/
+2017	paper	OSEK-V: application-specific RTOS instantiation in hardware	Christian Dietrich#30/5956-1;Daniel Lohmann#57/863	https://dblp.org/db/conf/lctrts/
+2018	session	Organizers		https://dblp.org/db/conf/lctrts/
+2018	talk	Organizing committee	Zheng Zhang [organizer]#181/2621;Christophe Dubach [organizer]#54/4040	https://dblp.org/db/conf/lctrts/
+2018	session	Papers		https://dblp.org/db/conf/lctrts/
+2018	paper	A memory-bounded, deterministic and terminating semantics for the synchronous programming language Céu	Rodrigo C. M. Santos#123/7975;Guilherme F. Lima#143/5652;Francisco Sant'Anna#16/7375;Roberto Ierusalimschy#90/4557;Edward Hermann Haeusler#93/6371	https://dblp.org/db/conf/lctrts/
+2018	paper	MakeCode and CODAL: intuitive and efficient embedded systems programming for education	James Devine#19/2899;Joe Finney#09/4769;Peli de Halleux#37/3407;Michal Moskal#28/721;Thomas Ball#296/1574-1;Steve Hodges#h/SteveHodges	https://dblp.org/db/conf/lctrts/
+2018	paper	Adaptive deep learning model selection on embedded systems	Ben Taylor#40/9588-1;Vicent Sanz Marco#201/3145;Willy Wolff#150/7512;Yehia Elkhatib#22/1017;Zheng Wang#w/ZhengWang1	https://dblp.org/db/conf/lctrts/
+2018	paper	Optimizing RAID/SSD controllers with lifetime extension for flash-based SSD array	Lei Han#75/2307;Zhaoyan Shen#150/0554;Zili Shao#08/6845;Tao Li#75/4601-6	https://dblp.org/db/conf/lctrts/
+2018	paper	Compositionality in scenario-aware dataflow: a rendezvous perspective	Mladen Skelin#144/7398;Marc Geilen#86/2421	https://dblp.org/db/conf/lctrts/
+2018	paper	Decoupling address generation from loads and stores to improve data access energy efficiency	Michael Stokes#19/925;Ryan Baird#162/9947;Zhaoxiang Jin#162/9970;David B. Whalley#83/6922;Soner Önder#79/6333	https://dblp.org/db/conf/lctrts/
+2018	paper	Verification of coarse-grained reconfigurable arrays through random test programs	Bernhard Egger#40/2471-2;Eunjin Song#220/9205;Hochan Lee#194/4241;Daeyoung Shin#220/9277	https://dblp.org/db/conf/lctrts/
+2018	paper	Deep neural networks compiler for a trace-based accelerator (short WIP paper)	Andre Xian Ming Chang#172/1149;Aliasger Zaidy#205/2330;Lukasz Burzawa#220/9194;Eugenio Culurciello#99/5981	https://dblp.org/db/conf/lctrts/
+2018	paper	Transparent standby for low-Power, resource-constrained embedded systems: a programming language-based approach (short WIP paper)	Francisco Sant'Anna#16/7375;Alexandre Sztajnberg#92/4374;Ana Lúcia de Moura#82/6280;Noemi Rodrigues#220/9145	https://dblp.org/db/conf/lctrts/
+2018	paper	Statically relating program properties for efficient verification (short WIP paper)	Bharti Chimdyalwar#20/9257;Priyanka Darke#62/8326	https://dblp.org/db/conf/lctrts/
+2018	paper	JSCore: architectural support for accelerating JavaScript execution (short WIP paper)	Gaurav Chadha#123/7771	https://dblp.org/db/conf/lctrts/
+2018	paper	An open-source realtime computational platform (short WIP paper)	Pavan Mehrotra#220/9179;Sabar Dasgupta#220/9202;Samantha Robertson#220/9176;Paul Nuyujukian#54/2680	https://dblp.org/db/conf/lctrts/
+2019	session	Organizers		https://dblp.org/db/conf/lctrts/
+2019	talk	Organizing committee	Jian-Jia Chen [organizer]#70/1961;Aviral Shrivastava [organizer]#74/1669	https://dblp.org/db/conf/lctrts/
+2019	session	Papers		https://dblp.org/db/conf/lctrts/
+2019	paper	New models and methods for programming cyber-physical systems (keynote)	Rajesh K. Gupta#213/9138-1;Jason Koh#168/8284;Dezhi Hong#60/11186	https://dblp.org/db/conf/lctrts/
+2019	paper	An open, transparent, industry-driven approach to AV safety (keynote)	Jack Weast#242/4626	https://dblp.org/db/conf/lctrts/
+2019	paper	Optimizing tensor contractions for embedded devices with racetrack memory scratch-pads	Asif Ali Khan#125/0923;Norman A. Rink#177/3789;Fazal Hameed#98/10051;Jerónimo Castrillón#04/5327	https://dblp.org/db/conf/lctrts/
+2019	paper	SHAKTI-MS: a RISC-V processor for memory safety in C	Sourav Das#31/6808;R. Harikrishnan Unnithan#242/4832;Arjun Menon#85/11088;Chester Rebeiro#37/4129;Kamakoti Veezhinathan#25/3336	https://dblp.org/db/conf/lctrts/
+2019	paper	Crash recoverable ARMv8-oriented B+-tree for byte-addressable persistent memory	Chundong Wang#09/11157;Sudipta Chattopadhyay#21/7660-1;Gunavaran Brihadiswarn#242/4588	https://dblp.org/db/conf/lctrts/
+2019	paper	1+1>2: variation-aware lifetime enhancement for embedded 3D NAND flash systems	Yejia Di#173/8670;Liang Shi#09/6041-1;Shuo-Han Chen#155/4842;Chun Jason Xue#x/ChunJasonXue;Edwin Hsing-Mean Sha#27/2376	https://dblp.org/db/conf/lctrts/
+2019	paper	SA-SPM: an efficient compiler for security aware scratchpad memory (invited paper)	Thomas Haywood Dadzie#207/3976;Jiwon Lee#76/9606;Jihye Kim#23/1569;Hyunok Oh#59/2601	https://dblp.org/db/conf/lctrts/
+2019	paper	Efficient intermittent computing with differential checkpointing	Saad Ahmed#01/10415;Naveed Anwar Bhatti#146/7880;Muhammad Hamad Alizai#20/2099;Junaid Haroon Siddiqui#22/7567;Luca Mottola#60/5205	https://dblp.org/db/conf/lctrts/
+2019	paper	SPECTRUM: a software defined predictable many-core architecture for LTE baseband processing	Vanchinathan Venkataramani#130/1363;Aditi Kulkarni Mohite#202/9658;Tulika Mitra#22/5985;Li-Shiuan Peh#86/2160	https://dblp.org/db/conf/lctrts/
+2019	paper	The betrayal of constant power × time: finding the missing Joules of transiently-powered computers	Saad Ahmed#01/10415;Abu Bakar#42/4230;Naveed Anwar Bhatti#146/7880;Muhammad Hamad Alizai#20/2099;Junaid Haroon Siddiqui#22/7567;Luca Mottola#60/5205	https://dblp.org/db/conf/lctrts/
+2019	paper	WCET-aware hyper-block construction for clustered VLIW processors	Xuesong Su#187/0791;Hui Wu#17/995-1;Jingling Xue#x/JinglingXue	https://dblp.org/db/conf/lctrts/
+2019	paper	From Java to real-time Java: a model-driven methodology with automated toolchain (invited paper)	Wanli Chang#67/3746;Shuai Zhao#116/8682-4;Ran Wei#92/2461;Andy J. Wellings#w/AndyJWellings;Alan Burns#b/AlanBurns	https://dblp.org/db/conf/lctrts/
+2019	paper	IA-graph based inter-app conflicts detection in open IoT systems	Xinyi Li#139/4257;Lei Zhang#97/8704;Xipeng Shen#36/4172	https://dblp.org/db/conf/lctrts/
+2019	paper	ApproxSymate: path sensitive program approximation using symbolic execution	Himeshi De Silva#136/7865;Andrew E. Santosa#49/6998;Nhut-Minh Ho#195/4158;Weng-Fai Wong#37/1143	https://dblp.org/db/conf/lctrts/
+2019	paper	Automating the generation of hardware component knowledge bases	Luke Hsiao#198/0681;Sen Wu#06/6420-2;Nicholas Chiang#242/4761;Christopher Ré#r/ChristopherRe;Philip Alexander Levis#91/2665	https://dblp.org/db/conf/lctrts/
+2019	paper	BitBench: a benchmark for bitstream computing	Kyle Daruwalla#242/4758;Heng Zhuo#242/4798;Carly Schulz#242/4811;Mikko H. Lipasti#02/1732	https://dblp.org/db/conf/lctrts/
+2019	paper	An empirical comparison between monkey testing and human testing (WIP paper)	Mostafa Mohammed#214/7944;Haipeng Cai#117/7062;Na Meng#60/6376	https://dblp.org/db/conf/lctrts/
+2019	paper	A compiler-based approach for GPGPU performance calibration using TLP modulation (WIP paper)	Yongseung Yu#241/4327;Seokwon Kang#241/4321;Yongjun Park#23/7453-1	https://dblp.org/db/conf/lctrts/
+2019	paper	PANDORA: a parallelizing approximation-discovery framework (WIP paper)	Greg Stitt#15/1667;David Campbell#89/4274	https://dblp.org/db/conf/lctrts/
+2019	paper	On intermittence bugs in the battery-less internet of things (WIP paper)	Andrea Maioli#242/4757;Luca Mottola#60/5205;Muhammad Hamad Alizai#20/2099;Junaid Haroon Siddiqui#22/7567	https://dblp.org/db/conf/lctrts/
+2019	paper	Imprecision in WCET estimates due to library calls and how to reduce it (WIP paper)	Martin Becker#21/3320-1;Samarjit Chakraborty#c/SamarjitChakraborty;Ravindra Metta#31/8072;R. Venkatesh#77/2661-1	https://dblp.org/db/conf/lctrts/
+2019	paper	Raising binaries to LLVM IR with MCTOLL (WIP paper)	S. Bharadwaj Yadavalli#172/5326;Aaron Smith#19/3885	https://dblp.org/db/conf/lctrts/
+2020	session	Organizers		https://dblp.org/db/conf/lctrts/
+2020	talk	Organizing committee	Jingling Xue [organizer]#x/JinglingXue;Changhee Jung [organizer]#85/2308	https://dblp.org/db/conf/lctrts/
+2020	session	Papers		https://dblp.org/db/conf/lctrts/
+2020	paper	Compiler 2.0: Using Machine Learning to Modernize Compiler Technology	Saman P. Amarasinghe#a/SPAmarasinghe	https://dblp.org/db/conf/lctrts/
+2020	paper	PAQSIM: Fast Performance Model for Graphics Workload on Mobile GPUs	Xiang Gong#04/11365;Chunling Hu#27/221;Chu-Cheow Lim#97/4794	https://dblp.org/db/conf/lctrts/
+2020	paper	A Collaborative Filtering Approach for the Automatic Tuning of Compiler Optimisations	Stefano Cereda#203/0246;Gianluca Palermo#87/565;Paolo Cremonesi#03/3233;Stefano Doni#264/9415	https://dblp.org/db/conf/lctrts/
+2020	paper	ApproxRefresh: Enabling Uncorrectable Data Reuse on Flash Memory with Approximate Read Awareness	Jinhua Cui#156/2428-1;Junwei Liu#08/4889;Jianhang Huang#152/9329;Haoran Zhu#25/10223;Laurence Tianruo Yang#y/LaurenceTianruoYang	https://dblp.org/db/conf/lctrts/
+2020	paper	Compiling Spiking Neural Networks to Neuromorphic Hardware	Shihao Song#247/5979;Adarsha Balaji#235/8858;Anup Das#95/9639;Nagarajan Kandasamy#63/6537;James A. Shackleford#118/9735	https://dblp.org/db/conf/lctrts/
+2020	paper	Performance Optimization on big.LITTLE Architectures: A Memory-latency Aware Approach	Willy Wolff#150/7512;Barry Porter#59/4160	https://dblp.org/db/conf/lctrts/
+2020	paper	Path Sensitive Signatures for Control Flow Error Detection	Ze Zhang#48/1804;Sunghyun Park#84/9068-4;Scott A. Mahlke#m/SAMahlke	https://dblp.org/db/conf/lctrts/
+2020	paper	Exploiting the Trust Between Boundaries: Discovering Memory Corruptions in Printers via Driver-Assisted Testing	Xiaoyu He#128/8291;Erick Bauman#160/9772;Feng Li#92/2954-45;Lei Yu#01/2775;Linyu Li#143/9651-4;Bingchang Liu#225/0302;Aihua Piao#225/0326;Kevin W. Hamlen#60/1400;Wei Huo#24/679-5;Wei Zou#10/328	https://dblp.org/db/conf/lctrts/
+2020	paper	Intermittent Computing with Peripherals, Formally Verified	Gautier Berthou#138/8042-1;Pierre-Évariste Dagand#50/3978;Delphine Demange#61/4445;Rémi Oudin#232/1331;Tanguy Risset#73/1025	https://dblp.org/db/conf/lctrts/
+2020	paper	CITTA: Cache Interference-aware Task Partitioning for Real-time Multi-core Systems	Jun Xiao#71/2308-9;Andy D. Pimentel#p/AndyDPimentel	https://dblp.org/db/conf/lctrts/
+2020	paper	A Synergistic Approach to Predictable Compilation and Scheduling on Commodity Multi-Cores	Björn Forsberg#179/2973;Maxim Mattheeuws#267/2659;Andreas Kurth#197/0126;Andrea Marongiu#58/5611;Luca Benini#b/LucaBenini	https://dblp.org/db/conf/lctrts/
+2020	paper	Improving the Performance of WCET Analysis in the Presence of Variable Latencies	Zhenyu Bai#267/2691;Hugues Cassé#46/5584;Marianne De Michiel#05/320;Thomas Carle#146/2894;Christine Rochange#52/2597	https://dblp.org/db/conf/lctrts/
+2020	paper	A Synthesis-Aided Compiler for DSP Architectures (WiP Paper)	Alexa VanHattum#267/2722;Rachit Nigam#200/5362;Vincent T. Lee#76/11027;James Bornholt#142/3208;Adrian Sampson#25/4161	https://dblp.org/db/conf/lctrts/
+2020	paper	Towards Real-time CNN Inference from a Video Stream on a Mobile GPU (WiP Paper)	Chanyoung Oh#157/9304;Gunju Park#267/2660;Sumin Kim#220/8798;Dohee Kim#75/8133;Youngmin Yi#45/4951	https://dblp.org/db/conf/lctrts/
+2020	paper	Beyond Base-2 Logarithmic Number Systems (WiP Paper)	Syed Asad Alam#44/9852;David Gregg#g/DavidGregg	https://dblp.org/db/conf/lctrts/
+2020	paper	Towards Building Better Mobile Web Browsers for Ad Blocking: The Energy Perspective (WiP Paper)	Nadja Heitmann#167/4275;Benedikt Pirker#267/2682;Sangyoung Park#27/366;Samarjit Chakraborty#c/SamarjitChakraborty	https://dblp.org/db/conf/lctrts/
+2020	paper	FPGA-based Near Data Processing Platform Selection Using Fast Performance Modeling (WiP Paper)	Nazanin Farahpour#144/4737;Zhenman Fang#44/10032;Glenn Reinman#92/4071	https://dblp.org/db/conf/lctrts/
+2021	session	Organizers		https://dblp.org/db/conf/lctrts/
+2021	talk	Organizing committee	Jörg Henkel [organizer]#h/JorgHenkel;Xu Liu [organizer]#93/3167	https://dblp.org/db/conf/lctrts/
+2021	session	Papers		https://dblp.org/db/conf/lctrts/
+2021	paper	Robust I/O-compute concurrency for machine learning pipelines in constrained cyber-physical devices	Jayaraj Poroor#48/971;Akash Lal#27/1008;Sandesh Ghanta#297/5093	https://dblp.org/db/conf/lctrts/
+2021	paper	Better atomic writes by exposing the flash out-of-band area to file systems	Hongwei Qin#161/1819;Dan Feng#48/5939-1;Wei Tong#11/4740-1;Yutong Zhao#122/5434;Sheng Qiu#116/9670;Fei Liu#64/1350;Shu Li#66/6852	https://dblp.org/db/conf/lctrts/
+2021	paper	MaPHeA: a lightweight memory hierarchy-aware profile-guided heap allocation framework	Deok-Jae Oh#297/5153;Yaebin Moon#290/4000;Eojin Lee#199/7202-1;Tae Jun Ham#130/7622;Yongjun Park#23/7453-1;Jae W. Lee#21/4685;Jung Ho Ahn#a/JungHoAhn	https://dblp.org/db/conf/lctrts/
+2021	paper	Automatic mapping and code optimization for OpenCL kernels on FT-matrix architecture (WIP paper)	Xiaolei Zhao#142/1652;Mei Wen#91/6049;Zhaoyun Chen#150/4845;Yang Shi#15/5233-8;Chunyuan Zhang#03/2728	https://dblp.org/db/conf/lctrts/
+2021	paper	CHaNAS: coordinated search for network architecture and scheduling policy	Weiwei Chen#68/925;Ying Wang#94/3104-1;Gangliang Lin#297/5424;Chengsi Gao#260/8370;Cheng Liu#15/2288-8;Lei Zhang#64/5666-8	https://dblp.org/db/conf/lctrts/
+2021	paper	Annotate once - analyze anywhere: context-aware WCET analysis by user-defined abstractions	Simon Schuster#215/2334;Peter Wägemann#166/6923;Peter Ulbrich#32/8549;Wolfgang Schröder-Preikschat#26/6488	https://dblp.org/db/conf/lctrts/
+2021	paper	Optimus: towards optimal layer-fusion on deep learning processors	Xuyi Cai#264/2694;Ying Wang#94/3104-1;Lei Zhang#64/5666-8	https://dblp.org/db/conf/lctrts/
+2021	paper	WasmAndroid: a cross-platform runtime for native programming languages on Android (WIP paper)	Elliott Wen#185/3939;Gerald Weber#w/GeraldWeber;Suranga Nanayakkara#01/9308	https://dblp.org/db/conf/lctrts/
+2021	paper	Simple, light, yet formally verified, global common subexpression elimination and loop-invariant code motion	David Monniaux#m/DavidMonniaux;Cyril Six#280/4847	https://dblp.org/db/conf/lctrts/
+2021	paper	Data-flow-sensitive fault-space pruning for the injection of transient hardware faults	Oskar Pusz#221/2884;Christian Dietrich#30/5956-1;Daniel Lohmann#57/863	https://dblp.org/db/conf/lctrts/
+2021	paper	HyFM: function merging for free	Rodrigo C. O. Rocha#156/4621;Pavlos Petoumenos#03/630;Zheng Wang#w/ZhengWang1;Murray Cole#83/786;Kim M. Hazelwood#77/1117;Hugh Leather#47/5535	https://dblp.org/db/conf/lctrts/
+2021	paper	Break dancing: low overhead, architecture neutral software branch tracing	Gabriel Marin#57/5494;Alexey Alexandrov#297/5744;Tipp Moseley#55/6053	https://dblp.org/db/conf/lctrts/
+2021	paper	ARINC 653-inspired regularity-based resource partitioning on xen	Pavan Kumar Paluri#251/0044;Guangli Dai#224/5149;Albert Mo Kim Cheng#c/AMKCheng	https://dblp.org/db/conf/lctrts/
+2021	paper	Selective path-sensitive interval analysis (WIP paper)	Bharti Chimdyalwar#20/9257;Shrawan Kumar#31/4964-1	https://dblp.org/db/conf/lctrts/
+2021	paper	Cache abstraction for data race detection in heterogeneous systems with non-coherent accelerators	May Young#297/5605;Alan J. Hu#01/2712;Guy G. F. Lemieux#93/6343	https://dblp.org/db/conf/lctrts/
+2022	session	Organizers		https://dblp.org/db/conf/lctrts/
+2022	talk	Organizing committee	Tobias Grosser [organizer]#91/9231;Kyoungwoo Lee [organizer]#20/1203	https://dblp.org/db/conf/lctrts/
+2022	session	Papers		https://dblp.org/db/conf/lctrts/
+2022	paper	Co-mining: a processing-in-memory assisted framework for memory-intensive PoW acceleration	Tianyu Wang#35/8397-9;Zhaoyan Shen#150/0554;Zili Shao#08/6845	https://dblp.org/db/conf/lctrts/
+2022	paper	Implicit state machines	Fengyun Liu#198/4633;Aleksandar Prokopec#85/9990	https://dblp.org/db/conf/lctrts/
+2022	paper	JAX based parallel inference for reactive probabilistic programming	Guillaume Baudart#137/3096;Louis Mandel#99/1246;Reyyan Tekin#302/5131	https://dblp.org/db/conf/lctrts/
+2022	paper	TCPS: a task and cache-aware partitioned scheduler for hard real-time multi-core systems	Yixian Shen#231/4972;Jun Xiao#71/2308-9;Andy D. Pimentel#p/AndyDPimentel	https://dblp.org/db/conf/lctrts/
+2022	paper	ISKEVA: in-SSD key-value database engine for video analytics applications	Yi Zheng#39/6163;Joshua Fixelle#322/4210;Nagadastagiri Challapalle#264/9212;Pingyi Huo#322/4220;Zhaoyan Shen#150/0554;Zili Shao#08/6845;Mircea Stan#s/MirceaRStan;Vijaykrishnan Narayanan#v/NarayananVijaykrishnan	https://dblp.org/db/conf/lctrts/
+2022	paper	Optimizing data reshaping operations in functional IRs for high-level synthesis	Christof Schlaak#194/2336;Tzung-Han Juang#246/9455;Christophe Dubach#54/4040	https://dblp.org/db/conf/lctrts/
+2022	paper	Trace-and-brace (TAB): bespoke software countermeasures against soft errors	Yousun Ko#34/7542-1;Alex Bradbury#138/2593;Bernd Burgstaller#50/2220;Robert Mullins#31/789	https://dblp.org/db/conf/lctrts/
+2022	paper	An old friend is better than two new ones: dual-screen Android	Zizhan Chen#322/4211;Siqi Shang#284/8037;Qihong Wu#246/2473;Jin Xue#43/3655;Zhaoyan Shen#150/0554;Zili Shao#08/6845	https://dblp.org/db/conf/lctrts/
+2022	paper	RollBin: reducing code-size via loop rerolling at binary level	Tianao Ge#322/4187;Zewei Mo#319/6725;Kan Wu#20/1552;Xianwei Zhang#135/8227-1;Yutong Lu#43/5682	https://dblp.org/db/conf/lctrts/
+2022	paper	Cache-coherent CLAM (WIP)	Chen Ding#83/2822-1;Benjamin Reber#289/4917;Dorin Patru#47/6415	https://dblp.org/db/conf/lctrts/
+2022	paper	Scalable size inliner for mobile applications (WIP)	Kyungwoo Lee#42/6450;Manman Ren#46/1495;Shane Nay#322/4222	https://dblp.org/db/conf/lctrts/
+2022	paper	Tighten rust's belt: shrinking embedded Rust binaries	Hudson Ayers#213/5724;Evan Laufer#322/4215;Paul Mure#322/4199;Jaehyeon Park#164/0157;Eduardo Rodelo#322/4200;Thea Rossman#322/4216;Andrey Pronin#322/4195;Philip Alexander Levis#91/2665;Johnathan Van Why#144/4188	https://dblp.org/db/conf/lctrts/
+2022	paper	Code generation criteria for buffered exposed datapath architectures from dataflow graphs	Klaus Schneider#180/3233-1;Anoop Bhagyanath#174/4923;Julius Roob#322/4184	https://dblp.org/db/conf/lctrts/
+2022	paper	A memory interference analysis using a formal timing analyzer (WIP)	Mihail Asavoae#45/8611;Oumaima Matoussi#227/5786;Asmae Bouachtala#322/4223;Hai-Dang Vu#246/5378;Mathieu Jan#j/MathieuJan	https://dblp.org/db/conf/lctrts/
+2022	paper	Automated kernel fusion for GPU based on code motion	Junji Fukuhara#266/0350;Munehiro Takimoto#46/1682	https://dblp.org/db/conf/lctrts/
+2023	session	Organizers		https://dblp.org/db/conf/lctrts/
+2023	talk	Organizing committee	Bernhard Egger [organizer]#40/2471;Dongyoon Lee [organizer]#90/4053	https://dblp.org/db/conf/lctrts/
+2023	session	Papers		https://dblp.org/db/conf/lctrts/
+2023	paper	Decreasing the Miss Rate and Eliminating the Performance Penalty of a Data Filter Cache (Keynote)	David B. Whalley#83/6922	https://dblp.org/db/conf/lctrts/
+2023	paper	Facilitating the Bootstrapping of a New ISA	Abigail Mortensen#349/1216;Scott Pomerville#349/1215;David B. Whalley#83/6922;Soner Önder#79/6333;Gang-Ryung Uh#26/2665	https://dblp.org/db/conf/lctrts/
+2023	paper	Synchronization-Aware NAS for an Efficient Collaborative Inference on Mobile Platforms	Beom Woo Kang#279/6239;Junho Wohn#349/1155;Seongju Lee#236/4887;Sunghyun Park#84/9068-4;Yung-Kyun Noh#54/6443;Yongjun Park#23/7453-1	https://dblp.org/db/conf/lctrts/
+2023	paper	MinUn: Accurate ML Inference on Microcontrollers	Shikhar Jaiswal#315/3812;Rahul Kranti Kiran Goli#292/4266;Aayan Kumar#280/5404;Vivek Seshadri#117/0561;Rahul Sharma#22/846-1	https://dblp.org/db/conf/lctrts/
+2023	paper	reUpNix: Reconfigurable and Updateable Embedded Systems	Niklas Gollenstede#349/1265;Ulf Kulau#28/10522;Christian Dietrich#30/5956-1	https://dblp.org/db/conf/lctrts/
+2023	paper	Optimizing Function Layout for Mobile Applications	Ellis Hoag#218/7501;Kyungwoo Lee#42/6450;Julián Mestre#75/78;Sergey Pupyrev#98/8980	https://dblp.org/db/conf/lctrts/
+2023	paper	Thread-Level Attack-Surface Reduction	Florian Rommel#237/7608;Christian Dietrich#30/5956-1;Andreas Ziegler#134/8780;Illia Ostapyshyn#349/1126;Daniel Lohmann#57/863	https://dblp.org/db/conf/lctrts/
+2023	paper	Sequential Scheduling of Dataflow Graphs for Memory Peak Minimization	Pascal Fradet#47/5595;Alain Girault#23/6352;Alexandre Honorat#208/0832	https://dblp.org/db/conf/lctrts/
+2023	paper	PinIt: Influencing OS Scheduling via Compiler-Induced Affinities	Girish Mururu#151/5407;Kangqi Ni#89/8764;Ada Gavrilovska#76/3229;Santosh Pande#08/6824	https://dblp.org/db/conf/lctrts/
+2023	paper	Rep-RAID: An Integrated Approach to Optimizing Data Replication and Garbage Collection in RAID-Enabled SSDs	Jun Li#116/1011-62;Balazs Gerofi#92/10023;François Trahay#59/6318;Zhigang Cai#20/9950;Jianwei Liao#87/4939	https://dblp.org/db/conf/lctrts/
+2023	paper	ISVABI: In-Storage Video Analytics Engine with Block Interface	Yi Zheng#39/6163;Joshua Fixelle#322/4210;Pingyi Huo#322/4220;Mircea Stan#s/MirceaRStan;Michael P. Mesnier#m/MichaelPMesnier;Vijaykrishnan Narayanan#v/NarayananVijaykrishnan	https://dblp.org/db/conf/lctrts/
+2023	paper	LUNAR: A Native Table Engine for Embedded Devices	Xiaopeng Fan#76/1458-3;Song Yan#58/6692;Yuchen Huang#180/2610;Chuliang Weng#81/6809	https://dblp.org/db/conf/lctrts/
+2023	paper	Towards Secure MicroPython on Morello (WIP)	Jeremy Singer#82/2176	https://dblp.org/db/conf/lctrts/
+2023	paper	Tiling for DMA-Based Hardware Accelerators (WIP)	Alexandre Singer#320/0482;Kai-Ting Amy Wang#237/7599	https://dblp.org/db/conf/lctrts/
+2023	paper	Towards Automated Identification of Layering Violations in Embedded Applications (WIP)	Mingjie Shen#244/8442;James C. Davis#182/5618-1;Aravind Machiry#133/8188	https://dblp.org/db/conf/lctrts/
+2024	session	Organizers		https://dblp.org/db/conf/lctrts/
+2024	talk	Organizing committee	Aviral Shrivastava [organizer]#74/1669;Yulei Sui [organizer]#58/10567	https://dblp.org/db/conf/lctrts/
+2024	session	Papers		https://dblp.org/db/conf/lctrts/
+2024	paper	Accelerating Shared Library Execution in a DBT	Tom Spink#146/4572;Björn Franke#56/4341	https://dblp.org/db/conf/lctrts/
+2024	paper	Efficient Implementation of Neural Networks Usual Layers on Fixed-Point Architectures	Dorra Ben Khalifa#264/2592;Matthieu Martel#82/3734	https://dblp.org/db/conf/lctrts/
+2024	paper	TinySeg: Model Optimizing Framework for Image Segmentation on Tiny Embedded Systems	Byungchul Chae#377/4162;Jiae Kim#264/9781;Seonyeong Heo#173/9818	https://dblp.org/db/conf/lctrts/
+2024	paper	MixPert: Optimizing Mixed-Precision Floating-Point Emulation on GPU Integer Tensor Cores	Zejia Lin#281/1733-1;Aoyuan Sun#378/4277;Xianwei Zhang#135/8227-1;Yutong Lu#43/5682	https://dblp.org/db/conf/lctrts/
+2024	paper	Optimistic and Scalable Global Function Merging	Kyungwoo Lee#42/6450;Manman Ren#46/1495;Ellis Hoag#218/7501	https://dblp.org/db/conf/lctrts/
+2024	paper	Language-Based Deployment Optimization for Random Forests (Invited Paper)	Jannik Malcher#378/4339;Daniel Biebert#349/1018;Kuan-Hsun Chen#163/9343;Sebastian Buschjäger#210/4306;Christian Hakert#238/4383;Jian-Jia Chen#70/1961	https://dblp.org/db/conf/lctrts/
+2024	paper	SmartVisor: User-Friendly Hypervisor for Mobile Robots	Guanyu Chen#192/7619;Pan Lv#25/9518;Hong Li#93/6234;Guoqing Yang#89/2495	https://dblp.org/db/conf/lctrts/
+2024	paper	Orchestrating Multiple Mixed Precision Models on a Shared Precision-Scalable NPU	Kiung Jung#17/2961;Seok Namkoong#378/5483;Hongjun Um#330/2885;Hyejun Kim#348/7673;Youngsok Kim#147/1001;Yongjun Park#23/7453-1	https://dblp.org/db/conf/lctrts/
+2024	paper	WoCA: Avoiding Intermittent Execution in Embedded Systems by Worst-Case Analyses with Device States	Phillip Raffeck#179/3222;Johannes Maier#92/177;Peter Wägemann#166/6923	https://dblp.org/db/conf/lctrts/
+2024	paper	Unmasking the Lurking: Malicious Behavior Detection for IoT Malware with Multi-label Classification	Ruitao Feng#39/10651-4;Sen Li#76/5965;Sen Chen#180/8218-1;Mengmeng Ge#60/10299-3;Xuewei Li#43/3869-1;Xiaohong Li#08/2489-1	https://dblp.org/db/conf/lctrts/
+2024	paper	TWFuzz: Fuzzing Embedded Systems with Three Wires	Zhongwen Feng#378/4180;Junyan Ma#32/8067	https://dblp.org/db/conf/lctrts/
+2024	paper	OpenMP-RT: Native Pragma Support for Real-Time Tasks and Synchronization with LLVM under Linux	Brayden McDonald#323/2099;Frank Mueller#46/2933-1	https://dblp.org/db/conf/lctrts/
+2024	paper	EVMBT: A Binary Translation Scheme for Upgrading EVM Smart Contracts to WASM	Weimin Chen#35/966;Xiapu Luo#53/1565;Haoyu Wang#50/8499-1;Heming Cui#59/5565;Shuyu Zheng#197/8376;Xuanzhe Liu#08/2161	https://dblp.org/db/conf/lctrts/
+2024	paper	CodeExtract: Enhancing Binary Code Similarity Detection with Code Extraction Techniques	Lichen Jia#297/5647;Chenggang Wu#51/3529-2;Peihua Zhang#119/3086;Zhe Wang#75/3158-17	https://dblp.org/db/conf/lctrts/
+2024	paper	Foundations for a Rust-Like Borrow Checker for C	Tiago Silva#37/1955;João Bispo#80/6802;Tiago Carvalho#07/10699-1	https://dblp.org/db/conf/lctrts/
+2024	paper	Enhancing Code Vulnerability Detection via Vulnerability-Preserving Data Augmentation	Shangqing Liu#207/8653;Wei Ma#32/32-14;Jian Wang#39/449-67;Xiaofei Xie#127/0713;Ruitao Feng#39/10651-4;Yang Liu#51/3710-3	https://dblp.org/db/conf/lctrts/
+2024	paper	A Flexible-Granularity Task Graph Representation and Its Generation from C Applications (WIP)	Tiago Santos#47/9592;João Bispo#80/6802;João M. P. Cardoso#61/4222	https://dblp.org/db/conf/lctrts/
+2025	session	Organizers		https://dblp.org/db/conf/lctrts/
+2025	talk	Organizing committee	Partha S. Roop [organizer]#r/ParthaSRoop;Jerónimo Castrillón [organizer]#04/5327;Yongjun Park [organizer]#450/3355	https://dblp.org/db/conf/lctrts/
+2025	session	Papers		https://dblp.org/db/conf/lctrts/
+2025	paper	Pioneering Pathways: The Evolution of Embedded Software Design Methodologies (Keynote)	Soonhoi Ha#h/SoonhoiHa	https://dblp.org/db/conf/lctrts/
+2025	paper	SCCharts Twelve Years Later: A Reflection on Sequential Constructiveness and Text-First Modeling (Keynote)	Reinhard von Hanxleden#17/1867	https://dblp.org/db/conf/lctrts/
+2025	paper	SPARQ: An Accelerator Architecture for Large Language Models with Joint Sparsity and Quantization Techniques	Seonggyu Choi#407/4059;Hyungmin Cho#70/3243	https://dblp.org/db/conf/lctrts/
+2025	paper	ADaPS: Adaptive Data Partitioning to Parallelize CNN Inference on Resource-Constrained Hardware	Jaume Mateu Cuadrat#343/8794;Bernhard Egger#40/2471-2	https://dblp.org/db/conf/lctrts/
+2025	paper	Graphitron: A Domain Specific Language for FPGA-Based Graph Processing Accelerator Generation	Xinmiao Zhang#80/3657-4;Zheng Feng#22/4205;Shengwen Liang#241/4306;Xinyu Chen#96/3374-1;Lei Zhang#64/5666-8;Cheng Liu#15/2288-8	https://dblp.org/db/conf/lctrts/
+2025	paper	Modeling and Verification of Sigma Delta Neural Networks using Satisfiability Modulo Theory	Sirshendu Das#407/4382;Ansuman Banerjee#43/1989;Swarup Kumar Mohalik#54/5083	https://dblp.org/db/conf/lctrts/
+2025	paper	Zoozve: A Strip-Mining-Free RISC-V Vector Extension with Arbitrary Register Grouping Compilation Support (WIP)	Siyi Xu#303/2715;Limin Jiang#195/2071;Yintao Liu#49/426-1;Yihao Shen#370/2160;Yi Shi#00/3680-4;Shan Cao#70/4512-1;Zhiyuan Jiang#129/1178	https://dblp.org/db/conf/lctrts/
+2025	paper	Towards Macro-Aware C-to-Rust Transpilation (WIP)	Robbe De Greef#407/4150;Attilio Discepoli#407/3988;Esteban Aguililla Klein#407/3680;Théo Engels#407/3408;Ken Hasselmann#228/2643;Antonio Paolillo#45/9966-2	https://dblp.org/db/conf/lctrts/
+2025	paper	rtesbench: A Multi-core Benchmark Framework for Real-Time Embedded Systems	Yixiao Xing#387/6147;Yixiao Li#47/3589;Hiroaki Takada#40/5811	https://dblp.org/db/conf/lctrts/
+2025	paper	ASC-Hook: Efficient System Call Interception for ARM	Yang Shen#95/5308;Min Xie#36/844;Tao Wu#20/5998;Wenzhe Zhang#02/101;Ruibo Wang#32/7079;Gen Zhang#210/5280	https://dblp.org/db/conf/lctrts/
+2025	paper	SSFFT: Energy-Efficient Selective Scaling for Fast Fourier Transform in Embedded GPUs	Dongwon Yang#407/3424;Jaebeom Jeon#383/3116;Minseong Gil#383/2979;Junsu Kim#29/1204-5;Seondeok Kim#407/3902;Gunjae Koo#47/4693;Myung Kuk Yoon#162/1154;Yunho Oh#128/6741	https://dblp.org/db/conf/lctrts/
+2025	paper	vNV-Heap: An Ownership-Based Virtually Non-Volatile Heap for Embedded Systems	Markus Elias Gerber#398/3656;Luis Gerhorst#238/5286;Ishwar Mudraje#379/2610;Kai Vogelgesang#312/9513;Thorsten Herfet#10/1642;Peter Wägemann#166/6923	https://dblp.org/db/conf/lctrts/
+2025	paper	JetCert: A Self-Adaptive Compilation Framework for Fast and Safe Code Execution	Arman Cham Heidari#407/3769;Mehran Alidoost Nia#142/2557	https://dblp.org/db/conf/lctrts/
+2025	paper	Grouptuner: Efficient Group-Aware Compiler Auto-tuning	Bingyu Gao#260/6730;Mengyu Yao#393/4601;Ziming Wang#25/3933;Dong Liu#98/1737;Ding Li#95/7132-1;Xiangqun Chen#49/628;Yao Guo#07/6300-1	https://dblp.org/db/conf/lctrts/
+2025	paper	Multi-level Machine Learning-Guided Autotuning for Efficient Code Generation on a Deep Learning Accelerator	JooHyoung Cha#393/3389;Munyoung Lee#21/10585;Jinse Kwon#186/0378;Jemin Lee#37/1760-3;Yongin Kwon#130/9714	https://dblp.org/db/conf/lctrts/
+2025	paper	DSP-MLIR: A Domain-Specific Language and MLIR Dialect for Digital Signal Processing	Abhinav Kumar#115/6458-19;Atharva Khedkar#386/2534;Hwisoo So#132/8152;Megan Kuo#407/3794;Ameya Gurjar#407/3827;Partha Biswas#56/6203;Aviral Shrivastava#74/1669	https://dblp.org/db/conf/lctrts/
+2025	paper	R-Visor: An Extensible Dynamic Binary Instrumentation and Analysis Framework for Open Instruction Set Architectures	Edwin Kayang#407/3199;Mishel Jyothis Paul#407/3251;Eric Jahns#403/2111;Muslum Ozgur Ozmen#202/6743;Milan Stojkov#188/4409;Kevin Rudd#71/666;Michel A. Kinsy#73/7116	https://dblp.org/db/conf/lctrts/
+2025	paper	SetMP: Set Associative Mapping Management for Multi-plane Optimization in SSDs	Aobo Yang#240/5820;Huanhuan Tian#17/8542;Yuyang He#312/7180;Jiaojiao Wu#14/2795;Jiaxu Wu#261/5008;Zhibing Sha#278/8993;Zhigang Cai#20/9950;Jianwei Liao#87/4939	https://dblp.org/db/conf/lctrts/
+2025	paper	LUCI: Lightweight UI Command Interface	Guna Lagudu#407/3857;Vinayak Sharma#219/9800-2;Aviral Shrivastava#74/1669	https://dblp.org/db/conf/lctrts/
+2025	paper	Kubism: Disassembling and Reassembling K-Means Clustering for Mobile Heterogeneous Platforms	Seondeok Kim#407/3902;Sangun Choi#372/2324;Jaebeom Jeon#383/3116;Junsu Kim#29/1204-5;Minseong Gil#383/2979;Jaehyeok Ryu#407/4437;Yunho Oh#128/6741	https://dblp.org/db/conf/lctrts/
+2026	session	Organizers		https://dblp.org/db/conf/lctrts/
+2026	talk	Organizing committee	Jerónimo Castrillón [organizer]#04/5327;Christian Dietrich [organizer]#30/5956-1	https://dblp.org/db/conf/lctrts/
+2026	session	Papers		https://dblp.org/db/conf/lctrts/
+2026	paper	RAPO: Retrieval-Augmented Phase Ordering	Jinwook Yang#388/1625;Junghyun Lee#51/314;Yeonsun-Hong#438/7710;Hyojin Sung#37/7474	https://dblp.org/db/conf/lctrts/
+2026	paper	CausalTuner: Feature-Aware Causal Guidance for Compiler Auto-tuning	Jiaqing Zhong#237/2332;Juan Chen#54/2717-1;Yichang Zhou#224/1856;Kuan Li#28/8800	https://dblp.org/db/conf/lctrts/
+2026	paper	Empirical Observations about Profile-Guided Optimizations for Mainstream C/C++ Compilers	Soma Pal#160/0845;Prasad Anil Kulkarni#57/7935	https://dblp.org/db/conf/lctrts/
+2026	paper	DeduBB: Binary Code Size Reduction via Post-Link Basic Block Deduplication	Chaitanya Mamatha Ananda#397/6597;Mahbod Afarin#304/0271;Rajiv Gupta#g/RajivGupta;Sriraman Tallam#40/6567;Han Shen#02/3062;Xinliang David Li#73/11219-1	https://dblp.org/db/conf/lctrts/
+2026	paper	SymFlow: Event-Chain-Aware Symbolic Execution for Serverless Sensitive Data Flow Detection	Yuanpeng Wang#125/2440;Zhineng Zhong#361/1367;Zhenkai Liang#99/4951;Ding Li#95/7132-1;Yao Guo#07/6300-1;Xiangqun Chen#49/628	https://dblp.org/db/conf/lctrts/
+2026	paper	CVS: A Metric for Security-Aware Compilation against Side-Channel Attacks in Edge SoCs (WIP)	Yi Han#27/4390;Puhong Lei#438/7718;Yang Shi#15/5233-8;Zhe Li#11/751-17;Xing Mou#347/8620;Jianjun Chen#20/1036;Yaohua Wang#46/8559	https://dblp.org/db/conf/lctrts/
+2026	paper	A Programming Model for Efficient Inter-Kernel Control-Flow on Memory-Mapped Near-Data Processing Architecture (WIP)	Seungheon Lee#64/2703;Wonhyuk Yang#372/2525;Seonyeong Heo#173/9818;Gwangsun Kim#81/10063	https://dblp.org/db/conf/lctrts/
+2026	paper	FLUX: Frequency Scaling with Layer-wise Utilization for Energy-Efficient NPU Execution (WIP)	Inho Lee#56/6828-2;Ky Yeop Lim#438/7636;Hyejun Kim#348/7673;Beomseok Kim#285/1064;Dongsuk Jeon#28/9878;Hunjun Lee#250/8881;Yongjun Park#23/7453-1	https://dblp.org/db/conf/lctrts/
+2026	paper	Towards Verifiable System Code using a DSL Compiled to Efficient and Readable C Code	Clément Chavanon#365/0928;Henrik A. Karlsson#384/5553;Frédéric Besson#03/2520;Sandrine Blazy#b/SandrineBlazy;Roberto Guanciale#12/5314	https://dblp.org/db/conf/lctrts/
+2026	paper	A Pointer-Ownership Model for C Inspired by Rust	David Svoboda#s/DavidSvoboda;William Klieber#21/8296;Lori Flynn#147/7964;Ruben Martins#14/8296;Jeffrey Hoskinson#438/7637	https://dblp.org/db/conf/lctrts/
+2026	paper	Hikami: A Lightweight Hypervisor for Emulating RISC-V Extension Semantics with Sail-Driven Auto-generation	Norimasa Takana#326/2975;Yoshihiro Oyama#67/1786	https://dblp.org/db/conf/lctrts/
+2026	paper	Scheduled Partial-Credit RL for Reliable Code Generation with Small Language Models (WIP)	Suryansh Singh Sijwali#426/8693;Suman Saha#96/893-5	https://dblp.org/db/conf/lctrts/
+2026	paper	Can Fine-Grain Multi-threading Subsume VLIW?	Scott Pomerville#349/1215;Soner Önder#79/6333;Gang-Ryung Uh#26/2665;David B. Whalley#83/6922	https://dblp.org/db/conf/lctrts/
+2026	paper	Sirop: A Small IR for HLS with Parallel Patterns	Louis Hildebrand#438/7641;Christophe Dubach#54/4040	https://dblp.org/db/conf/lctrts/
+2026	paper	A Functional Approach to Synthesizing Routable Programmable Accelerators for Neural Networks	Tzung-Han Juang#246/9455;Paul Teng#398/9745;Christophe Dubach#54/4040	https://dblp.org/db/conf/lctrts/
+2026	paper	LoopHint: A Compiler-Assisted Loop Branch Predictor for Embedded DSPs	Yuanyang Xiang#409/9335;Chen Xu#54/1474-15;Ruozhou Xiao#309/9320;Zhiwei Zhang#68/1980-26	https://dblp.org/db/conf/lctrts/
+2026	paper	MemSpec: Memory-Aware Runtime for Adaptive Draft Scheduling in Speculative Decoding on Edge Devices	Eunjeong Kim#438/7702;Yeong Jun Jeon#241/3037;Myeonggyun Han#187/4019	https://dblp.org/db/conf/lctrts/
+2026	paper	Bridging the Memory Hotness Gap in Edge Systems with Hotness-Segregated Object Allocation	Ruizhe Huang#131/4079;Jiahua Wang#89/10389;Qihang Xu#261/2883;Peng Jiang#92/1104-7;Zhida An#353/2718;Ding Li#95/7132-1;Yao Guo#07/6300-1;Xiangqun Chen#49/628;Yuxin Ren#162/7779-1;Ning Jia#25/6775-4	https://dblp.org/db/conf/lctrts/
+2026	paper	On the Origins of Indirect Jumps in Embedded Software	Ariane Nicolas#438/7695;Ronan Lashermes#119/1192;Isabelle Puaut#45/295;Erven Rohou#13/5019	https://dblp.org/db/conf/lctrts/

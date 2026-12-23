@@ -1,0 +1,27 @@
+# LCTES 1998, held with PLDI 1998
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Frank Mueller [organizer]; Azer Bestavros {Azer Bestavros Dblpbxabestavros} [organizer]
+@session Papers | 
+Integrating Path and Timing Analysis Using Instruction-Level Simulation Techniques | Thomas Lundqvist {Thomas Lundqvist Dblpegxeadd}; Per Stenström {Per Stenström Dblpeixcjaf}
+On Predicting Data Cache Behavior for Real-Time Systems | Christian Ferdinand {Christian Ferdinand Dblpfxcferdinand}; Reinhard Wilhelm {Reinhard Wilhelm Dblpwxreinhardwilhelm}
+Automatic Accurate Time-Bound Analysis for High-Level Languages | Yanhong A. Liu {Yanhong A. Liu Dblpabxdjic}; Gustavo Gomez {Gustavo Gomez Dblpgfxcage}
+Extending RT-Linux to Support Flexible Hard Real-Time Systems with Optional Components | Andrés Terrasa {Andrés Terrasa Dblptxandresterrasa}; Agustín Espinosa {Agustín Espinosa Dblpdaxcbhf}; Ana García-Fornes {Ana García-Fornes Dblpgixgacf}
+Limited Preemptible Scheduling to Embrace Cache Memory in Real-Time Systems | Sheayun Lee {Sheayun Lee Dblpigxhjg}; Chang-Gun Lee {Chang-Gun Lee Dblpdixcicc}; Minsuk Lee {Minsuk Lee Dblpdbxejgi}; Sang Lyul Min {Sang Lyul Min Dblpdexfbaj}; Chong-Sang Kim {Chong-Sang Kim Dblpaexbcej}
+A Uniform Reliable Multicast Protocol with Guaranteed Response Times | Laurent George {Laurent George Dblpdaxcbgbyb}; Pascale Minet {Pascale Minet Dblpadxdifc}
+A Tool to Assist in Fine-Tuning and Debugging Embedded Real-Time Systems | Gaurav Arora {Gaurav Arora Dblpcjxcfe}; David B. Stewart {David B. Stewart Dblpfgxdecb}
+Debugging Distributed Implementations of Modal Process Systems | Ken Hines {Ken Hines Dblpehxbbjg}; Gaetano Borriello {Gaetano Borriello Dblpbxgborriello}
+An Efficient Data Partitioning Method for Limited Memory Embedded Systems | Sundaram Anantharaman {Sundaram Anantharaman Dblpgfxcaei}; Santosh Pande {Santosh Pande Dblpaixgice}
+Using InfernoTM to Execute JavaTM on Small Devices | C. F. Yurkoski {C. F. Yurkoski Dblpghxbceg}; L. R. Rau {L. R. Rau Dblpaexii}; Bruce K. Ellis {Bruce K. Ellis Dblpbjxdcha}
+A Design Environment for Counterflow Pipeline Synthesis | Bruce R. Childers {Bruce R. Childers Dblpaaxjb}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}
+TurboJ, a Java Bytecode-to-Native Compiler | Michael Weiss {Michael Weiss Dblpccdxhjef}; François de Ferrière {François de Ferrière Dblphixeijd}; Bertrand Delsart {Bertrand Delsart Dblpffxgifa}; Christian Fabre {Christian Fabre Dblpijxehea}; Frederick Hirsch {Frederick Hirsch Dblphaxbhee}; E. Andrew Johnson {E. Andrew Johnson Dblpagxcdgj}; Vania Joloboff {Vania Joloboff Dblpcixbjjj}; Fred Roy {Fred Roy Dblphcxbiif}; Fridtjof Siebert {Fridtjof Siebert Dblpjbxbbde}; Xavier Spengler {Xavier Spengler Dblpbbxbcbg}
+Cache-Sensitive Pre-runtime Scheduling | Daniel Kästner {Daniel Kästner Dblpjaxhhb}; Stephan Thesing {Stephan Thesing Dblptxstephanthesing}
+Priority Assignment for Embedded Reactive Real-Time Systems | Felice Balarin {Felice Balarin Dblpbexcggd}
+Mapping an Embedded Hard Real-Time Systems SDL Specification to an Analyzable Task Network - A Case Study | Thomas Kolloch {Thomas Kolloch Dblpcixgcig}; Georg Färber {Georg Färber Dblpdbxcgga}
+Efficient User-Level I/O in the ARX Real-Time Operating System | Yangmin Seo {Yangmin Seo Dblpdaxghhf}; Jungkeun Park {Jungkeun Park Dblpebxcfab}; Seongsoo Hong {Seongsoo Hong Dblphdxfcie}
+Machine Descriptions to Build Tools for Embedded Systems | Norman Ramsey {Norman Ramsey Dblprxnormanramsey}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}
+Non-local Instruction Scheduling with Limited Code Growth | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Philip J. Schielke {Philip J. Schielke Dblpdjxciaa}
+End-to-End Optimization in Heterogeneous Distributed Real-Time Systems | Seonho Choi {Seonho Choi Dblphbxdaji}
+Using UML for Modeling Complex Real-Time Systems | Bran Selic {Bran Selic Dblphexdejd}
+Evaluating ASIC, DSP, and RISC Architectures for Embedded Applications | Marc Campbell {Marc Campbell Dblpeixfjje}

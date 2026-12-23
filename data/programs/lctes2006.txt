@@ -1,0 +1,28 @@
+# LCTES 2006, held with PLDI 2006
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin} [organizer]; Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere} [organizer]
+@session Papers | 
+Embedded systems in the wild: ZebraNet software, hardware, and deployment experiences | Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}
+Feedback linking: optimizing object code layout for updates | Carl von Platen {Carl von Platen Dblpgaxegah}; Johan Eker {Johan Eker Dblpfixcfac}
+Minimizing downtime in seamless migrations of mobile applications | Kun Zhang {Kun Zhang Dblpjgxdbbfyg}; Santosh Pande {Santosh Pande Dblpaixgice}
+Storing a persistent transactional object heap on flash memory | Michal Spivak {Michal Spivak Dblpecxccif}; Sivan Toledo {Sivan Toledo Dblpddxgejb}
+Deriving abstract transfer functions for analyzing embedded software | John Regehr {John Regehr Dblprxjohnregehr}; Usit Duongsaa {Usit Duongsaa Dblpgaxfcd}
+Pluggable abstract domains for analyzing embedded software | Nathan Cooprider {Nathan Cooprider Dblpedxgdag}; John Regehr {John Regehr Dblprxjohnregehr}
+Field-sensitive value analysis of embedded C programs with union types and pointer arithmetics | Antoine Miné {Antoine Miné Dblpgixbehj}
+Reducing the cost of conditional transfers of control by using comparison specifications | William C. Kreahling {William C. Kreahling Dblpdaxcbb}; Stephen Hines {Stephen Roderick Hines Dblphxstephenroderickhines}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}
+Effective thread management on network processors with compiler analysis | Xiaotong Zhuang {Xiaotong Zhuang Dblphbxbdbi}; Santosh Pande {Santosh Pande Dblpaixgice}
+In search of near-optimal optimization phase orderings | Prasad A. Kulkarni {Prasad A. Kulkarni Dblpfhxhjdf}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}
+An EDF schedulability test for periodic tasks on reconfigurable hardware devices | Klaus Danne {Klaus Danne Dblpjfxfgei}; Marco Platzner {Marco Platzner Dblpgixdhci}
+Faster WCET flow analysis by program slicing | Christer Sandberg {Christer Sandberg Dblpeixdfia}; Andreas Ermedahl {Andreas Ermedahl Dblpbjxhhe}; Jan Gustafsson {Jan Gustafsson Dblpdhxbagj}; Björn Lisper {Björn Lisper Dblpbbxgf}
+Synthesizing safe state machines from Esterel | Steffen Prochnow {Steffen Prochnow Dblpaixbbec}; Claus Traulsen {Claus Traulsen Dblpehxbdcg}; Reinhard von Hanxleden {Reinhard von Hanxleden Dblpbhxbigh}
+Efficient code generation from SHIM models | Stephen A. Edwards {Stephen A. Edwards Dblpgaxfgdi}; Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}
+Generating optimized code from SCR specifications | Tom Rothamel {Tom Rothamel Dblpacxeddh}; Yanhong A. Liu {Yanhong A. Liu Dblpabxdjic}; Constance L. Heitmeyer {Constance L. Heitmeyer Dblphxconstancelheitmeyer}; Elizabeth I. Leonard {Elizabeth I. Leonard Dblpjjxfdid}
+Effective compiler generation by architecture description | Stefan Farfeleder {Stefan Farfeleder Dblpehxegdj}; Andreas Krall {Andreas Krall Dblpkxandreaskrall}; Edwin Steiner {Edwin Steiner Dblpgbxddgb}; Florian Brandner {Florian Brandner Dblpejxbhae}
+Procrastination for leakage-aware rate-monotonic scheduling on a dynamic voltage scaling processor | Jian-Jia Chen {Jian-Jia Chen Dblphaxbjgb}; Tei-Wei Kuo {Tei-Wei Kuo Dblpahxdbib}
+Compiler-directed thermal management for VLIW functional units | Madhu Mutyam {Madhu Mutyam Dblpmxmadhumutyam}; Feihui Li {Feihui Li Dblplxfeihuili}; Narayanan Vijaykrishnan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}
+Bypass aware instruction scheduling for register file power reduction | Sanghyun Park {Sanghyun Park Dblpefxchfc}; Aviral Shrivastava {Aviral Shrivastava Dblphexbggj}; Nikil D. Dutt {Nikil D. Dutt Dblpdxnikilddutt}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}; Yunheung Paek {Yunheung Paek Dblpgfxdhfb}; Eugene Earlie {Eugene Earlie Dblphfxbeig}
+Area and delay estimation for FPGA implementation of coarse-grained reconfigurable architectures | Leipo Yan {Leipo Yan Dblpfbxedid}; Thambipillai Srikanthan {Thambipillai Srikanthan Dblpcdxbgje}; Niu Gang {Niu Gang Dblpebxdjba}
+BOTS: a constraint-based component system for synthesizing scalable software systems | Raju Pandey {Raju Pandey Dblpcgxbehj}; Jeffrey Wu {Jeffrey Wu Dblpdhxcbeg}
+Optimizing compiler for shared-memory multiple SIMD architecture | Weihua Zhang {Weihua Zhang Dblpcbxbjajyb}; Xinglong Qian {Xinglong Qian Dblpgfxdbjd}; Ye Wang {Ye Wang Dblpeexgcjc}; Binyu Zang {Binyu Zang Dblpigxgia}; Chuanqi Zhu {Chuanqi Zhu Dblpzxchuanqizhu}

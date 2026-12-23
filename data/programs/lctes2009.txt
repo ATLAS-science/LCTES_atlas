@@ -1,0 +1,24 @@
+# LCTES 2009, held with PLDI 2009
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Christoph M. Kirsch {Christoph M. Kirsch Dblpkxcmkirsch} [organizer]; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir} [organizer]
+@session Papers | 
+Modulo scheduling without overlapped lifetimes | Eric Stotzer {Eric Stotzer Dblpfgxbaeh}; Ernst L. Leiss {Ernst L. Leiss Dblpgixgjij}
+Synchronous objects with scheduling policies: introducing safe shared memory in lustre | Paul Caspi {Paul Caspi Dblpbjxejhi}; Jean-Louis Colaço {Jean-Louis Colaço Dblpefxgjhe}; Léonard Gérard {Léonard Gérard Dblpbaxhbcg}; Marc Pouzet {Marc Pouzet Dblpjgxdbbe}; Pascal Raymond {Pascal Raymond Dblphexbcgd}
+Recurrence cycle aware modulo scheduling for coarse-grained reconfigurable architectures | Taewook Oh {Taewook Oh Dblpgfxgbbd}; Bernhard Egger {Bernhard Egger Dblpeaxcehbyc}; Hyunchul Park {Hyunchul Park Dblpgaxhhgyb}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+PTIDES on flexible task graph: real-time embedded systembuilding from theory to practice | Jia Zou {Jia Zou Dblpaixefdhyc}; Joshua S. Auerbach {Joshua S. Auerbach Dblpecxfjeg}; David F. Bacon {David F. Bacon Dblpbxdavidfbacon}; Edward A. Lee {Edward A. Lee Dblpidxieg}
+A compiler optimization to reduce soft errors in register files | Jongeun Lee {Jongeun Lee Dblpgexfdhf}; Aviral Shrivastava {Aviral Shrivastava Dblphexbggj}
+Raced profiles: efficient selection of competing compiler optimizations | Hugh Leather {Hugh Leather Dblpehxffdf}; Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}; Bruce Worton {Bruce Worton Dblpjcxhbce}
+Eliminating the call stack to save RAM | Xuejun Yang {Xuejun Yang Dblpjixgehi}; Nathan Cooprider {Nathan Cooprider Dblpedxgdag}; John Regehr {John Regehr Dblprxjohnregehr}
+Live-range unsplitting for faster optimal coalescing | Sandrine Blazy {Sandrine Blazy Dblpbxsandrineblazy}; Benoît Robillard {Benoît Robillard Dblpjgxhbcf}
+Push-assisted migration of real-time tasks in multi-core processors | Abhik Sarkar {Abhik Sarkar Dblpgexhbcf}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; Harini Ramaprasad {Harini Ramaprasad Dblpcexfabj}; Sibin Mohan {Sibin Mohan Dblpgaxfhja}
+Software transactional memory for multicore embedded systems | Jennifer Mankin {Jennifer Mankin Dblpjjxfebj}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}; John Ardini {John Ardini Dblpbaxhbcf}
+Synergistic execution of stream programs on multicores with accelerators | Abhishek Udupa {Abhishek Udupa Dblpcgxhbcf}; R. Govindarajan {R. Govindarajan Dblpefxdfjc}; Matthew J. Thazhuthaveetil {Matthew J. Thazhuthaveetil Dblpbgxciad}
+Towards device emulation code generation | Thomas Heinz {Thomas Heinz Dblpchxbijdyb}; Reinhard Wilhelm {Reinhard Wilhelm Dblpwxreinhardwilhelm}
+Guaranteeing instruction fetch behavior with a lookahead instruction fetch engine (LIFE) | Stephen Roderick Hines {Stephen Roderick Hines Dblphxstephenroderickhines}; Yuval Peress {Yuval Peress Dblpdixgecd}; Peter Gavin {Peter Gavin Dblpbexhbcg}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}
+Debugging FPGA-based packet processing systems through transaction-level communication-centric monitoring | Paul Edward McKechnie {Paul Edward McKechnie Dblpbcxgjcc}; Michaela Blott {Michaela Blott Dblpeaxgeah}; Wim Vanderbauwhede {Wim Vanderbauwhede Dblpbbxcibf}
+Tracing interrupts in embedded software | Giovani Gracioli {Giovani Gracioli Dblpeaxdcei}; Sebastian Fischmeister {Sebastian Fischmeister Dblpfjxeibb}
+Addressing the challenges of DBT for the ARM architecture | Ryan W. Moore {Ryan W. Moore Dblpagxhbcg}; José Baiocchi {José Baiocchi Dblphfxggif}; Bruce R. Childers {Bruce R. Childers Dblpaaxjb}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}; Jason Hiser {Jason Hiser Dblpiixfabb}
+Integrating hardware and software information flow analyses | Colin J. Fidge {Colin J. Fidge Dblpfxcolinjfidge}; Diane Corney {Diane Corney Dblpagxbji}
+Specification and verification of time requirements with CCSL and Esterel | Charles André {Charles André Dblpeaxdhb}; Frédéric Mallet {Frédéric Mallet Dblpjjxefhg}

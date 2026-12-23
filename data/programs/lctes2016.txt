@@ -1,0 +1,18 @@
+# LCTES 2016 (17th LCTES), held with PLDI 2016
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Tei-Wei Kuo {Tei-Wei Kuo Dblpahxdbib} [organizer]; David B. Whalley {David B. Whalley Dblpidxgjcc} [organizer]
+@session Papers | 
+Efficient asynchronous interrupt handling in a full-system instruction set simulator | Tom Spink {Tom Spink Dblpbegxefhc}; Harry Wagstaff {Harry Wagstaff Dblpbdaxbdff}; Björn Franke {Björn Franke Dblpfgxedeb}
+Code cache management in managed language VMs to reduce memory consumption for embedded systems | Forrest J. Robinson {Forrest J. Robinson Dblpbgjxgiea}; Michael R. Jantz {Michael R. Jantz Dblpeixhjig}; Prasad A. Kulkarni {Prasad A. Kulkarni Dblpfhxhjdf}
+A graph-based iterative compiler pass selection and phase ordering approach | Ricardo Nobre {Ricardo Nobre Dblpjbxbbbde}; Luiz G. A. Martins {Luiz G. A. Martins Dblpfdxhfdi}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}
+Translation validation of loop and arithmetic transformations in the presence of recurrences | Kunal Banerjee {Kunal Banerjee Dblpdaxbaabf}; Chittaranjan A. Mandal {Chittaranjan A. Mandal Dblpmxchittaranjanamandal}; Dipankar Sarkar {Dipankar Sarkar Dblpdcxgebbyb}
+Loop-oriented array- and field-sensitive pointer analysis for automatic SIMD vectorization | Yulei Sui {Yulei Sui Dblpfixbafgh}; Xiaokang Fan {Xiaokang Fan Dblpbhexejga}; Hao Zhou {Hao Zhou Dblpgdxhhiyj}; Jingling Xue {Jingling Xue Dblpxxjinglingxue}
+Generalized cache tiling for dataflow programs | Lukasz Domagala {Lukasz Domagala Dblpbbhxgahg}; Duco van Amstel {Duco van Amstel Dblpbeexeicc}; Fabrice Rastello {Fabrice Rastello Dblphgxiei}
+Symbolic execution for memory consumption analysis | Duc-Hiep Chu {Duc-Hiep Chu Dblpcjxbadaa}; Joxan Jaffar {Joxan Jaffar Dblpjxjoxanjaffar}; Rasool Maghareh {Rasool Maghareh Dblpbhjxdbij}
+TIC: a scalable model checking based approach to WCET estimation | Ravindra Metta {Ravindra Metta Dblpdbxiahc}; Martin Becker {Martin Becker Dblpcbxddcayb}; Prasad Bokil {Prasad Bokil Dblpagxejfh}; Samarjit Chakraborty {Samarjit Chakraborty Dblpcxsamarjitchakraborty}; R. Venkatesh {R. Venkatesh Dblphhxcggbyb}
+Compensate or ignore? meeting control robustness requirements through adaptive soft-error handling | Kuan-Hsun Chen {Kuan-Hsun Chen Dblpbgdxjded}; Björn Bönninghoff {Björn Bönninghoff Dblpbfbxgcac}; Jian-Jia Chen {Jian-Jia Chen Dblphaxbjgb}; Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+Opportunity for compute partitioning in pursuit of energy-efficient systems | Prasenjit Chakraborty {Prasenjit Chakraborty Dblpjexhfda}; Gautam Doshi {Gautam Doshi Dblpdbxiea}; Shashank Shekhar {Shashank Shekhar Dblpbixgdgi}; Vikrant Kumar {Vikrant Kumar Dblpcfxjggb}
+Compiling a gesture recognition application for a low-power spatial architecture | Phitchaya Mangpo Phothilimthana {Phitchaya Mangpo Phothilimthana Dblpbchxdbci}; Michael Schuldt {Michael Schuldt Dblpbexfjid}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}
+A machine learning approach to mapping streaming workloads to dynamic multicore processors | Paul-Jules Micolet {Paul-Jules Micolet Dblpbiaxiafj}; Aaron Smith {Aaron Smith Dblpbjxdiif}; Christophe Dubach {Christophe Dubach Dblpfexeaea}

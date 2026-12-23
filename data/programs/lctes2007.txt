@@ -1,0 +1,39 @@
+# LCTES 2007, held with PLDI 2007
+# source: https://dblp.org/db/conf/lctrts/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Santosh Pande {Santosh Pande Dblpaixgice} [organizer]; Zhiyuan Li {Zhiyuan Li Dblpdjxhhia} [organizer]
+@session Papers | 
+A type system for preventing data races and deadlocks in the java virtual machine language: 1 | Pratibha Permandla {Pratibha Permandla Dblpidxgegd}; Michael Roberson {Michael Roberson Dblpfixbfbi}; Chandrasekhar Boyapati {Chandrasekhar Boyapati Dblpbexeiaf}
+Automated fault localization with statistically suspicious program states | Tai-Yi Huang {Tai-Yi Huang Dblpaixceja}; Pin-Chuan Chou {Pin-Chuan Chou Dblpbcxeah}; Cheng-Han Tsai {Cheng-Han Tsai Dblpjfxeiid}; Hsin-An Chen {Hsin-An Chen Dblpeexghdi}
+Frequency-aware energy optimization for real-time periodic and aperiodic tasks | Xiliang Zhong {Xiliang Zhong Dblpjcxffgb}; Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}
+DVSleak: combining leakage reduction and voltage scaling in feedback EDF scheduling | Yifan Zhu {Yifan Zhu Dblpjexbfjd}; Frank Mueller {Frank Mueller Dblpegxcjddyb}
+Integrated CPU and l2 cache voltage scaling using machine learning | Nevine AbouGhazaleh {Nevine AbouGhazaleh Dblpjfxdeji}; Alexandre Peixoto Ferreira {Alexandre Peixoto Ferreira Dblpicxdgba}; Cosmin Rusu {Cosmin Rusu Dblpcbxgcbh}; Ruibin Xu {Ruibin Xu Dblpfaxcdhd}; Frank Liberato {Frank Liberato Dblphgxfgai}; Bruce R. Childers {Bruce R. Childers Dblpaaxjb}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}; Rami G. Melhem {Rami G. Melhem Dblpmxramigmelhem}
+Java takes flight: time-portable real-time programming with exotasks | Joshua S. Auerbach {Joshua S. Auerbach Dblpecxfjeg}; David F. Bacon {David F. Bacon Dblpbxdavidfbacon}; Daniel T. Iercan {Daniel T. Iercan Dblpdgxbgab}; Christoph M. Kirsch {Christoph M. Kirsch Dblpkxcmkirsch}; V. T. Rajan {V. T. Rajan Dblpeexdjga}; Harald Röck {Harald Röck Dblpdaxbjaf}; Rainer Trummer {Rainer Trummer Dblpacxdjcg}
+Java client ahead-of-time compiler for embedded systems | SungHyun Hong {SungHyun Hong Dblpebxef}; Jin-Chul Kim {Jin-Chul Kim Dblpfixefbj}; Jin Woo Shin {Jin Woo Shin Dblpjixedfd}; Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}; Hyeong-Seok Oh {Hyeong-Seok Oh Dblpijxdgea}; Jaemok Lee {Jaemok Lee Dblpcexeedh}; Hyung-Kyu Choi {Hyung-Kyu Choi Dblpabxdaga}
+Bee+Cl@k: an implementation of lattice-based array contraction in the source-to-source translator rose | Christophe Alias {Christophe Alias Dblpjdxfefh}; Fabrice Baray {Fabrice Baray Dblpiixfcfd}; Alain Darte {Alain Darte Dblpdxalaindarte}
+Combining source-to-source transformations and processor instruction set extensions for the automated design-space exploration of embedded systems | Richard Vincent Bennett {Richard Vincent Bennett Dblphfxbfca}; Alastair Colin Murray {Alastair Colin Murray Dblpicxhbi}; Björn Franke {Björn Franke Dblpfgxedeb}; Nigel P. Topham {Nigel P. Topham Dblpdixeaca}
+Optimistic coalescing for heterogeneous register architectures | Minwook Ahn {Minwook Ahn Dblpcixgabd}; Jooyeon Lee {Jooyeon Lee Dblphaxhee}; Yunheung Paek {Yunheung Paek Dblpgfxdhfb}
+On the complexity of spill everywhere under SSA form | Florent Bouchez {Florent Bouchez Dblphcxbafe}; Alain Darte {Alain Darte Dblpdxalaindarte}; Fabrice Rastello {Fabrice Rastello Dblphgxiei}
+Tetris: a new register pressure control technique for VLIW processors | Weifeng Xu {Weifeng Xu Dblpcixfhic}; Russell Tessier {Russell Tessier Dblpcdxcdfd}
+Hierarchical real-time garbage collection | Filip Pizlo {Filip Pizlo Dblphixgcib}; Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking}; Jan Vitek {Jan Vitek Dblpvxjanvitek}
+Issues and challenges in compiling for the CBEA | Kathryn M. O'Brien {Kathryn M. O'Brien Dblpbixcbib}
+Safe worst-case execution time analysis by abstract interpretation of executable code | Daniel Kästner {Daniel Kästner Dblpjaxhhb}
+Enabling seamless mobility: an enablers, experiences and tools perspective | Jonathan Engelsma {Jonathan Engelsma Dblpicxgbch}
+Joint throughput and energy optimization for pipelined execution of embedded streaming applications | Po-Kuan Huang {Po-Kuan Huang Dblpcgxgaah}; Matin Hashemi {Matin Hashemi Dblpghxddga}; Soheil Ghiasi {Soheil Ghiasi Dblpggxcbjd}
+Interface synthesis for heterogeneous multi-core systems from transaction level models | Hansu Cho {Hansu Cho Dblpidxebec}; Samar Abdi {Samar Abdi Dblpedxffai}; Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}
+Automatic generation of embedded communication SW for heterogeneous MPSoC platforms | Ines Viskic {Ines Viskic Dblpccxfjci}; Samar Abdi {Samar Abdi Dblpedxffai}; Daniel D. Gajski {Daniel Gajski Dblpgxdanieldgajski}
+Enabling compiler flow for embedded VLIW DSP processors with distributed register files | Chung-Kai Chen {Chung-Kai Chen Dblpdjxgeeb}; Ling-Hua Tseng {Ling-Hua Tseng Dblpjexfcg}; Shih-Chang Chen {Shih-Chang Chen Dblpfexgahj}; Young-Jia Lin {Young-Jia Lin Dblpggxfbfh}; Yi-Ping You {Yi-Ping You Dblpicxbeab}; Chia-Han Lu {Chia-Han Lu Dblpdbxbihg}; Jenq Kuen Lee {Jenq Kuen Lee Dblpecxdhab}
+Analyzing the real-time behaviour of deeply embedded event driven systems | Karsten Walther {Karsten Walther Dblpbdxbfge}; René Herzog {René Herzog Dblphixejed}; Jörg Nolte {Jörg Nolte Dblpifxbijc}
+Generalizing parametric timing analysis | Joel Coffman {Joel Coffman Dblpfbxcfbi}; Christopher A. Healy {Christopher A. Healy Dblpehxbibh}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+Compiler-directed application mapping for NoC based chip multiprocessors | Guangyu Chen {Guangyu Chen Dblpcxguangyuchen}; Feihui Li {Feihui Li Dblplxfeihuili}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}
+Stream execution on wide-issue clustered VLIW architectures | Shan Yan {Shan Yan Dblphaxgjgc}; Bill Lin {Bill Lin Dblplxbilllin}
+Code and data partitioning for fine-grain parallelism | Michael L. Chu {Michael L. Chu Dblpebxficd}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Addressing instruction fetch bottlenecks by using an instruction register file | Stephen Roderick Hines {Stephen Roderick Hines Dblphxstephenroderickhines}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+WCET analysis of instruction caches with prefetching | Jun Yan {Jun Yan Dblpijxfjabyi}; Wei Zhang {Wei Zhang Dblpzxweizhangc}
+External memory page remapping for embedded multimedia systems | Ke Ning {Ke Ning Dblpcgxcfaa}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+Dynamic data scratchpad memory management for a memory subsystem with an MMU | Hyungmin Cho {Hyungmin Cho Dblphaxdced}; Bernhard Egger {Bernhard Egger Dblpeaxcehbyc}; Jaejin Lee {Jaejin Lee Dblpdaxiia}; Heonshik Shin {Heonshik Shin Dblpaixehij}
+Scratchpad allocation for data aggregates in superperfect graphs | Lian Li {Lian Li Dblplxlianliaaac}; Quan Hoang Nguyen {Quan Hoang Nguyen Dblpchxeege}; Jingling Xue {Jingling Xue Dblpxxjinglingxue}
+SWL: a search-while-load demand paging scheme with NAND flash memory | Jihyun In {Jihyun In Dblpcaxcffj}; Ilhoon Shin {Ilhoon Shin Dblpghxeija}; Hyojun Kim {Hyojun Kim Dblpijxcacc}
+Optimizing software cache performance of packet processing applications | Qin Wang {Qin Wang Dblpdfxbgeh}; Junpu Chen {Junpu Chen Dblphcxdfbe}; Weihua Zhang {Weihua Zhang Dblpcbxbjajyb}; Min Yang {Min Yang Dblpacxbgeayc}; Binyu Zang {Binyu Zang Dblpigxgia}
+Compiler-managed partitioned data caches for low power | Rajiv A. Ravindran {Rajiv A. Ravindran Dblpcjxdjae}; Michael L. Chu {Michael L. Chu Dblpebxficd}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
